@@ -1,0 +1,855 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "m0r0",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 90,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 produced no visible grid change and no immediate completion in the two observed level-0 winner-trajectory states where it was exercised.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "Level-0 isolated border-marker cells changed from color 5 to 0 during exploration before success, but the supplied evidence does not isolate whether these cells were required for completion or were incidental visual/action markers.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In one trajectory, ACTION4 from the top central corridor state after the blue blocks had reached the region (29,9)-(39,14) was sufficient to advance analyzed level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In observed level-0 corridor states, ACTION1 moved the blue blocks upward when open, ACTION2 moved them downward in the observed reversal, ACTION3 moved them horizontally away from the central divider, and ACTION4 moved them toward the central divider when movement was available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-0 lower inward pocket was not an immediate completion condition in the tested state: repeated ACTION4 there produced no visible grid change and did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-0 failed sibling traces only add reset/initial-state coverage, not independent post-reset mechanic tests: after RESET they remained at level 0 NOT_FINISHED, and the visible failed segments submitted no ACTION1-ACTION6 gameplay actions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 isolated border/corner 5-to-0 changes were visible during movement and blocked/nonmovement inputs, but they were not immediate completion signals.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In observed level-1 contexts, trying to route the blocks into the color-8 checker-band region caused rollback/respawn to upper start-like positions and did not complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Successful level-1 completions consistently occurred only after substantial lower-route maneuvering and additional preparatory actions after any lower connected component; however the exact same-level winning geometry remains unresolved because the completion frame is already the next level, and one successful sibling completed on ACTION4 rather than the physical winner's ACTION3.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Merely forming a single connected lower-central 32-cell color-10 component is not sufficient for level-1 completion, because that configuration was observed while the level remained NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 has two movable color-10 4x4 blocks that move through color-5 corridors in 4-cell tile increments; ACTION2 moves downward when open, ACTION3 moves the pair apart, and ACTION4 moves the pair toward the center when open.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 wall/corridor constraints can resolve movement independently for the two blocks, so one block may move while the other remains blocked; this desynchronization was used in successful lower-route continuations.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, final ACTION3 from the already lower-central routed setup was sufficient to advance analyzed level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "One successful sibling completed level 1 on final ACTION4 after a different lower route, so the physical winner's final ACTION3 is not the only observed successful final-action identity among siblings; this does not alter the physical lineage, which remains with the physical winner.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several level-1 successful siblings showed that a direct upper-center inward/merge attempt is blocked and not an immediate win: ACTION4 at the central colored divider produced no blue-block movement, only marker changes or no changes, and the level remained NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 was not a demonstrated level-2 completion trigger or gate-opening action in any tested context; it produced no object movement and no completion, with at most border/corner artifacts.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on a marker enters marker-control/frozen-block mode; ACTION6 on another marker transfers selection; ACTION6 on an off-white block or, in some traces, black floor restores normal block-control mode with the moved marker remaining at its new location.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 isolated border/corner 5-to-0 changes recur during movement, blocked actions, and non-object actions, but they are not immediate completion signals and should be separated from puzzle-object state changes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 dark-blue/color-9 2x2 markers are solid blockers for normal 4x4 block movement, but ACTION6 can select a marker and allow that selected 2x2 piece to be moved independently while the 4x4 blocks are frozen.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Directly pushing into side markers, using ACTION5 at marker adjacency, or attempting simple lower central/seam inward moves with markers still obstructing was not sufficient to solve level 2 in the tested states.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The exact level-2 winning-frame relation is unresolved: the verified final ACTION4 transitions show completion, and the route is consistent with a relational block-position or overlap-style goal after marker clearing, but the final same-level geometry was not benchmark-visible.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 has two movable light-blue/color-10 4x4 blocks in black corridors; in normal mode they move by 4-cell tiles with ACTION1 up, ACTION2 down, ACTION3 away from center, and ACTION4 toward center when open.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, final ACTION4 was sufficient to advance analyzed level 2 to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clicking/selecting markers with ACTION6 is not by itself sufficient to complete level 2: it changes marker/block colors and control mode, while the level remains unfinished until later routing.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The three successful level-2 trajectories all relocated the 2x2 markers away from obstructing positions, restored normal 4x4-block control, routed the main blocks through the opened maze, and completed on a final ACTION4.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 sibling contrast showed that simple lower central/seam flanking attempts with markers still in place were insufficient: ACTION4/ACTION5/ACTION6 tests around the seam failed to complete, while later marker-relocation routes succeeded.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 sibling tests showed that ACTION5 and direct pushing at side-marker adjacency did not open or solve the side gates; successful routes had to use marker-control movement rather than ordinary pushing or ACTION5.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful level-2 siblings independently reproduced the broad route family seen in the physical winner: select/move markers out of the route, restore normal block mode, then route the 4x4 blocks to a final ACTION4 completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three failed level-2 siblings remain useful as partial-mechanic coverage: they visibly confirmed normal 4x4 movement, independent blocking, marker solidity, ACTION6 selection, selected-marker motion, and restoration, but they did not reach a completion transition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 visibly moves the blue blocks or visibly changes the grid in the observed level-0 states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "ACTION5 was observed twice in the level-0 winner trajectory and produced no visible grid change or immediate completion in those frames."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-0 lower central/inward pocket is itself the winning goal.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the level-0 winner trace, repeated ACTION4 from the tested lower inward-pocket state produced no visible grid change and did not complete the level; completion occurred later from an upper central corridor state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All movement commands always move both blue blocks together.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Winner frames in level 0 and multiple level-1 and level-2 trajectories show obstruction/asymmetric movement where only one block moved while the other stayed blocked."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All successful level-1 routes ended with ACTION3.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and several siblings ended with ACTION3, but one successful sibling completed level 1 with final ACTION4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A direct level-1 upper-center merge/inward push is an immediate solution.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Successful siblings tested upper-center ACTION4 attempts at the colored central divider; the blocks did not move into a win state, and the level remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical level-1 checkpoint lineage should be replaced by a sibling's final-ACTION4 route.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The deterministic physical winner metadata and dedicated winner report identify one agent as the physical winner, whose verified transition is final ACTION3. Another agent is a successful sibling and contributes knowledge, but not the physical lineage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 color-8 checker band is ordinary traversable floor or a completion target in the observed contexts.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Across the winner and all successful siblings, attempted checker-band interactions caused rollback/respawn of the color-10 blocks to upper start-like positions while level 1 remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any single connected lower-central color-10 component immediately wins level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The winner and successful siblings showed a lower-central connected 32-cell component while level 1 remained NOT_FINISHED; additional actions were required before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 marker selection is an immediate level-2 completion trigger.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "ACTION6 on a marker repeatedly changed marker/block colors and entered frozen marker-control mode while level 2 remained unfinished; successful trajectories completed only later after movement and routing."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical level-2 checkpoint lineage should be replaced by one of two successful siblings.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The deterministic physical winner metadata and dedicated winner report identify one agent as the physical winner, whose verified transition is final ACTION4. Two other agents contribute sibling knowledge but not the physical lineage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 selection mode is unrecoverable or requires RESET to restore normal block control.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Multiple traces show ACTION6 on an off-white block, and in one trace on a floor tile, restores the off-white blocks to light-blue and returns the selected marker to dark-blue at its current location without RESET."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The exact level-2 winning condition is already verified as a specific overlap coordinate or geometry.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The final action records verify level advancement, and the route is consistent with an overlap-style relation, but the exact same-level final L2 frame was not printed before the traces advanced or ended."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Selected level-2 markers are only visual highlights and cannot move.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The selected yellow 2x2 marker visibly moved in 4-cell steps under directional actions across the winner and sibling traces while the off-white 4x4 blocks stayed fixed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Direct side-marker adjacency or pushing the 4x4 blocks into side markers solves level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Sibling tests placed blocks adjacent to side markers and tried ACTION5 and directional pushes; the level remained unfinished, and successful routes later used marker relocation instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 opens, moves, removes, or solves level-2 marker gates in the tested contexts.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "ACTION5 was tested by the physical winner, successful siblings, and failed siblings; it produced no object movement and no level completion, only no-op or border/corner artifacts."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A simple lower central/seam inward push with level-2 markers still in place is sufficient.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One sibling tested central flank states across several vertical positions and another sibling tested lower central flanking positions; ACTION4/ACTION5/ACTION6 did not complete the level in those contexts."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-2 dark-blue/color-9 2x2 markers are ordinary floor for the 4x4 light-blue blocks or are passable without interaction.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "In the winner and every sibling trace, attempted normal 4x4 movement into a footprint containing a color-9 marker left the large block blocked and did not complete the level."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact same-level arrangement would have been shown after the final ACTION4 if the frame had not immediately advanced to the next level?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, was the immediately preceding ACTION5 necessary through a hidden effect, or was it irrelevant because it produced no visible change and no immediate completion?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, were accumulated isolated border 0 cells required for completion, or were they merely visual/action markers unrelated to the objective?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-1 board geometry immediately before the physical winner's final ACTION3 satisfied the objective, and what same-level geometry would ACTION3 have created before the frame advanced to level 2?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which level-1 route elements were necessary rather than merely sufficient, especially among the post-rollback desynchronization, lower-corridor descent, final ACTION4/ACTION1 preparation, and final horizontal completion command?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the level-1 color-8 checker behavior always rollback/hazard behavior, or only for the specific observed approaches into checker-band footprints?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why did one sibling complete on final ACTION4 while the physical winner and several other siblings completed on final ACTION3: were the pre-final geometries mirror-related, different overlap alignments, or different route-local states?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the gameplay role, if any, of the isolated level-1 border/corner color-5 to color-0 marker cells, beyond being non-terminal visible changes?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What role, if any, do level-2 isolated border/corner 5-to-0 changes play beyond being non-terminal visual artifacts?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the full collision rules for a selected level-2 marker near off-white frozen 4x4 blocks or narrow colored walls? Selected-marker movement is confirmed, but several blocked selected-marker inputs remain context-dependent.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact L2 same-level object relation existed immediately before and after the physical winner's final ACTION4? The action record verifies advancement to level 3, but the final L2 frame was not printed.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Can any shorter level-2 route complete after relocating only a subset of markers, or after different marker parking positions, despite all observed successes relocating all three?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the level-2 final predicate specifically a relation between the two 4x4 blocks, clearing of marker obstructions, reaching particular coordinates, or some combination?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was moving all three level-2 markers strictly necessary, or were some marker relocations route-specific detours? All three successful trajectories moved all three, but necessity is not isolated.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION5 was exercised in at least two level-0 winner states and produced no visible grid change or immediate completion in those observed frames.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 used two movable color-10 objects behaving as 5x5 blocks. Their visible positions changed in 5-cell steps during ordinary movement while the color-10 count stayed constant.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "In level 0, isolated border cells changed from color 5 to color 0 during exploration and persisted as a stateful visual feature before final success.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "During ordinary level-0 pre-completion movement, the color-11 and color-12 lobes did not visibly change; observed same-level changes were limited to blue/black 5-cell patches plus occasional isolated border 5-to-0 pixels.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level-0 movement could become asymmetric under obstruction: some actions moved only one of the two blue blocks, producing desynchronized combined extents.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-0 winning route moved the blue blocks from the lower area into an upper central corridor relation; immediately before the final completion action, the visible blue block was at (29,9)-(39,14) and the level was still NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION1 can move an unblocked level-1 color-10 block upward by one 4-cell tile; in asymmetric states, the command may move only one block while the other remains blocked.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Several level-1 movement, blocked, or nonmovement inputs changed isolated border/corner cells from color-5 to color-0. These changes could accompany block movement or appear when block positions did not move, and they did not themselves mark completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Color-8 checker regions behaved as rollback or hazard zones in the observed level-1 contexts: attempted moves into or adjacent to those checker-band destinations returned the color-10 blocks to upper start-like positions without completing the level and without removing the checker cells.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Accepted level-1 movement shifts color-10 blocks by one 4-cell tile, replacing old color-10 cells with color-5 corridor cells and writing color-10 into newly occupied color-5 cells.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 starts with two separate color-10 4x4 blocks in a split colored maze containing color-6 and color-15 regions, black/color-5 corridors, and many isolated color-8 checker cells.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A lower-central connected color-10 component, including the observed 32-cell vertical component around the region (26,46)-(30,54), was not by itself sufficient for level completion; the level remained NOT_FINISHED until later actions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "All six successful level-1 trajectories eventually completed only after lower-route maneuvering through the maze. The physical winner and four siblings completed on a final ACTION3, while another sibling completed on a final ACTION4 after a different routed setup; therefore the exact final same-level geometry is unresolved and should not be reduced to a universal single-button rule.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In observed level-1 corridor states, ACTION2 moved passable blocks downward, ACTION3 moved the pair horizontally away from the center, and ACTION4 moved the pair horizontally toward the center when target cells were open.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 movement resolves per block under local maze constraints: a shared command can move one block while the other remains blocked, enabling desynchronization before lower-corridor routing.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 was tested in multiple level-2 contexts and did not move the 4x4 blocks, move/remove markers, or complete the level; observed effects were no grid change or only isolated border/corner artifacts.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on a dark-blue/color-9 marker selects that marker: it turns the clicked 2x2 marker yellow/color-11, turns both active light-blue/color-10 4x4 blocks off-white/color-1, removes active color-10 cells, freezes the 4x4 blocks, and does not immediately complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on an off-white 4x4 block, and in some traces on a non-marker floor tile, restores normal block-control mode: off-white blocks return to light-blue/color-10 and the selected yellow marker returns to dark-blue/color-9 at its current location.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "All three successful level-2 trajectories relocated or parked all three 2x2 markers before the final normal-block route completed the level. This association is strong for the observed solutions, but the evidence does not prove every relocation was strictly necessary.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Many level-2 actions changed isolated border or corner cells from black/color-5 to white/color-0. These artifacts could accompany real object movement or occur when no gameplay object moved, and they were not immediate completion signals.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Dark-blue/color-9 2x2 markers are stationary solid obstacles for normal 4x4 block movement: attempts to move a large block into a footprint containing a marker leave that block blocked and do not immediately complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Each successful level-2 trajectory completed on a final ACTION4 after marker relocation and subsequent normal 4x4-block routing. The completion transition is supported, but the exact same-level winning-frame relation remains unresolved because visible traces advanced directly to level 3 or lacked a printed winning frame.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Direct side-marker adjacency, ACTION5, pushing 4x4 blocks into markers, and simple central-seam/inward attempts with markers still in obstructing positions were not sufficient in the tested level-2 states.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 movement resolves independently per 4x4 block: under a shared directional input, one block can move while the other remains fixed because its destination is blocked by terrain or an insert.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 begins as a split purple/red maze with black corridors, two active light-blue/color-10 4x4 blocks near the lower center, and three dark-blue/color-9 2x2 markers or inserts embedded in corridor tiles.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Moving a selected 2x2 marker away from an obstructing corridor tile can make a previously blocked 4x4 route passable after normal block-control mode is restored.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In normal block-control mode, the two light-blue 4x4 blocks move in 4-cell tile steps through black corridors: ACTION1 moves upward when open, ACTION2 downward when open, ACTION3 moves the left block left and right block right away from center, and ACTION4 moves the left block right and right block left toward center.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Selected-marker movement can itself be blocked: some directional inputs in marker-control mode produced no marker displacement or only border artifacts while the level remained unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In marker-control/frozen-block mode, directional inputs move the selected yellow 2x2 marker in 4-cell steps when its path is open, while the off-white 4x4 blocks remain fixed. Selected-marker controls use absolute marker directions in observed cases: ACTION1 up, ACTION2 down, ACTION3 left, and ACTION4 right.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "While in marker-control/frozen-block mode, ACTION6 on a different dark-blue marker transfers the selected yellow state to the newly clicked marker; the previous selected marker returns to dark-blue and the off-white 4x4 blocks remain frozen.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "lp85",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 26,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 began after RESET in a NOT_FINISHED state with ACTION6 and RESET available. The repeated visible scene included a central field of many colored 4x4 blocks, a large left side shape, a large right side shape, and a far-left border/status column.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A nonwinning ACTION6 click on a large side control changed the visible board substantially, usually reporting about 293 changed cells: five far-left border cells changed from color 14 to color 5 and many central 4x4-block cells changed colors. Therefore, not completing immediately does not mean the side-control interaction had no effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For the observed sequence of one left/red side-control click followed by one right/green side-control click, the right/green control restored the central tile arrangement to the initial sampled/listed arrangement while still advancing the far-left border indicator by another five-cell segment.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The far-left border/status column accumulated progress on effective side-control clicks and was not reset by applying the opposite side control; no-visible-change central/marker/dash clicks did not show the same border advancement in the cited traces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Tested ordinary 4x4 tiles, highlighted/framed central tiles, small marker/pip pieces, and top dash/bar marks were not observed to be direct transformation or immediate-completion controls: the tested clicks produced no visible grid change and left the level unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied completed level-0 trajectory transitioned to level 1 on an ACTION6 click on the left/red side control, after earlier side-control clicks had changed the board without immediately completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact completion trigger is not isolated by the supplied traces: the successful final click coincides with continued side-control phase changes and accumulated far-left border progress, while some routes also include no-visible-change non-side clicks before completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Sibling traces support a mixed target hypothesis: four small color-11/yellow corner components mark an upper-left target slot, and a solid color-11/yellow 4x4 tile moves through the fixed slots under side-control rotations; repeated left/red rotations completed at timings consistent with bringing that yellow tile toward the marked slot. The final level-0 winning arrangement was not separately captured before transition, so this remains mixed rather than a confirmed win predicate.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several sibling routes analyzed the central blocks as fixed slots whose colors move through a closed loop or phase sequence under side-control clicks. This loop interpretation is stronger in siblings with printed slot tables than in the physical-winner report, which only verifies central recoloring/restoration samples.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In successful sibling trajectories where the final visual delta was reported, the winning click produced a much larger transition-frame change than ordinary nonwinning side-control rotations: ordinary side-control clicks were about 293 changed cells, while winning transitions reported about 1515 cells, or 1544 in one sibling.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The right/green side-control click is a harmless undo or reset.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "After a left/red click, the right/green click restored the central tile arrangement in the observed pair but still advanced the far-left border/status indicator by another five-cell segment."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Ordinary central tiles, framed tiles, small pips/markers, or top dash marks are direct buttons that visibly transform the board or immediately complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The tested coordinates of those types produced no visible grid change and did not complete level 0. This rejection is limited to the tested coordinates, not every possible coordinate."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Completion is explained by one fixed total non-reset action count observed across all successes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Successful routes completed after different numbers of non-reset actions, including the physical winner's route and several sibling routes; therefore the supplied traces do not support a single fixed total-action count as the observed predicate."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Returning the central tile arrangement to the initial layout after a left-then-right side-control pair is alone sufficient for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the observed left-then-right sequences, the central arrangement was restored while the far-left border had advanced, but the level remained unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single left/red side-control click from the early/reset state is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The first left/red side-control click in the winner and siblings changed the board but left level 0 unfinished."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What was the exact central tile arrangement immediately before each successful transition, and was the unique color-11/yellow tile actually aligned with the marked upper-left target at that instant?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Did the physical winner's no-visible-change central click at (14,21) contribute through hidden action count/state, or was it incidental to a route that would also have completed without it?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is there a minimal completion route consisting only of repeated left/red side-control clicks from reset, or do some observed preparatory clicks affect the completion timing?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-0 completion predicate fired on the winning side-control click: central tile phase/target alignment, far-left border progress, count of effective side-control clicks, total non-reset action count, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the right/green control always invert one step of the left/red central permutation for all phases, or is the confirmed restoration limited to the observed left-then-right and sampled repeated-right states?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Side-control clicks changed a central arrangement/permutation of colored 4x4 blocks while preserving the general block-slot structure. Left/red clicks shifted many central colors; a right/green click after one left/red click restored sampled or listed central block colors to the initial arrangement in multiple trajectories.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A visible far-left border/progress-like state accumulated across effective side-control clicks. Each nonwinning side-control click typically changed the next five cells of the far-left column from color 14 to color 5; the inverse/right click restored central colors after a left click but did not undo this border progress.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-completion output state changed only on the final successful side-control click in each completed trajectory: level_after became 1 and completed_analyzed_level was true. Earlier observed side-control, central-tile, marker, and dash clicks remained on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Some ACTION6 clicks produced no visible frame change while the non-reset action sequence continued. The physical winner's central click at (14,21) is the clearest winner-backed example.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Tested ACTION6 clicks on ordinary central tiles, highlighted/framed central positions, small marker/pip pieces, or top dash/bar marks produced no visible grid changes and did not immediately complete level 0. These were still real non-reset ACTION6 events in the action sequence.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two large side shapes functioned as ACTION6 controls: the left color-8/red side shape around x\u22482..8,y\u224829..37 and the right color-14/green side shape around x\u224856..62,y\u224829..37. The physical winner and successful siblings exercised ACTION6 clicks on these side controls.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

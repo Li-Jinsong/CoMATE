@@ -1,0 +1,587 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ls20",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 62,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, ACTION1/ACTION2/ACTION3/ACTION4 are directional controls for the 5x5 color-12/color-9 block, moving it up/down/left/right by one 5-cell tile when the destination is passable.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, moving onto the small marker/display switch changes a remote display and is not an immediate win trigger; successful completion occurred later at the upper lock/chamber after the display/marker interaction.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Before level-0 marker/display activation, direct upper-chamber ACTION1 attempts can fail or be blocked with no completion; after marker interaction and return to the top chamber, corresponding upper ACTION1 actions completed in sibling routes. This supports a marker/display gate for the upper lock while leaving the exact gate state unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In all five successful analyzed level-1 trajectories, completion occurred on a final ACTION2/down transition from the upper-left chamber approach after earlier white-glyph/display setup and sufficient route state.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION1/ACTION2/ACTION3/ACTION4 control the 5x5 orange/blue block, moving it up/down/left/right by one 5-cell tile when the neighboring tile is passable; blocked movement leaves the block stationary.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The right white/off-white glyph on level 1 is not an immediate win trigger. Covering it temporarily hides/restores the glyph and changes the lower-left code display while level 1 remains unfinished.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The upper-left and lower-right yellow glyphs on level 1 refill the bottom yellow meter but are not themselves completion conditions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Fuel exhaustion/respawn behavior on level 1 was established by successful sibling traces rather than by the physical winner: depleted-meter actions restored start-like state and removed a red reserve marker while leaving the level unfinished.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling contrasts show that collecting yellow refills, touching the white marker once, or parking at the same partial left-chamber top position can all be insufficient. Later success occurred only after additional display-changing white-marker interactions and a renewed chamber descent.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, 'no player movement' is not equivalent to 'no state effect': multiple blocked actions left the player stationary while still reducing the yellow timer.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A blue code matching the lower-right chamber motif is not by itself an immediate completion trigger; after reaching the matched display, routes still had to place the player at the lower-right chamber and perform a further chamber/down action.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In all four successful analyzed level-2 trajectories, completion occurred after the bottom-left code had been made blue with the lower-right chamber target shape and the player reached the lower-right chamber area; the recorded completion action was ACTION2/down from the chamber approach/area.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, ACTION1/ACTION2/ACTION3/ACTION4 are ordinary up/down/left/right controls for the 5x5 orange/blue player when the adjacent coarse tile is passable; blocked actions can leave the player in place.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-middle multicolor glyph on level 2 changes the bottom-left code color while preserving its shape. Successful routes used it to make the code blue; direct evidence did not show the multicolor interaction itself completing the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, matching the target shape while the code remained orange was insufficient for chamber completion; chamber approaches under that state produced no win or rollback instead of advancing the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-2 depleted-timer behavior is not a simple completion or simple refill rule: traces show nonterminal rollback/reset with timer/pickup/code restoration and red-reserve loss, while one sibling also observed a later depleted-timer GAME_OVER context.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Reaching a promising code/chamber state with too little or zero timer can cause rollback rather than completion; successful routes needed enough remaining timer to get from code setup to the final chamber ACTION2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, moving upward from the top of the left shaft triggers a nonlocal transport/slide to an upper corridor position rather than an ordinary one-tile move.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The upper-right white/off-white glyph on level 2 transforms the bottom-left code shape while preserving its current color, including the observed progression from the initial shape to an intermediate shape and then to the lower-right chamber target shape.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The two yellow glyphs on level 2 refill the timer and are not immediate completion conditions; they are useful route resources for reaching later code/chamber states before timeout.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 failed/sibling contrasts rejected a shape-only model: three agents reached the lower-right target shape while it was still orange and did not complete on chamber approach; later successes used the multicolor glyph to make the target-shaped code blue.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful siblings established an alternate upper-right portal/slide positioning mechanic: after code setup, the upper/right strip can place the player at the lower-right chamber approach, but that portal movement alone does not complete the level; a subsequent ACTION2 is required.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three successful level-2 siblings independently reproduced the same high-level completion predicate as the winner: make the bottom-left code blue and target-shaped, reach the lower-right chamber area, then complete on ACTION2. Their routes should strengthen the knowledge lineage but must not replace the physical winner's transition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Simply driving the level-0 block to the upper chamber before interacting with the marker/display is sufficient to solve level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected by sibling-controlled contrasts: two siblings reached the upper chamber before marker activation and an additional ACTION1 did not complete; after marker/display interaction and return to the upper chamber, the final ACTION1 completed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-0 small color-0/color-1 marker is an immediate collectible-style win trigger.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected for level 0: in the winner and all successful siblings, moving the block onto the marker changed marker/display state but left level 0 unfinished immediately afterward."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, the yellow glyphs are the completion goal or by themselves unlock the chamber.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Rejected: upper-left and lower-right yellow glyphs repeatedly refilled the meter while level 1 remained unfinished, and chamber attempts after yellow refills alone still failed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, direct downward entry into the left black/blue chamber from above is sufficient regardless of display/code state.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Rejected: multiple trajectories attempted ACTION2 from the top chamber approach with mismatched or insufficiently transformed display states and saw no level transition; successful ACTION2 occurred only after later display setup."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, the right white/off-white glyph is an immediate win trigger or a carried key that can simply be transported to the left chamber.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Rejected: covering the white glyph hid/restored it and changed the lower-left display but did not complete the level; after moving away it reappeared, and routes with white contact plus upper-yellow still had blocked chamber entries."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 2, matching the lower-right chamber target shape is sufficient even if the bottom-left code remains orange.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Rejected by controlled contrasts: three routes reached a target-shaped orange code and chamber approach but did not advance the level; later successful routes used blue target-shaped code."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 2, either yellow pickup is a completion goal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Rejected: yellow glyph entries refilled the bottom timer and left level 2 unfinished in the physical winner and successful siblings; completion occurred later after code setup and chamber ACTION2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 2, making the code blue with the initial/wrong shape is sufficient for the lower-right chamber or portal route.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Rejected at least for the observed wrong-shape blue state: one route used the center glyph to make the code blue but did not complete when the top-right portal placed the player near the lower-right chamber; the route later depleted timer/GAME_OVER rather than completing."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 2, the blue target-shaped code display alone instantly completes the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Rejected: the physical winner and successful siblings reached the blue target-shaped code while level 2 remained active; the level advanced only after later chamber positioning and ACTION2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 2, reaching the lower-right chamber approach with insufficient timer is enough to win.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Rejected: the winner and successful sibling traces show low-timer approaches or exact-code approaches that rolled back/reset before completion, while later enough-timer routes completed only after reaching the chamber and pressing ACTION2."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact spatial relation between the 5x5 block and the upper framed pattern triggers completion: crossing a boundary, entering a chamber cell, matching/overwriting specific cells, or pressing into a lock after satisfying a display state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what is the full deterministic transformation rule applied by the right white/off-white glyph to the bottom-left display for each entry direction and prior code state?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact movement/contact geometry triggered completion on the final ACTION2: entering the chamber, aligning with a specific chamber cell, crossing the chamber boundary, or executing a check while already partly overlapped?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what is the exact transform rule of the upper-right white/off-white glyph for each entry direction and prior code color/shape? Reports agree on the visible pattern sequence but use different approach directions in different routes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what exact chamber position or depth triggers completion, given that the physical winner reached the top portion of the lower-right chamber without completing but one further ACTION2 completed?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, is the upper-right portal/slide an alternate route convenience, a required chamber positioning mechanism for some route states, or avoidable through the physical winner's lower-right descent path?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, are both yellow pickups necessary for a successful route, or were they used only to maintain enough timer for the observed physical winner and sibling routes? What is the minimal successful timer/refill ordering?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what exact timer threshold and context causes rollback/reset versus GAME_OVER, and how do the bottom-right red reserve/attempt markers determine how many rollbacks are available?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, is an exact blue target-shaped bottom-left code strictly required for chamber completion, or are other untested code patterns/colors accepted? Orange target shape and blue wrong shape were insufficient in supplied contrasts, but not all states were tested.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 movable actor position is the 5x5 color-12/color-9 block. When destination space is open, ACTION1 moves it up by one 5-cell tile, ACTION2 down, ACTION3 left, and ACTION4 right; vacated footprint cells restore to the underlying floor or marker colors.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 bottom color-11/yellow strip state tracks many ordinary movements by losing a two-cell column, but sibling traces showed exceptions for blocked upper pushes and marker/switch-triggering moves. No trace established a required strip value for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 contains a small color-0/color-1 marker/switch. Moving the block onto it hides the marker under the block, changes a remote lower-left display, and the marker can reappear after the block leaves while the remote display remains changed. The marker interaction alone does not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 completion is tied to the upper framed pattern/chamber after marker/display interaction. Successful routes ended with ACTION1 from an upper target/lock state; partial upper approach or overlap alone was not immediately sufficient.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 controllable actor is the 5x5 orange/blue block. ACTION1 moves it up, ACTION2 down, ACTION3 left, and ACTION4 right by one 5-cell tile when passable; blocked moves can leave it stationary.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The bottom-left blue/black motif is a visible code display, and the left in-maze black/blue chamber contains a visible target pattern. Successful routes reached a state where the bottom-left display matched the chamber pattern before final chamber descent; a failed sibling independently observed the matched display state without completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The left black/blue chamber/receptacle is completion-relevant but locked or blocked under earlier display states. Downward attempts from the top approach with nonmatching or insufficiently transformed display left the block stationary and level 1 unfinished; after successful setup, ACTION2 descent into/toward the chamber advanced the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The right white/off-white glyph on level 1 is temporarily occluded when the block covers it and reappears when the block leaves. Covering or entering it changes the persistent lower-left blue/black code display, while level 1 remains active.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has a bottom yellow meter consumed by many actions. The upper-left and lower-right yellow glyphs act as refill/pickup states: entering them restores many bottom-meter yellow cells and does not itself complete the level. Meter exhaustion can instead produce a soft reset/respawn with red-reserve loss.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 controllable actor is the 5x5 orange/blue player block. Normal ACTION1/ACTION2/ACTION3/ACTION4 inputs move it up/down/left/right by one 5-cell tile through passable corridors; blocked actions can leave position unchanged while still consuming timer.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The bottom-left code has separable color and shape state. The lower-right chamber contains a visible blue motif with target shape 00000/01010/01000/01110/00000. Successful level-2 routes reached a blue code with that target shape before completing; contrasts showed target shape while orange and blue wrong shape were not sufficient.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Lower-right chamber occupancy/progression is completion-relevant. In the physical winner, entering the upper/top portion of the lower-right chamber area did not complete level 2; one further ACTION2 from the lower-right chamber approach advanced level_before=2 to level_after=3. Successful siblings likewise completed on ACTION2 after code setup and chamber positioning.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-middle multicolor glyph changes the bottom-left code display's color while preserving the visible downsampled shape. Successful routes used it to turn the code blue; a failed route additionally observed repeated color cycling through blue, green, red, orange, and back to blue, still preserving shape.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 2 reset/start-like layout is a maze with a 5x5 orange-over-blue player near the lower-left, a bottom-left orange code display, a lower-right black chamber with blue target motif, two yellow refill glyphs, a lower-middle multicolor glyph, an upper-right white/off-white glyph, a bottom yellow timer, and bottom-right red reserve/attempt markers. Timeout/RESET-like events restore player, timer, pickups, and orange initial code while leaving level 2 unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A timeout/rollback state exists on level 2. After low or depleted timer, later actions can return the player to the start, refill timer, restore pickups, reset the code to orange, and consume red reserve/attempt markers while the level remains active. One successful sibling also observed a later depleted-timer GAME_OVER context, so the exact depletion outcome is context-dependent.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "At the top of the left vertical shaft, an ACTION1 upward input triggers a nonlocal/animated transport from the left shaft to an upper corridor around the middle/top of the board rather than a simple one-tile upward move. This transport remains nonterminal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Some successful sibling routes used an upper/right white strip or top-right portal/slide to place the player at or just above the lower-right chamber approach. This positioning did not itself complete the level; a later ACTION2 was still needed. The physical winner's supplied report establishes a lower-right chamber descent but does not require replacing its route with this sibling portal route.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The upper-right white/off-white glyph changes the bottom-left code display's shape while preserving its current color. Across routes, the visible sequence included the initial shape 00000/01110/00010/01010/00000, an intermediate shape 00000/01010/00010/01110/00000, and a target shape 00000/01010/01000/01110/00000 that matches the lower-right chamber motif.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two yellow glyphs act as timer refills. Entering their footprints covers/removes the glyph and restores many bottom yellow timer cells while leaving level 2 unfinished. They are route resources rather than immediate completion triggers.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The bottom yellow timer/bar usually decreases by four yellow cells per accepted action, including many ordinary moves and some blocked/no-position-change actions. Timer depletion can trigger rollback/reset-like behavior instead of completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

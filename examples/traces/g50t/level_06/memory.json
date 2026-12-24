@@ -1,0 +1,574 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "g50t",
+  "level_index": 6,
+  "after_level": 5,
+  "card_count": 56,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint lineage through level 5 consists of six winner transitions. The level-5 physical winner transition is the winner's own, not the other successful sibling's or any failed sibling route.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Observed completions through level 5 are consistent with the active blue block reaching a fixed blue socket/C-like component after level-specific setup, but the exact final overlap/contact relation remains unresolved because completion actions immediately transition to the next level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Through level 5, bottom-strip or meter changes occur during movement, blocked/no-op actions, and ACTION5 transitions without being the immediate win signal. Level 5 completion occurred on final ACTION4, not on a standalone bottom-strip change.",
+      "observed_levels": [
+        0,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across observed levels through level 5, ACTION5 is a route/timeline commit, switch, reset, replay, or cycle mechanism rather than a direct final completion confirmation. Level 5 again completed on a directional move, while ACTION5 uses recorded routes or changed slots and remained on level 5.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 4, the physical winner's observed successful setup used two committed helper routes, first red-cap and then right-purple-cap, before the final active lower-route traversal. This remains a scoped historical level-4 observation and is not automatically advice or a necessity claim for level 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Simple direct routes to the level-5 socket area were blocked before the required route/gate setup: direct descent/leftward movement from the right side was blocked by geometry, and the central lower route was stopped by the lower horizontal yellow component.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, directional actions move the active blue block when passable, and successful blue movement advances the green hollow block along a separate route-dependent track; no-op or blocked moves do not reliably advance green.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "When green reaches the middle/top and left/top yellow trigger positions after red-holder setup, the corresponding vertical yellow posts reshape; successful routes used the resulting vertical/left-side passage areas to reach the lower-left/lower-yellow route.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower horizontal yellow component blocked clean/direct approaches from above in multiple trajectories. Successful level-5 evidence shows the route eventually engaged or shifted the lower yellow area from the left/lower route before the final rightward socket approach.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, recording routes that hold the lower red caps can keep red structures shifted/open while active blue moves separately, allowing green to traverse the upper red-gate lane. This is a setup mechanic, not an immediate win condition.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful level-5 trajectories completed after the active blue reached the prepared lower-horizontal/right-side socket approach and then executed a final rightward ACTION4. The exact route setup differs in detail, so this supports the final approach predicate more strongly than any single-route minimality claim.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two red-cap replay holders plus green traversal/top-yellow-post changes were not by themselves sufficient in observed routes: failed variants still could not pass the lower horizontal yellow from above, and successful routes required additional vertical-yellow/lower-left/lower-yellow manipulation before completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 5 on ACTION4 from the lower socket approach; the preceding state was still level 5 and the following state was the next-level board.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The physical winner's observed completion followed three ACTION5 recordings, including two red-cap holders and a lower-yellow-trigger recording, before the final active route. This is sufficient for the winner's route but does not prove that exactly three recordings, that order, or every action in those routes is necessary for all level-5 completions.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed siblings showed that the right-side/bottom-right pocket is not a simple direct socket entry: leftward movement toward the fixed blue socket from that side was blocked even with red replay setup in one trajectory and in direct right-shaft probes.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling evidence established a useful boundary: two red replay holders and green traversal/top-yellow changes are not enough by themselves to solve level 5 or open the lower horizontal yellow for a direct downward approach.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed routes also showed that red cap interaction and green disappearance or passage through red regions are not standalone completion events: red reshaped and green could disappear or pass upper red areas while yellow and the level state remained unresolved.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling routes showed that ACTION5 after multiple recorded routes can cycle or clear visible clone setups rather than plainly preserving all prior clones, so extra ACTION5 presses should not be assumed to add unlimited passive holders.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed siblings repeatedly confirmed that reaching the central position above the lower horizontal yellow and pressing down was insufficient when the lower yellow had not been prepared or shifted; the action was blocked or only changed the meter.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row strip or meter is the immediate completion condition.",
+      "observed_levels": [
+        0,
+        4,
+        5
+      ],
+      "limits": [
+        "Levels through level 5 show bottom-strip changes during non-completing movement, blocked/no-op actions, ACTION5 transitions, and exploratory branches. Level 5 completed on ACTION4 from the lower socket approach, not on a standalone meter change."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pressing ACTION5 is the final completion confirmation.",
+      "observed_levels": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "limits": [
+        "ACTION5 repeatedly committed, switched, reset, replayed, or cycled route state without completing. The level-5 physical winner completed on ACTION4, while ACTION5 at the lower-yellow-trigger state remained on level 5 and set up a later route."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, occupying the purple endpoint alone directly completes the level or allows simple ACTION2 downward traversal.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "This prior rejected level-4 claim remains rejected: one agent reached the purple endpoint without completion or direct downward traversal, while the winner used the purple endpoint as a committed support/transfer-related state before later lower-route completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the active block occupying the red cap can directly continue downward through the red column to solve.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "This prior rejected level-4 claim remains rejected: one trajectory showed red reshaping when the active reached the red cap, but downward movement through the red column did not occur or complete; the winner used a replay-supported lower route instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, red cap occupation or green entering/disappearing in red areas directly solves or directly changes lower yellow.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Failed traces show red reshaping and green passage/disappearance without yellow change or level completion. In successful traces, red cap holders are only a setup for later green/yellow and lower-route work."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, the direct clean route through the central lower corridor and down through the lower horizontal yellow is sufficient.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Multiple trajectories reached the position above the lower horizontal yellow and ACTION2 downward was blocked or only changed the meter. Successful routes required additional setup and lower-yellow manipulation before final approach."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, any third or later ACTION5 necessarily preserves all earlier clones and adds another persistent visible holder.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Sibling traces showed later ACTION5 uses after multiple routes clearing or cycling visible clone setups, and the winner's lower-yellow ACTION5 changed board/UI and set up a later route but did not prove unlimited clone preservation."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, pressing or entering the upper yellow posts from below is sufficient to open the lower yellow barrier.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Sibling failed routes approached upper yellow from below or under-cap positions and found ACTION1 blocked with no yellow/lower-gate opening. Successful routes used green-triggered vertical post changes and then used the vertical/left-side route, not simple underneath pressing."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, the right-side/bottom-right shaft provides a simple direct entry into the fixed blue socket.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Direct probes from the right-side shaft or bottom-right pocket were blocked by alignment/terrain or no-op movement, including a red-replay setup in one trajectory. The successful approaches used the prepared lower-horizontal/right-side route after lower-yellow manipulation, not a simple right-shaft left entry."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, two red-cap replay holders alone are sufficient to complete the level or open the lower horizontal yellow for direct descent.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Two red-cap holders enabled green to traverse the upper red lane, but failed variants still found the lower horizontal yellow blocked from above. Successful routes required further yellow/left-lower/lower-yellow steps before the final socket approach."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For levels 0-5 generally, what exact geometry defines the fixed blue socket/C completion relation on each level, given that observed completions immediately load the next level rather than showing a stable solved overlap frame?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, what exact purple-network rule made ACTION4 relocate the active block into the lower purple-framed area: purple endpoint clone timing, active position, route order, red state, yellow state, or a combination?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-5 ACTION5 slot-cycling rule determines when later ACTION5 presses preserve, clear, overwrite, or cycle away visible replay clones?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were both red-cap replay holders strictly necessary on level 5, or were they one observed way to let green traverse the upper red/yellow-trigger network?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact lower-yellow state or timing permits the final lower-horizontal/right-side socket approach: active contact from below/left, a stored lower-yellow route, green/yellow timing, replay timing, or a combination?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the physical winner's lower-yellow-trigger ACTION5 recording strictly necessary, or could another synchronization reach the same pre-win lower socket approach without recording that third route?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do bottom-row meter/timer changes have any causal role in replay synchronization or completion, or are they only incidental UI/timeline changes during blocked and successful actions?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact role does the green hollow block have beyond the observed yellow-post reshaping: is it only a timed trigger for vertical yellow geometry, or does it also need to hold a state during the lower-yellow/final route?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why does the right-side/bottom-right socket-adjacent pocket remain blocked from simple leftward entry, and how does the prepared lower-horizontal/right-side approach differ geometrically from that failed pocket approach?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial contact or overlap between the active blue block and the fixed blue socket-like shape caused ACTION4 to advance from level 5 to level 6?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Observed completions through level 5 remain consistent with the active hollow blue block reaching a separate fixed blue C/socket-like component after level-specific route/gate setup. The exact final contact or overlap geometry remains unresolved because completion immediately loads the next level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across observed levels through level 5, the active hollow blue block moves on a coarse lattice under directional inputs when the requested destination is passable; the same inputs can be blocked by local walls, voids, colored gates, or socket-approach geometry.",
+      "observed_levels": [
+        0,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The bottom-row strip is a persistent action/timeline/meter-like state. It can change during successful movement, blocked/no-op moves, and ACTION5 transitions; such changes are not by themselves spatial movement of the active block or the immediate completion condition.",
+      "observed_levels": [
+        0,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across observed levels through level 5, ACTION5 behaves as a route/timeline commit, switch, reset, replay, or slot-cycle action rather than as the final completion confirmation. It changes slot/UI state, can reset active control to a start-like position, and can create gray/color-2 replay bodies on later actions.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Colored red, yellow, and purple structures across observed levels are dynamic gate, trigger, transfer, or passage states rather than fixed decoration. On level 5 specifically, red cap occupancy reshapes red structures, green-trigger timing reshapes upper yellow posts, and lower yellow geometry controls access to the final lower socket approach.",
+      "observed_levels": [
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 5, ACTION5 records or cycles a route/timeline, changes top-left slot UI, returns active control to a start-side position, and later creates gray/color-2 replay bodies that can hold earlier route positions while active blue moves separately. Extra ACTION5 uses in some multi-route states can cycle or clear visible clones rather than simply preserving every prior clone.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 5, blocked movement attempts can leave board geometry and active position unchanged while sometimes changing only a bottom-row meter cell. These blocked actions did not complete the level, but they remain visible state changes when the meter changes.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 5, successful active-blue moves also move the green hollow block along its own route-dependent upper/right track; blocked/no-op actions do not reliably advance green. Green movement is not simply the same direction as blue: examples include blue down with green up, blue left with green up, and later green sliding left along the top track.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 completed only after the active blue reached the prepared lower-horizontal/right-side socket approach and took a final rightward ACTION4. Both successful level-5 trajectories ended on an ACTION4 transition to level 6, while exact final contact geometry is hidden by the next-level redraw.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 5, when green reaches the middle/top and left/top yellow trigger positions, the corresponding vertical yellow components visibly shorten, shift, or reshape. These changes open vertical-yellow passage opportunities but do not immediately complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 5 clean entry/reset layout contains an active hollow blue block in the right-side chamber, a green hollow block in the upper-right/top track, two red vertical structures, two tall yellow posts plus a lower horizontal yellow component, and a separate fixed lower-right blue C/socket-like shape.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower horizontal yellow component blocks direct descent from the central/lower approach in clean or insufficiently prepared states. Successful evidence shows the active later reaches and changes the lower yellow area from the left/lower route before the final socket approach, but lower-yellow manipulation alone did not instantly complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 5, active or replay occupation of the lower red cap/trigger regions visibly reshapes the corresponding red vertical structures. Storing red-cap routes can produce gray replay holders on the two red caps while active blue moves elsewhere.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "RESET on level 5 restores the clean board layout, clearing exploratory placements or visible replay bodies and restoring green/red/yellow positions without advancing the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "With both lower red caps held by recorded routes, the red structures remain shifted/open enough for the green hollow block to traverse the upper red-gate lane. This state is useful for later yellow interactions but was not by itself a completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After green-triggered yellow-post changes, active blue can use vertical-yellow/left-side passage areas, descend through the left-side route, and reach the lower-left or lower-horizontal approach region.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The physical winner's successful level-5 route used a setup with two red-cap replay holders and a later lower-yellow-trigger route recorded with ACTION5 before the final active route reached the lower socket approach. This establishes the observed winner's sufficient sequence, not strict necessity or minimality.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    }
+  ]
+}

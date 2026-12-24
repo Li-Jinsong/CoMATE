@@ -1,0 +1,204 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sb26",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 21,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 after the filled-panel state caused a large scene change and advanced the analyzed level from 0 to 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 was coordinate-sensitive in one trajectory: bottom-tile coordinates selected/highlighted a color tile, while central-slot coordinates placed the selected color into a central slot.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Filling all four central slots alone did not automatically complete the level in one trajectory; completion was observed only after the subsequent ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The y=53 horizontal line visibly updated after each central-slot placement, changing far-right cells from color2 to color3 as placements accumulated.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The initial top-row motifs had the same color order, 9, 14, 11, 15, as the successful central slot contents in one trajectory, but the evidence does not establish whether those motifs are the required clue or target rule.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In one trajectory, having the central panel filled with colors 9, 14, 11, and 15, followed by ACTION5, was sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The five failed sibling trajectories provide coverage abstention rather than mechanic counterexamples: after RESET they did not execute any non-RESET gameplay action among ACTION5, ACTION6, or ACTION7 before error/termination.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling all four central slots by itself completes level 0 automatically.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the winner trajectory, the fourth placement left the level in a non-completed filled-panel state; the observed completion occurred only on the following ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The failed sibling trajectories contradict the ACTION6 selection/placement mechanic or the ACTION5 filled-panel completion transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Those failed routes contain no visible non-RESET gameplay actions after initialization, so they supply no action-effect counterexamples."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Unexecuted failed-route plans to try ACTION5, ACTION6, or ACTION7 are evidence of those actions' effects.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The failed reports explicitly state that the candidate tests were not carried out; plans without gameplay transitions are not benchmark-visible action-effect evidence."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What, if anything, does ACTION7 do on level 0? It was visible as an available action at initialization, but no supplied benchmark-visible transition exercises it.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is matching the top-row motif order required, or was the observed successful order 9, 14, 11, 15 only one sufficient final configuration?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Would ACTION5 do nothing, fail, or advance under an empty, partially filled, or incorrectly filled central panel state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the y=53 progress-line change a required completion variable, a visual progress indicator, or merely a correlated side effect of slot placement?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the order of selecting and placing colors matter, or only the final central slot contents at the time ACTION5 is pressed?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Selectable bottom color tile state: ACTION6 on bottom colored tiles produced a color0 highlight around the clicked tile without immediate level completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Central slot contents: after a bottom tile was highlighted, ACTION6 on a central slot filled that slot with the selected color; the observed successful fills were color9, color14, color11, and color15 in the four central slots.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level/reset state: RESET produced the level-0 initial state with state NOT_FINISHED and available actions ACTION5, ACTION6, ACTION7, and RESET.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Initial visible layout: a top color-5 bar contains four colored motifs in order 9, 14, 11, 15; a central color-8 framed panel contains four color-2 2x2 squares; a full-width color-2 horizontal line appears at y=53; and bottom 4x4 colored tiles are arranged 14, 15, 9, 11.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Progress-line marker: each successful central placement changed one far-right cell of the horizontal line at y=53 from color2 to color3, moving leftward from x=63 through x=60 across the four placements.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Submit/advance state: ACTION5 was exercised only after the four central slots were filled, and in that filled-panel state it advanced from level_before=0 to level_after=1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

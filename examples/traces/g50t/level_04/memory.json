@@ -1,0 +1,539 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "g50t",
+  "level_index": 4,
+  "after_level": 4,
+  "card_count": 52,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Through level 4, bottom-strip/meter changes occur during movement, blocked/no-op actions, ACTION5 transitions, and exploratory branches without being the immediate win signal. Level 4 completion occurred on the final ACTION1 transition.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint lineage through level 4 consists of five winner transitions. The level-4 winner transition is the final ACTION1, not any sibling's failed or hypothetical route.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Observed completions through level 4 remain consistent with reaching a fixed blue socket/C-like component after level-specific gate setup, but the exact final overlap/contact geometry is still unresolved because completion actions immediately transition to the next level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across observed levels through level 4, ACTION5 acts as a route/timeline commit, switch, reset, replay, or cycle mechanism rather than a direct final completion confirmation. Level 4 again completed on a directional move, while ACTION5 uses in the winner and failed sibling remained on level 4.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 3, a sufficient observed solution pattern was two committed support routes before the final active route: one ending at the right red trigger and one ending at the top-right purple cap, followed by active traversal through the red-opened passage and purple transfer to the lower corridor. This remains scoped to level 3 and is not automatically advice for level 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, ACTION5 commits/stores routes and resets the active block to the start area; after commits, gray replay clones can appear and advance separately from the active block.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, ACTION1/ACTION2/ACTION3/ACTION4 function as up/down/left/right movement inputs for the active hollow blue block when the requested lattice step is passable, while the same inputs can be blocked by local gate or wall state.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After the level-4 purple relocation, the winner's active block followed the lower route by ACTION3, ACTION2, ACTION3, ACTION3, ACTION3, ACTION3, ACTION3, ACTION1, ACTION1; only the final ACTION1 completed the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "In the physical winner after the later start-like state, a committed middle-yellow helper route was not part of the final winning setup; the successful observed setup committed the red-cap route and purple-cap route before the final active lower-route traversal. This does not prove middle-yellow routes are generally impossible or useless.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-4 purple endpoint/cap is a support or transfer-related state rather than a direct completion point: active occupation of the endpoint did not complete or allow direct ACTION2 downward in one trajectory, while the winner committed a purple-cap route and later used ACTION4 to relocate the active block into the lower purple-framed area.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-4 red cap/top behaves as a support trigger: occupying it reshapes/opens the red component, but the same active block did not move directly downward through the red column in one trajectory; the winner is consistent with a replay clone holding the red shifted/open while the active block uses the lower route.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "Two recorded helper routes were sufficient for the observed level-4 winner, but the supplied successful evidence does not prove that exactly two helper routes, their order, or every action in their routes is strictly necessary for all completions.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified level-4 completion occurred after two ACTION5 route commits: first a route ending on/over the red cap, then a route ending on/over the right purple cap, followed by a final active route through the lower corridor.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 4 on ACTION1 after the active block traversed the lower route; the immediately prior ACTION1 did not complete.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, yellow triggers/components change visible board geometry: the upper yellow changes after ACTION1 from the start-like position, and the middle/lower yellow changes when the active block moves onto it with ACTION2.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "No other successful level-4 sibling route was supplied. Therefore level-4 completion predicates are supported by the physical winner only; sibling evidence on level 4 is limited to visible local facts and failed-approach contrasts.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row strip or meter is the immediate completion condition.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Levels 0-4 show bottom-strip changes during non-completing movement, blocked/no-op actions, ACTION5 transitions, and exploratory branches. Level 4 completion occurred on final ACTION1, not on a standalone bottom-strip change."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pressing ACTION5 is the final completion confirmation.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "ACTION5 repeatedly commits, cycles, resets, or wraps slot/replay state without completing. Level 4 winner completed on final ACTION1, and level-4 ACTION5 commits at the red and purple cap remained on level 4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, a top-right purple cap occupant or clone by itself opens the red passage or directly completes the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Level-3 purple-cap occupancy changed or covered purple cells but direct downward movement from the cap was blocked, ACTION5 from the cap did not win, and a purple-cap clone alone did not open the left red gate."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, the right red trigger/cap alone is sufficient to complete or let the same active block solve.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Level-3 traces showed active occupation of the right red cap opens the red network but leaves that active block blocked from directly traversing the opened passage; successful routes used a replay holding red while a different active block used the left passage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, a committed middle-yellow helper route was required in the physical winner's final successful segment after the start-like state.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The winner's final successful segment after the later start-like state committed a red-cap route and then a purple-cap route before the final active route; a committed middle-yellow helper was not part of that observed winning segment. This does not prove middle-yellow is globally useless."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, every third ACTION5 necessarily adds a third visible passive full-size replay clone.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "In one trajectory, after two replay roles were visible/used, ACTION5 at or near the purple endpoint made visible full gray clones disappear and reset/cycled the active to the start area while the level remained unfinished. This rejects the unconditional visible-third-clone claim, though exact slot cycling remains unresolved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, occupying the purple endpoint alone directly completes the level or allows simple ACTION2 downward traversal.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "One agent reached the purple endpoint and changed the purple component, but ACTION2 from that endpoint produced no grid change and did not complete. In the winner, the purple endpoint was used as a committed support route before a later active relocation, not as direct completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the upper purple frame alone opens the lower purple route without a separate purple-endpoint support state.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "One agent observed ACTION2 from the upper purple frame without a separate visible endpoint-holding replay; it did not move through to the lower purple frame or complete, only changing the bottom meter. The winner's lower-purple relocation occurred after a committed purple-cap route."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4 from a clean state, a red-trigger route plus a purple-endpoint route without yellow support is already sufficient to reach the upper purple frame and solve.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "One agent tried red-plus-purple-only plans after reset; in both no-delay and one-delay versions, the active ended at the red cap rather than the upper purple frame and ACTION4 produced no meaningful progress or level transition. This failed-route contrast only rejects that tested clean plan, not all possible synchronizations."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the active block occupying the red cap can directly continue downward through the red column to solve.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "One trajectory shows the red component reshaped when the active reached the red cap, but ACTION2 from that same position did not move through the red column and did not complete. The winner instead used the red shifted/open state during a later replay-supported lower route."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For levels 0-4 generally, what exact geometry defines the fixed blue socket/C completion relation on each level, given that observed completions immediately load the next level rather than showing a stable solved overlap frame?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exactly does the bottom-row meter/strip encode across levels: action budget, timeline tick count, replay phase, route-recording indicator, or a combination?",
+      "observed_levels": [
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact semantic difference, if any, exists on level 4 between committing at the middle-yellow trigger and committing the continuous red-cap route used in the final successful attempt?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How exactly do level-4 replay clones advance relative to live movement and blocked/no-op actions, and when do clones hold final positions versus disappear, overwrite, or become active through cycling?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact board contact or spatial relation caused the level transition: lower-left socket entry, partial overlap, center alignment, adjacency, or another condition hidden by the immediate next-level frame?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are two helper routes required in all level-4 solutions, or are they only sufficient for one agent's observed successful route?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the upper yellow shifted/open state necessary for the final successful red-first level-4 route, or was it incidental persistent geometry from earlier exploration?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact level-4 ACTION5 slot-cycling/wrapping rule after two committed routes, especially when additional ACTION5 presses remove visible clones or return to a start-like UI?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact purple-network rule on level 4 makes the later ACTION4 relocate the active block into the lower purple-framed area: purple endpoint clone timing, active position, route order, red state, yellow state, or a combination?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Four level-4 sibling trajectories contain only entry inspection/no submitted level-4 gameplay actions. They preserve a coverage abstention: no dynamic mechanics or failed approaches should be inferred from those traces.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Through levels 0-3, ACTION5 is a route/timeline commit, switch, replay, reset, or cycle action rather than a direct final confirmation. It changes slot indicators, can reset the active block to a start-like state, and can create gray replay/clone behavior on later actions.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Through levels 0-3, the controllable hollow blue 5x5/ring-like block moves on a coarse lattice when the requested destination is passable; directional inputs can also be blocked by local walls, colored gates, or unavailable socket approaches.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Through levels 0-3, observed completions occur after the active hollow blue block reaches a separate fixed blue C/socket-like component through the level-specific opened route, but the exact final overlap/contact geometry remains unresolved because completion immediately loads the next level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Through levels 0-3, the bottom-row strip is a persistent action/timeline/meter-like state. Moving actions, blocked actions, and ACTION5 transitions can change it, but those changes are not by themselves the immediate completion condition.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Through levels 0-3, colored red/yellow/purple components behave as dynamic gates, triggers, or transfer structures rather than fixed decoration. Active or replay occupation can open, shift, shorten, restore, cover, or mistime passage states.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 ACTION5 stores/commits routes, changes top-left slot/UI colors, resets the active block to the start area, and later permits gray replay/clone blocks to advance separately from the active blue block. In the failed sibling, an ACTION5 after two replay roles removed visible full gray clones/cycled the state rather than clearly adding a third passive full-size clone.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 active hollow blue block position. The block moves one 6-cell lattice step when paths are open; observed directions include ACTION1/up, ACTION2/down, ACTION3/left, and ACTION4/right.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 blocked directional actions can leave the active block's board position unchanged while the level remains unfinished. Some blocked actions still change the bottom strip, so blocked movement is distinct from having no visible effect.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 bottom-row cells behave as an action/meter/timeline strip. Some actions change bottom-row cells without necessarily moving the active block or completing the level; the final completion was an ACTION1 level transition, not a standalone strip event.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 entry/start-like layout contains a hollow blue 5x5 active block in the upper-left start area, a separate lower-left blue frame/socket-like shape, two yellow components, one vertical red component, one large right-side purple component, top-left slot UI cells, and a bottom action/meter strip.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "After the winner's purple relocation, the active block moved through the lower route by ACTION3, ACTION2, five ACTION3 moves, ACTION1, then final ACTION1. The last ACTION1 advanced from level 4 to level 5; the exact spatial relation to the lower-left blue socket/frame remains unresolved because the completion frame transitions immediately.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 right-side purple endpoint/frame state. A route can reach the top/right purple cap/endpoint and change the visible purple component; occupying the endpoint itself does not directly complete or allow simple downward movement. In the winner, after a committed purple-cap route, a later ACTION4 relocated the active block into the lower purple-framed area while changing the purple component shape/count; that relocation did not immediately complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 red top/cap trigger state. Moving the active block onto/over the red cap reshapes the red component into a shorter/shifted/open pose, but the active block holding the cap was not able to move directly downward through the red column in the failed sibling. In the winner, a replay clone occupied the red-cap area while the red component was shifted/open during the final lower-route traversal.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 committed gray replay clones can appear and advance along earlier recorded routes while the active blue block moves along a later route. The winner's final route shows replay clones advancing through earlier red and purple routes while the active block moves separately.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The physical winner's successful level-4 attempt used two observed ACTION5 route commits before the final active route: first a route ending on/over the red cap, then a route ending on/over the right purple cap, followed by an active lower-route traversal. This establishes sufficiency in the observed winner state, not strict necessity.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 yellow components are dynamic geometry/trigger states. ACTION1 from the start/upper-left position shifts the upper yellow component, and ACTION2 onto the middle/lower yellow component shifts that component. The successful final route did not use a committed middle-yellow helper after the later start-like state, while the failed sibling indicates yellow support may be important for reaching the upper/right purple route from a clean start.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+Return JSON only in one of these forms.
+
+Request evidence:
+{
+  "status": "request_evidence",
+  "working_summary": "short explanation of what still needs verification",
+  "requests": [
+    {
+      "request_id": "q1",
+      "tool": "get_frame|compare_frames|get_event_window|get_call_slice|search_trace",
+      "args": {}
+    }
+  ]
+}
+
+Finish:
+{
+  "status": "final",
+  "report": {}
+}
+
+At most four requests may be made in one turn. Evidence tools are read-only.
+Do not request game source, arbitrary files, hidden state, future outcomes, or
+new gameplay actions. Every factual claim must cite supplied evidence refs.

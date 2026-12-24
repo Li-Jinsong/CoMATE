@@ -1,0 +1,507 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "vc33",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 53,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the available successful level-0 trajectories, the final transition to level 1 was an ACTION6 on the lower far-right color-9 block region, following earlier lower-color-9 interactions that had not yet completed the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical level-0 checkpoint was produced by the physical winner, completing on ACTION6 at (61,33) after prior same-coordinate lower-color-9 clicks had left level 0 unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 successful siblings beyond the physical winner showed repeated upper-color-9 activation is not merely a two-state toggle: additional upper-pad clicks could advance the upper boundary and lower object through multiple positions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-1 completion is consistent with a candidate alignment relation in which the lower movable color-14/green face is advanced toward the fixed color-14 insert at x28-30/y40-44. This remains mixed because the final old-level winning geometry is not directly printed before the transition to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across all six available successful level-1 trajectories, the final level-1-to-level-2 transition occurred on an ACTION6 click on the lower-left lower/bottom color-9 control around y=45/46, not on a direct click of the movable plug or fixed insert.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 1, the lower pair of far-left color-9 blocks move the lower plug horizontally when enabled, but repeated lower-right movement clicks can stall until an upper/middle gate click changes the corridor state and re-enables progress or completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical level-1 checkpoint was produced by the physical winner, completing on ACTION6 at approximately x=1,y=45, after the lower movable component was at x24-26/y52-58 and after an upper-wall lower color-9 click.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 siblings showed that the upper member of the upper-left color-9 pair around y=17/18 also controls an upper/middle terrain gate: it changed a far upper-right vertical strip and a middle-left strip while leaving the lower plug unmoved and level 1 unfinished.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 sibling routes tested direct non-blue targets more broadly than the physical winner: clicks on the lower movable object, fixed green/color-14 insert, and plain area ahead of the lower plug did not move the puzzle body and did not immediately complete the level, usually changing only the top-row marker.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 bottom blue pads act as reservoir/valve controls: effective clicks transfer visible white/gray material between adjacent chambers and move the attached colored marker/cap rows in 2-row increments; the same control can later be blocked by capacity or pocket position.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Repeated colored-marker movement in level 2 depends on intermediate white/gray pocket or bridge state. Middle transfer controls can shift pocket material without directly moving colored markers, and those shifts re-enable later green or purple movement that otherwise stalls.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical level-2 checkpoint was produced by the physical winner. It completed on ACTION6 at (12,56), with level_before=2, level_after=3, and completed_analyzed_level=true; the action immediately before it still left level 2 incomplete.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Purple and yellow row alignment alone is insufficient for Level 2 completion: the physical winner had purple/yellow aligned while green remained below its fixed row and Level 2 stayed unfinished, and multiple siblings reached comparable P/Y-aligned states without completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Simply repeating one pad until it saturates is not sufficient for Level 2. Repeated green-left, rightmost/yellow-left, purple/middle, and middle-transfer clicks can become blocked or top-row-only; successful routes require changing other reservoir/bridge variables before more progress is possible.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The rightmost/yellow-left control around x46/x47 lowers the yellow movable marker while raising the purple movable marker in 2-row steps. Siblings also showed that the opposite rightmost control around x50/x51 can reverse this coupling in enabled states.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The Level-2 win predicate is plausibly a coordinated same-color row alignment of green, purple, and yellow movable markers with their fixed inserts, combined with the reservoir/bridge state needed to make the final movement possible. This remains mixed because successful transitions redraw directly to level 3, so the exact old-level winning frame and whether bridge connectivity is part of the formal predicate are not directly printed.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All six supplied successful level-2 trajectories completed via ACTION6 blue-pad coordinate clicks after visible setup, but the final coordinate was not unique: the physical winner and some siblings ended on a green-side x12/x13 click, while other siblings ended on the rightmost/yellow-left x46/x47 control.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The top-row color-7-to-color-4 status changes are not sufficient to explain Level 2 completion: many non-winning accepted ACTION6 clicks changed that strip while the level remained NOT_FINISHED, and in one trajectory exhausting the action/timer state produced GAME_OVER rather than solving.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Some successful Level-2 siblings completed on the rightmost/yellow-left control rather than on the physical winner's green-side final x12 click. This independently shows that the final coordinate is route-state-dependent and must not be substituted into the physical lineage.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 siblings tested opposite-side blue pads not used by the physical winner. In enabled states, x16 reversed green-side movement, x28 reversed a middle/neutral bridge shift, and x50 reversed the rightmost yellow/purple coupling; in other states those same or related opposite pads could be blocked or no-change.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner route should be replaced by a sibling's shorter or more explanatory route.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Only three trajectories are marked as the physical winners for their respective levels. Sibling successes are used for knowledge support but do not alter the checkpoint-producing lineage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any ACTION6 click, or top-row color-4 accumulation by itself, is sufficient to complete these levels.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Across levels 0, 1, and 2, many ACTION6 clicks changed a top-row/status cell while leaving the analyzed level NOT_FINISHED. In Level 2, one trajectory further shows that exhausting the action/timer strip can produce GAME_OVER rather than completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A non-completing interaction had no observable effect.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": [
+        "Non-final interactions often changed visible state: level-1 lower-control clicks moved the plug, level-1 gate clicks changed gray/white regions, and level-2 blue-pad clicks moved reservoirs or colored markers. Even blocked clicks may still change a top-row status/timer cell. Lack of immediate completion is not evidence of no state change."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Green alignment alone is sufficient to solve Level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One sibling aligned the green movable strip with the fixed green strip, but the level remained NOT_FINISHED until later rightmost/yellow-left clicks advanced the remaining purple/yellow state and completed on a later action."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking colored fixed inserts, colored lock regions, or non-blue chamber areas solves Level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One sibling directly tested non-blue chambers and fixed colored insert/lock regions from late configured states; the clicks did not complete the level and did not move the puzzle body, while later successful progress came from blue-pad controls."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 2, simply repeat the same rightmost/yellow-side pad, green-side pad, or any one discovered pad until the level completes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Repeated pads can saturate or become blocked. The physical winner and siblings show rightmost/yellow-left saturation, green-left stalls, purple-control stalls, and middle-transfer no-ops; successful routes required changing intermediate reservoir/bridge state before further progress."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The final Level-2 completion action must always be the physical winner's x12,y56 green-side click.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner did complete on x12,y56, but two successful siblings completed on rightmost/yellow-left x46/x47 actions from different prepared states. This does not change the physical lineage, but it rejects a universal final-coordinate rule."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Purple/yellow alignment alone is sufficient to solve Level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner and siblings visibly reached states where purple and yellow were aligned with their same-colored fixed rows while green remained unresolved and Level 2 stayed NOT_FINISHED. These states support P/Y alignment as partial progress only."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact old-level condition triggered completion on the final lower-color-9 click: lower-cluster alignment with the fixed insert, a click count/top-row state, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact old-level geometry exists at the instant of final completion\u2014does the lower plug visibly move from x24-26/y52-58 to x28-30/y52-58 before the transition to level 2?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What precise level-1 gate/corridor condition causes lower-control stalls at x16-18, x20-22, or x24-26, and what exact upper/middle color-9 change removes or bypasses the stall?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visible marker and reservoir coordinates existed in the final pre-transition Level-2 winning frame, given that the printed post-action frame is already level 3?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is Level-2 same-colored row alignment the complete win rule, or does the formal predicate also require a particular white/gray reservoir connectivity or bridge state at the moment of final movement?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What precise capacity, source, or blockage rule causes some Level-2 pad clicks to change reservoirs while other clicks at the same pad change only the top-row status cells or no visible grid cells?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact role of the Level-2 top-row color-7-to-color-4 strip: accepted-action counter, timer/budget, status display, or part of the completion predicate?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In level 0, far-right color-9 blocks controlled a discrete horizontal board state. Upper color-9 clicks shifted/redrew upper and lower regions in one direction; lower color-9 clicks reversed or continued the progression in 4-cell-scale steps. Non-final color-9 clicks visibly changed the board while leaving level 0 unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 began as a 64x64 coordinate-click scene with ACTION6 and RESET available, a color-7 top row, a horizontal color-5 bar with a fixed color-11 insert, far-right color-9 control blocks, and a lower color-4/color-11 cluster.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-0 movable lower color-4/color-11 cluster changed horizontal position relative to the fixed color-11 insert in the color-5 bar. Completion was consistent with a final alignment-like relation, but the exact old-level solved geometry was hidden by the transition to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level-0 ACTION6 clicks visibly changed top-row cells from color 7 to color 4. This could be the only visible change for many non-board-moving clicks, while board-moving color-9 clicks also changed the top row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "All six supplied successful level-1 trajectories completed on an ACTION6 click on the lower-left lower/bottom color-9 control around y=45/46, after prior non-final lower-control moves and upper/middle gate changes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 began as a 64x64 coordinate-click scene with ACTION6 and RESET available, state NOT_FINISHED, a color-7 top row, four far-left color-9 blocks, two horizontal color-5 wall bands, a fixed color-14 insert around x28-30/y40-44, and a lower movable color-14/color-4 assembly initially near x8-14/y52-58.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The right-moving lower-left lower control can stall. At several positions, especially x20-22 and x24-26 in the winner and siblings, repeated clicks changed the top row but did not move the lower plug and did not complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower movable color-14/color-4 plug has a discrete horizontal position. The lower-left lower color-9 control around y=45/46 moves it right in 4-cell steps when enabled; the lower-left upper color-9 control around y=37/38 can move it left. Observed rightward positions include x8-10, x12-14, x16-18, x20-22, and x24-26 for the green/color-14 face.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The upper/middle far-left color-9 controls change upper and middle gray/white corridor regions without directly moving the lower plug. The lower member of the upper-left pair around y=25/26 was repeatedly observed to alter upper/middle gate columns and was used before renewed lower-plug progress or completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The same pad can be effective in one state and blocked or saturated in another. Blocked clicks can change only the top-row status strip, or occasionally show no visible grid change, while leaving Level 2 unfinished. This applies to repeated green-left, repeated rightmost/yellow-left after saturation, repeated purple/middle controls without a staged pocket, and some middle transfer attempts.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Bottom blue pad pairs act as directional transfer controls between neighboring reservoir/chamber regions. Effective clicks move visible white/gray reservoir material and can move associated colored marker/cap assemblies by 2-row increments. Opposite pads can reverse the local transfer in tested states, while saturated or unprepared states can block movement.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The movable green, purple, and yellow colored marker/cap rows are visible state variables. Across successful routes, green could be raised upward, yellow could be lowered downward, and purple could be raised or lowered depending on which neighboring transfer was used. Same-colored fixed rows provided stable visible references: green near y41, purple near y39, and yellow near y47.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 completion occurred only after coordinated manipulation of colored marker rows and white/gray reservoir pockets. The physical winner completed on a final x12,y56 green-side click after an earlier state was still unfinished; siblings also completed after non-final setup states, but not always on the same final coordinate. The observed completion transition advances level_before=2 to level_after=3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 2 begins as a NOT_FINISHED coordinate-click scene with ACTION6 and RESET available, eight 2x2 blue pads along the bottom row near vertical divider/shaft structures, white reservoir regions, and three same-color fixed/movable colored marker pairs: green fixed near y41 with movable initially near y53, purple fixed near y39 with movable initially near y51, and yellow fixed near y47 with movable initially near y29.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Intermediate white/gray pocket or bridge positions gate later colored movement. Pads around x24/x28 can shift lower white/gray pocket material between middle compartments without directly moving colored markers; after such staging, x34 can again lower purple and x12/x13 can again raise green. The winner exercised x24 storage changes, and siblings repeatedly showed that the same colored pad can become effective again only after an intermediate bridge/pocket change.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The rightmost/yellow-side left pad around x46/x47 couples two colored movements: repeated effective clicks lower the yellow movable marker by 2-row steps while raising the purple marker by 2-row steps. In sibling-tested states, the opposite rightmost pad around x50/x51 can reverse this coupling or be blocked/no-change if the enabling state is absent.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Successful Level 2 routes are consistent with a candidate target relation in which the movable colored marker/cap rows must be brought to the same rows as the corresponding fixed same-color inserts: green near y41, purple near y39, and yellow near y47. However, the exact final old-level winning frame is not printed because successful actions redraw to level 3, so this remains a mixed predicate rather than a fully observed formal win rule.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Many level-2 ACTION6 clicks changed one top-row cell from color 7 to color 4. This top-row/status strip can change even when the reservoirs or colored markers do not move; in one long route, exhausting it led to GAME_OVER before RESET restored the level-2 initial layout. The strip is therefore an accepted-action/timer/status variable, not by itself a solved-state witness.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

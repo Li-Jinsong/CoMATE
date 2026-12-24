@@ -1,0 +1,204 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tu93",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 21,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION2 is not an unconditional completion command for every observed state: in the winner route, ACTION2 after only the first ACTION4 remained nonterminal, while the final ACTION2 completed from the reached pre-final state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "From the initial level-0 frame, ACTION4 moves the movable color-9/color-4 marker rightward/eastward and leaves the level unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row color-6 strip reliably changes during movement, but whether it is a progress meter, timer, movement artifact, or part of the completion condition is unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 completion is supported as a navigation task involving moving the marker through the maze-like grid toward the lower-right color-14/green 3x3 target-like object; the exact contact or coordinate predicate remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The exact observed level-0 successful non-reset route was ACTION4, ACTION2, ACTION2, ACTION4, ACTION1, ACTION4, ACTION2, ACTION2, ACTION3, ACTION3, ACTION2, ACTION4, ACTION4, ACTION2, ACTION4, ACTION1, ACTION4, ACTION2, with the final ACTION2 completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Ordinary nonterminal moves in the winner route produced small local frame deltas, while the completion transition was visually and structurally distinct, changing 733 cells and introducing a large display change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three failed sibling trajectories provided reset/initial-frame or inspection coverage but no benchmark-visible ACTION1, ACTION2, ACTION3, or ACTION4 gameplay effects after initialization, so they should not be counted as independent support for movement-control mappings.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two failed sibling routes independently tested the one-action route RESET then ACTION4. Both observed the marker move rightward and the bottom-row strip change, but neither completed the level. This is evidence that one initial ACTION4 alone is insufficient, not evidence that ACTION4 is useless.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION2 is an unconditional win command independent of board state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the winner route, an earlier ACTION2 did not complete the level, while a later ACTION2 completed only after the intervening navigation sequence reached a different pre-final state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single ACTION4 from the initial state immediately solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner's first ACTION4 and two failed sibling one-action ACTION4 attempts all left the level in NOT_FINISHED state while changing the frame."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION4 from the initial state has no observable effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "ACTION4 visibly moved the color-9/color-4 marker cluster rightward and changed a bottom-row color-6 cell to color 0 in replicated traces."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which parts of the 18-action winner route were necessary, and which were merely the concrete path taken by the winner to reach the completing state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the full action-to-direction mappings and blocked-move behaviors for ACTION1, ACTION2, ACTION3, and ACTION4 from controlled comparable states? The failed siblings directly tested only ACTION4 from reset, while the winner route shows a successful sequence but not isolated mappings for every start-state action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the gameplay meaning of the bottom-row color-6 strip that changes during movement and also changes on the completion transition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate triggered completion: overlap with the lower-right target-like object, entry into a target tile, adjacency, or some other route-state condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The bottom-row color-6 strip is a visible state dimension that changes during movement. The initial ACTION4 changes the far bottom-right cell from color 6 to color 0, and later nonterminal winner moves also decrease visible color-6 counts by 1 or 2.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Completion state changed only on the winner's final ACTION2 from the reached pre-final route state: level_after became 1 and the frame transition changed 733 cells, unlike ordinary local marker moves.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "RESET establishes level 0 in NOT_FINISHED state with ACTION1, ACTION2, ACTION3, ACTION4, and RESET available. The visible level-0 frame is a 64x64 maze-like grid with a movable color-9/color-4 cluster near the upper-left start area, a color-14/green 3x3 target-like object near x=45..47,y=45..47, and a full bottom row of color 6.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The color-9/color-4 marker cluster has a persistent board position. From the initial frame, ACTION4 relocates the cluster rightward/eastward from the start region to approximately x=21..23,y=15..17, clearing its old cells to color 0 and filling destination color-0 cells with the same marker colors.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Nonterminal navigation moves can visibly change the frame while preserving level 0, NOT_FINISHED state, and completed_analyzed_level=False. The winner's first 17 non-reset actions were nonterminal, and the one-ACTION4 failed siblings also remained unfinished after their visible move.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The visible maze admits a coarser tile-position abstraction: after the winner's first ACTION4, the movable marker was observed at tile row 0, column 2 while the lower-right target-like object was at tile row 10, column 10.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

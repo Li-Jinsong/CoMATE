@@ -1,0 +1,669 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "wa30",
+  "level_index": 4,
+  "after_level": 4,
+  "card_count": 70,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported Level 0 completion trigger was ACTION5 after the three horizontal bar/receptacle positions were visibly occupied by block-sized placements.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four siblings provide only reset-entry/no-non-RESET-action coverage for Level 0. They support a coverage abstention, not any action-effect or completion mechanic.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level 1 completed only after a multi-piece sequence involving orange-carried parking and green manipulation of another block; the exact target occupancy predicate remains mixed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five failed Level 1 siblings submitted no benchmark-visible target-level gameplay actions after checkpoint entry. They provide coverage abstention and repeated entry-frame observations, but no mechanics or counterexamples to the winner route.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The broad Level 2 model is that all five visible black/blue blocks must be delivered, parked, or carried into valid right-side target/route positions, but the exact final slot arrangement and whether the last block must be parked versus carried remain mixed.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified Level 2 completion required more than selecting the final block: the winner selected the final fed block, remained on Level 2 through later ACTION5 route ticks, and completed on ACTION5; successful siblings independently showed analogous final ACTION5 completions.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful Level 2 siblings independently completed Level 2 with non-physical routes that also culminated in a final ACTION5 after staging/handling the last remaining block. These siblings strengthen the final-block/target-progress predicate but do not replace the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three failed Level 2 siblings provide controlled negative frontiers: partial target parking and near-but-not-functional feeder staging could leave orange waiting or trapped and the level unfinished. Their failures show insufficiency of those states, not that orange transport or target parking is wrong.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Partial Level 3 target parking was insufficient, while the broad target-fill/lower-route model is supported but mixed because the exact final hidden predicate was not isolated.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified physical Level 3 completion transition was ACTION5; the exact in-level object delta was not visible because the next frame was already Level 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five failed Level 3 siblings independently confirm green movement/toggling, orange route selection/transport/parking, target-like occupancy, lower-route frontiers, and a bottom timer/status row. They strengthen mechanics and negative frontiers but do not supply physical lineage or completed-level support.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 in Level 4 is context-dependent rather than a universal win action: it toggled, detached, parked, ticked orange, or consumed timer in non-final contexts, while the verified physical winning action was ACTION4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The broad Level 4 completion model is that all six blue-centered blocks likely must be delivered, parked, or otherwise resolved in the left target bay/route system. This is consistent with repeated failures at four and five parked blocks and the winner's completion after advancing the sixth-block state, but the exact final visual occupancy and hidden predicate remain mixed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The Level 4 bottom row is a real timer/status-like state: many accepted actions consumed it, failed routes reached GAME_OVER at depletion, and RESET restored it. It is not the sole completion condition because the winner completed only at the final block/target progression transition after many earlier timer changes.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In Level 4, directional controls move green when legal and the same accepted action can advance orange or an orange-selected block along orange's fixed route. Thus direction actions can be productive orange-route ticks while green repositions or prepares blocks.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In Level 4, merely having the final/sixth block selected, captured, or near the target-side process was not visibly enough by itself. The winner stayed on Level 4 through several near-solved ACTION4 ticks, and one failed agent captured a final block with one timer cell left but did not complete before GAME_OVER.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In Level 4, green can prepare blue-centered blocks for orange by facing/highlighting them, using ACTION5 to toggle them to white/pushable state, dragging or pushing them by movement, and using ACTION5 to detach/freeze them near feeder or route positions.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In Level 4, orange contact with eligible route blocks selects them into a black/active outline, accepted ticks transport the orange+selected-block pair, and eligible target positions park the block back to a dark/off state while the level may remain unfinished.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Partial Level 4 target-side parking is insufficient. The winner and failed siblings show states with two, three, four, and five parked target-side blocks that remained Level 4/NOT_FINISHED or timed out before completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified physical Level 4 completion transition is ACTION4: it advanced level_before=4 to level_after=5 with completed_analyzed_level=true. The immediately preceding near-solved continuation consisted of ACTION4 ticks.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five failed Level 4 siblings independently confirm the same broad mechanics seen in the winner: green movement and block toggling/dragging, orange route selection/transport/parking, target-bay accumulation, timer depletion, GAME_OVER, and RESET restoration.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several failed Level 4 routes show that blind waiting or repeated ACTION5 batching after a block parks can waste timer or even lead to GAME_OVER. However, ACTION5 remains a real tick/interaction in the right context; the failures constrain timing and state choice rather than refuting ACTION5 mechanics.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed Level 4 siblings establish strong negative frontiers for partial target occupancy: five siblings reached four- or five-parked-block target-side states that remained NOT_FINISHED or timed out. These traces support insufficiency of those partial states, not failure of the target-fill mechanic.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Failed Level 4 siblings reveal staging and ordering frontiers: final blocks staged too late, staged in an offset row, over-pulled past the feeder, or dragged onto orange's return path could cause stalls or timeout. Useful queue/pocket positions were observed, but no failed sibling validated a complete route.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Only one or two placed blocks in the Level 0 horizontal bar are sufficient for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "One- and two-block bar states remained unfinished; completion occurred only after a later three-placement state and final ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A simple movement-only route RESET -> ACTION1 -> ACTION4 -> ACTION3 solves Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "A failed sibling visibly executed that short sequence and remained on Level 0 with NOT_FINISHED status."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A checkpoint-entry, RESET-clean, or auto-reset state alone completes Levels 0-4.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Entry/reset states were NOT_FINISHED, while each physical winner completed only after later interactions and a specific transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single parked/frozen block or ACTION5 by itself completes Level 1 regardless of board configuration.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Earlier Level 1 ACTION5 uses transported or parked blocks without advancing the level; only the final context-specific ACTION5 completed Level 1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A Level 2 block staged merely near the central feeder route is sufficient for orange pickup or escape.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "A failed sibling showed near-track staging was insufficient while later staging onto the central route allowed orange selection."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Selecting the final Level 2 block, one through four parked Level 2 blocks, or ACTION5 in any configuration is sufficient for Level 2 completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The final selected block and multiple partial parked states remained unfinished; only specific final ACTION5 transitions after final route progression completed the level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The direct late push/down-right recovery of one agent's remaining lower-right central block was a complete Level 3 plan.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "One agent's route left a lower-right block/orange cluster, late recovery attempts produced no timely level transition, and the attempt timed out/reset."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "One or several parked Level 3 target blocks, the final lower selected/near-target state, or ACTION5 by itself is sufficient for Level 3 completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The winner and failed siblings show partial parking and final-lower pre-states that stayed Level 3; only the final context-specific ACTION5 completed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Capturing, selecting, or placing the final Level 4 block near the target-side process is by itself sufficient for completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "A failed agent captured the final block but stayed NOT_FINISHED and then timed out, while the winner remained on Level 4 through several near-solved ACTION4 ticks before completing."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 by itself completes Level 4 regardless of board configuration.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "ACTION5 performed many non-winning context-dependent effects in Level 4, and the physical winning transition was ACTION4 rather than ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Parking only one, two, three, four, or five Level 4 target-side blocks is sufficient for completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The winner and failed siblings all show partial target states up through five parked blocks that remained NOT_FINISHED or timed out. The physical winner completed only after the later sixth-block continuation."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A Level 4 final block can be staged anywhere near the feeder or dragged onto orange's return path without risk.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Failed routes showed late/offset staging, over-pulling, and dragging onto the return path could cause stalls or timeouts. The observations reject those route-local placements as sufficient, not the broader feeder-staging mechanic."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Blindly waiting or batching ACTION5 after Level 4 target parking is a complete or safe strategy.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Failed siblings show repeated waiting/ACTION5 batching wasting timer, failing to complete, or reaching GAME_OVER after a park. This rejects the blind pattern, not ACTION5's use in valid contexts."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "In Level 0, what is the exact role of the bottom-row marker and does completion require all placed blocks to be toggled/locked, or only the final ACTION5 after three bar positions are occupied?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact Level 1 winning-frame configuration and 2x3 target-area predicate existed immediately before or during the transition to Level 2?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 2, what exact feeder rows/positions are valid for orange pickup, and which near-column positions leave orange waiting or trapped?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 2, what exact final target arrangement existed at completion, and must all five blocks be parked or can the final block be in an eligible carried/terminal state?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which Level 3 target-slot ordering, feed ports, and lower/right handling choices are necessary versus incidental?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact in-level object change occurred on the final Level 3 ACTION5 before the engine advanced to Level 4, and what is the exact hidden Level 3 win check?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which Level 4 block order is necessary or fastest? Failed siblings explored top-before-bottom, bottom-diversion, two-block lower queues, and late final-block staging, while the physical winner proves only one historical successful continuation.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which parts of the Level 4 physical winner's earlier green preparations were necessary versus incidental? The trace proves the final route succeeded, but failed and successful-in-trajectory timing contrasts do not isolate a minimal preparation set.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Can a green-manual direct placement of a Level 4 block into a target slot complete or substitute for orange delivery, or is the orange-carry/parking process required for every counted block?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the Level 4 hidden win check require all six blue-centered blocks parked in the left target bay, six blocks resolved with the final one carried/advanced into an eligible state, or a particular arrangement of target cells plus orange/selected-block position?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which Level 4 feeder/queue positions are valid for early final-block pickup, and which row/offset/stall positions are merely near the route but too late or obstructive?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact Level 4 bottom-row timer decrement rule and GAME_OVER threshold apply, and which blocked/no-op or RESET cases consume or restore timer?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was ACTION4 specifically required for the Level 4 final transition, or would any accepted tick from the same near-solved state have advanced orange to completion?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visible Level 4 target occupancy existed on the final winning frame? The evidence verifies the level transition and the near-solved predecessor state, but the post-action frame was already Level 5 rather than a printed solved Level 4 layout.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 used green/player movement, ACTION5 block activation, block pushability, and horizontal bar/receptacle occupancy. One- and two-block bar states were insufficient; the winner completed only after three adjacent bar placements and a final ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 bottom-row color-7 to color-4 changes are a real visible state change, but their role in completion remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 has a bottom-row timer/status-like state that changes under actions and can correlate with GAME_OVER; RESET restores the clean row. It is not established as the sole completion condition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 added orange selection/transport/parking and green manipulation of an upper/right block. The winner completed after a multi-piece sequence, but the exact 2x3 target occupancy predicate was not isolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 2 has a visible bottom-row timer/status resource; it changes across play, RESET restores it, and exhausted failed routes can reach GAME_OVER. It is not the sole completion condition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 uses green directional movement, green-side block toggling/dragging, orange route selection/transport/parking, and feeder/handoff positions near the route. Blocks merely near the route can be insufficient; blocks staged on functional feeder cells can be selected by orange.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 2 progress depended on accumulating multiple block placements/handoffs into the right-side target/route system. One through four parked-block states were insufficient, and successful routes completed only after the final remaining staged/fed block was selected and advanced to the terminal state.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 has a bottom timer/status row and context-dependent ACTION5 behavior. ACTION5 can toggle blocks, tick/advance route states, no-op in unsuitable states, park/freeze pieces, or complete only in the winner's final context.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 uses legal green movement/orientation, green-facing block outline changes, ACTION5 toggles into white/pushable state, push/drag/freeze behavior, orange mover route advancement, orange block selection, selected-block transport, and target parking.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 progress involves exterior target-like pads/slots and a distinct lower/bottom orange route. Partial parking was insufficient; the winner completed only after the final lower selected block/orange pair reached the lower target area and final ACTION5 was applied. Exact hidden target predicate remains mixed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION5 in Level 4 is context-dependent: it can toggle green-facing blocks, detach/freeze white blocks, advance orange/selected blocks as an accepted tick, park/freeze selected blocks at targets, consume timer without major object changes in unsuitable states, and it was not the final winning action in the physical winner.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 has a bottom magenta timer/bar that decreases across accepted actions. When depleted, observed attempts reached GAME_OVER; after GAME_OVER, RESET restored the fresh Level 4 layout and full timer. The timer is a competing failure condition, not the sole win predicate.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4's clean/reset layout is a 64x64, 4x4 macro-tile scene with a left blue/light-gray target bay, central black guide/wall regions, an orange 4x4 pusher/carrier, a green/white 4x4 player, six dark/blue movable blocks on the right/top/bottom side, and a bottom magenta timer row.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 block staging depends on functional feeder or pickup relations, not merely proximity. Failed routes showed useful queue positions, late final-block staging, row/route offsets, over-pulls, and path obstructions that could leave orange stalled, select a block too late, or time out. These frontiers do not invalidate orange transport; they constrain timing and staging.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 green-facing block interaction uses visible block states: dark/normal blocks can become gray-highlighted; ACTION5 can toggle a gray-highlighted block to white/pushable/attached; directional movement can push or drag the white block; ACTION5 can detach/freeze it back to gray/dark without immediate completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In Level 4, directional actions moved or oriented the green/white avatar by one 4x4 tile when legal. Directional inputs could simultaneously tick orange route state, so green movement actions were not isolated from orange progress.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 completion state changed only at the winner's final transition: level_before=4 became level_after=5 with completed_analyzed_level=true. Earlier near-solved ACTION4 ticks stayed on level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In Level 4, orange advances along route-like paths on accepted ticks. When orange contacts an eligible blue-centered block on the route, the block enters a selected/black-outlined state and then moves with orange along the route. At target positions the carried block parks in the left target bay by returning to a dark/off-black outline; individual parks did not necessarily complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 progress visibly accumulates parked blue-centered blocks in the left target bay. States with two, three, four, and five parked target-side blocks were still NOT_FINISHED. The physical winner completed only after continuing from a five-parked near-solved state with the sixth block already in the orange/target-side process, but the exact final solved-frame occupancy is not separately visible.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+You build a small online observation view from one completed ARC level. This is separate
+from the full offline lineage. It does not predict transferability and never describes
+how to solve a level.
+
+Return:
+{{
+  "online_observations": [
+    {{
+      "trigger": "ACTION1|ACTION2|ACTION3|ACTION4|ACTION5|ACTION6|ACTION7|RESET|OBSERVATION",
+      "subject": "one relationally described visible entity or control",
+      "visible_preconditions": ["visible state required for this one-step observation"],
+      "effect_kind": "translate|resize|rotate|toggle|select|attach|detach|consume|restore|blocked|rollback|game_over|no_change|scene_transition|visible_state_change|other",
+      "observed_effect": "one immediate visible state delta",
+      "limits": ["one evidence-backed state boundary or empty"],
+      "evidence_refs": ["current-level ref"]
+    }}
+  ],
+  "online_frontiers": [
+    {{
+      "subject": "one relationally described mechanism boundary",
+      "known_boundary": "one directly observed blocked, contradictory, or unresolved boundary",
+      "unresolved_dimension": "one missing state variable or causal distinction",
+      "evidence_refs": ["current-level ref"]
+    }}
+  ]
+}}
+
+Include only single-step benchmark-visible action/effect observations and
+evidence-backed unresolved boundaries. Every item must cite at least one supplied
+current-level evidence ref. Working Notes and report prose are proposals, not evidence;
+query trace evidence when needed.
+
+The input identifies the verified physical transition action. Emit at least one
+`scene_transition` observation for that exact one-step event. Describe only the visible
+subject/relation immediately before the action and the immediate replacement of the
+displayed board. Do not include how that state was reached, an action count, or any
+earlier/later action.
+
+Online text must never contain a winner, completion or solution claim, an ordered action
+method, an old route, an absolute coordinate, or advice. Each observation has exactly
+one exact trigger token with no suffix and one immediate effect. Express preconditions as
+visible states, never as an action history. Do not mention levels or use words such as
+first, then, after, before, final, terminal, repeat, sequence, route, solution, win, or
+completion. The trigger field is the only place for an ACTION/RESET name; do not say
+click, press, or reset in prose. Do not put trace/action/call/Working-Note identifiers
+in prose; refs belong only in evidence_refs. A blocked/no-op observation should describe
+the visible rollback or unchanged subject.
+
+Do not copy completion-oriented state variables, claims, summaries, or successful-route
+recipes from the offline lineage. Emit exactly the documented fields and no ids; code
+assigns deterministic ids.
+
+
+Return JSON only in one of these forms.
+
+Request evidence:
+{
+  "status": "request_evidence",
+  "working_summary": "short explanation of what still needs verification",
+  "requests": [
+    {
+      "request_id": "q1",
+      "tool": "get_frame|compare_frames|get_event_window|get_call_slice|search_trace",
+      "args": {}
+    }
+  ]
+}
+
+Finish:
+{
+  "status": "final",
+  "report": {}
+}
+
+At most four requests may be made in one turn. Evidence tools are read-only.
+Do not request game source, arbitrary files, hidden state, future outcomes, or
+new gameplay actions. Every factual claim must cite supplied evidence refs.

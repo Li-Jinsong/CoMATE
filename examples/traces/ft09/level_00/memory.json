@@ -1,0 +1,224 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ft09",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 23,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 is coordinate-sensitive on level 0: clicking tested lower-right answer-panel outer tiles edits the clicked 6x6 tile, while sampled clue-board, central-glyph, and frame/background coordinates do not visibly edit the grid.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The successful final ACTION6 is a level completion transition rather than another local edit: it advances level_after to 1 and redraws broadly into the next level, while the overall game state remains NOT_FINISHED for subsequent play.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "At level-0 entry after RESET, the visible puzzle is a 64x64 grid with available actions ACTION6 and RESET, colors including 0, 2, 4, 5, 8, 9, and 12, a full color-12 bottom row, repeated small clue-like panels, and a larger lower-right answer-panel region.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Partial target states before the southwest/bottom-left target tile was set were insufficient: the first three target edits in the repeated winning pattern left level 0 NOT_FINISHED, and completion occurred only on the action that finished the four-target set.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported level-0 completion predicate is to set the lower-right answer-panel target outer tiles northwest/top-left, west/middle-left, east/middle-right, and southwest/bottom-left to color 8; completing the last missing target tile advances to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling exploration showed sampled clue/reference-board cells, answer-panel central glyph cells, and frame/background positions were local no-ops: they produced no visible cell changes and no level transition, although later target-panel edits could still solve the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling visual analysis supports a level-0 clue rule: in the observed panels, small center-symbol cells map to surrounding outer tile colors, with white/0 corresponding to color-8/red outer tiles and light-gray/2 corresponding to color-9/blue outer tiles; applying this to the answer panel predicts the same four target positions that successful routes completed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling traces demonstrated tile reversibility: repeated ACTION6 on an editable answer-panel outer tile can change it 9-to-8 and later 8-to-9; the bottom-row 12-to-11 indicator changes still accumulated during such reversals.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling routes showed that extra sampled no-op clicks and undone exploratory tile toggles do not necessarily prevent later completion, as t01, t02, and t03 completed after exploratory actions once the target answer-panel pattern was reached.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The XOR/analogy candidate answer with only top-left and middle-left outer answer tiles set to color 8 solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "One trajectory explicitly tested that candidate from an all-blue answer panel and remained on level 0 NOT_FINISHED; later completion required adapting beyond it by setting additional target tiles."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any editable answer-panel outer tile set to color 8 is a target tile, or arbitrary answer-panel tile toggles are sufficient for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The top-center answer-panel tile was toggled to color 8 without solving and was toggled back to color 9 before the later successful target sequence; successful final states consistently used the northwest, west, east, and southwest target set rather than the tested top-center extra tile."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row status/count by itself is the level-0 completion predicate.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Bottom-row cells changed on non-completing tile toggles, including toggles that returned a tile to its original color; the failed two-tile candidate had additional bottom-row progress but did not complete, while completion aligned with reaching the target answer-panel pattern."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking clue/reference panels, the fixed center glyph, or frame/background is an effective edit or direct solution action on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple sibling traces sampled those regions and observed no visible cell changes and no level transition."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do all untested non-target answer-panel outer tiles toggle like the sampled top-center/top-left/target tiles, and what happens if top-right, bottom-middle, or bottom-right are set incorrectly before attempting the target pattern?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the center-symbol-to-outer-tile encoding observed on level 0 generalize to later levels, or is it only a historical explanation for this level's target pattern?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the effective target-tile order required? All successful traces completed the same target set and generally set the target tiles in the same effective order, though some siblings inserted no-op or undone exploratory clicks.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact role does the bottom-row 12-to-11 status strip play? It tracks effective tile toggles, but evidence does not establish whether it is an edit counter, progress display, or merely a visual side effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Lower-right answer-panel surrounding 6x6 outer tiles have editable color state: ACTION6 inside a tested outer tile changes the whole 36-cell tile between color 9 and color 8. Winner and most sibling traces show 9-to-8 changes; sibling traces also show repeated clicks can toggle a tile back.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Bottom-row/status cells changed with effective answer-panel tile toggles: each observed effective tile toggle changed two bottom-row cells from color 12 to color 11, while sampled no-op clicks produced no bottom-row changes. Sibling evidence shows the bottom-row changes can accumulate even when a tile is toggled back, so their exact role in completion remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Frame-delta scale distinguishes ordinary tile edits from level completion: pre-completion effective tile toggles are local 38-cell changes in reported traces, while successful completion causes a broad near-whole-board redraw and level_after=1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Analyzed-level progress state: RESET enters level 0 in NOT_FINISHED; non-winning ACTION6 clicks leave the analyzed level at 0; a successful completion action advances level_after to 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Sampled non-answer-panel or non-outer-tile regions were not editable in the tested cases: clue/reference board tiles, clue/center-symbol cells, the answer panel's central glyph, and frame/background clicks produced no visible cell changes and no level transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-0 completion is supported for the lower-right answer-panel final pattern with the northwest/top-left, west/middle-left, east/middle-right, and southwest/bottom-left outer tiles set to color 8 while the other surrounding outer tiles remain color 9. All successful traces reached completion when this target set was completed, although they did not vary the effective target order.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

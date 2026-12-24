@@ -1,0 +1,509 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tn36",
+  "level_index": 3,
+  "after_level": 3,
+  "card_count": 53,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 0, a bottom-blob press alone or with tested partial lower-marker configurations was insufficient; repeated earlier bottom-blob plays animated/reset while level_after remained 0, and only the later press after the accumulated marker configuration advanced to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the physical winner and three successful sibling trajectories, level 1 completed when the lower-right grid had all four top-horizontal segments and all four lower/bottom vertical stems selected, followed by the large lower-right run/blob submit.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 wrong lower-right submissions still supply local mechanic evidence: submitted programs can scan, transiently move or reshape the lower yellow object, and roll back without level completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-right six-slot pattern interpreted as U,R,R,R,R,U, using top+lower-vertical strokes in slots 1 and 6 and upper-vertical-only strokes in slots 2-5, followed by the large lower-right run control, is a supported sufficient level-2 completion state in the physical winner and four successful siblings.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact minimal level-2 completion predicate is unresolved. The winner and four siblings support U,R,R,R,R,U as sufficient, but another sibling supplies a different successful prepared program, and no controlled omit-one or selector-state isolation test is supplied.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four level-2 siblings independently reproduced the physical winner's main sufficient U,R,R,R,R,U lower-right program-plus-run structure, though with different exploratory prefixes before the final accepted program.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, the large blue run/check control with a blank, incomplete, or wrong lower-right program was insufficient for completion even though it could sweep or animate the reference panel.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Bottom-icon selections on level 3 changed the upper-left actor/display and lower-left demo glyphs, but tested icon selections alone did not solve and did not by themselves retarget lower-right blue-run execution away from the upper-right reference program.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct ACTION6 clicks on the upper-right yellow components or the magenta/dark gap did not visibly select, move, or solve the level; follow-up executions still used the lower-right program and animated the large upper yellow component.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact level-3 minimal completion predicate is mixed: all successful routes end with prepared lower-right edits plus blue-run submission, but the physical winner's final glyph configuration is not printed in detail and successful siblings show different accepted orderings or stroke encodings, preventing a unique exact program claim.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-right program state, rather than the bottom-icon display alone, was relevant to level-3 completion: a blank blue-blob run did not advance, a first programmed blue-blob run animated the upper yellow component without completing, and the revised programmed blue-blob run completed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 3 only on an ACTION6 event: after revised lower-right edits, clicking the blue blob advanced level_before=3 to level_after=4 with completed_analyzed_level=True.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Pure up/right-style routes such as U,U,R,U,U or U,R,R,U,U,U were insufficient in tested level-3 states: they moved the large upper yellow component upward/rightward, sometimes clipping it out of the visible reference area, then rolled back without level transition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful sibling routes support that a shrink or shape-change command before or within the movement route is important for level 3: pure movement routes with the large upper yellow component failed, while final successful programs included a shrink/shape-change component followed by down/left-style movement and blue-run submission.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Unshrunk down/left-style routes were insufficient in tested level-3 states: the large upper yellow component moved down once, was blocked by the magenta band or route geometry, moved left in some variants, and rolled back without completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 reset observations in successful siblings show RESET can restore the clean checkpoint-like frame after failed edits or progress depletion; this is a recovery mechanic, not a required part of the physical winner route because the physical winner did not use RESET during its level-3 segment.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five level-3 successful siblings independently confirmed the broad completion family: edit the lower-right six-slot program into a transform-and-route pattern involving a shrink/shape-change plus down/left-style movement, then press the large blue run/check control. Their exact orderings and stroke labels differ, so this strengthens the mechanic but not a single unique literal sequence.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-3 sibling traces established the command vocabulary more strongly than the winner trace: bottom demos and executions support UP, RIGHT, DOWN, GROW, and SHRINK meanings, while LEFT is clearly observed but has notation conflicts across reports.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 siblings established failed-strategy boundaries before final success: pure U/R programs moved the large upper yellow component off target and failed; unshrunk D/L inverse routes were blocked by the magenta-band geometry; direct clicks on the lower yellow, upper yellow, or magenta gap did not select an alternate actor or solve.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's U,R,R,R,R,U lower-right program is the only possible level-2 solution.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner and four siblings support U,R,R,R,R,U as sufficient, but one successful sibling completed after a different prepared lower-right pattern. The winner route must be preserved as the physical lineage, but uniqueness is contradicted or at least not established."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-2 top progress strip alone is the win condition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The strip changed on many non-winning ACTION6 clicks across all successful level-2 trajectories; completion occurred only on broad run/transition actions from prepared states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 large blue blob is inert because blank or wrong clicks did not solve.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Blank or wrong blue-run clicks failed, but the same control animated/swept and completed level 3 after lower-right program revisions in the physical winner and siblings."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A pure lower-to-upper U/R route such as U,U,R,U,U or U,R,R,U,U,U is sufficient for level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Those programs were executed in multiple successful sibling trajectories and did not advance; animations moved the large upper yellow component upward/rightward, sometimes off the visible target area, then rolled back."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking the lower yellow component, upper yellow component, or magenta gap selects the active level-3 actor or solves.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Direct target-panel clicks produced no visible selection/movement beyond top progress-cell consumption; subsequent executions still animated the same large upper yellow component and did not complete."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any one exact sibling level-3 program should replace the physical-winner transition as the checkpoint lineage.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Only one trajectory is marked is_physical_winner=true, and its verified final transition came after revised edits. Sibling successes strengthen mechanics but are not the physical checkpoint route, and their exact final programs are not all identical."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Bottom-icon selection alone solves level 3 or causes the blue blob to apply the lower-right program to the upper-left actor instead of the upper-right reference target.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Bottom icons visibly changed the upper-left actor/demo and lower-left glyph display but did not complete; follow-up blue-run tests still executed/checked the lower-right program against the upper-right reference/yellow component and failed unless the lower-right program itself was revised to an accepted state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 top progress strip alone is the win condition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The strip changed on many non-winning ACTION6 clicks across every successful level-3 trajectory; completion occurred only on broad blue-run transitions from prepared lower-right program states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A pure unshrunk inverse D/L route such as D,D,L,L,D,D is sufficient for level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The tested down/left routes moved the large upper yellow component into a block or barrier condition, then rolled back without green flash or level transition; later successes used a shrink/shape-change route family."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The successful level-3 lower-right program is uniquely established as a single exact six-slot literal pattern.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The physical winner's exact final glyph configuration was not printed in detail, and successful siblings show different accepted orderings or stroke encodings such as SHRINK/LEFT/DOWNx4, SHRINK/DOWN/DOWN/LEFT/DOWN/DOWN, and a post-reset slot1/slot2 ordering difference."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was every toggled lower-marker part necessary for level-0 completion, or was the final observed all-toggled configuration only one sufficient configuration?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role, if any, of the top-row/top-strip color3 trail across levels 0-3, given that it advances on many non-completing ACTION6 actions as well as before successful transitions?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were all eight lower-right level-1 final strokes individually necessary, or is all-four top-horizontal plus all-four lower-vertical merely one sufficient pattern?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should one agent's successful alternative pattern be reconciled with the replicated U,R,R,R,R,U pattern? Possibilities include different selected/demo state, different start/target interpretation, or multiple accepted paths.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How hard is the level-3 top progress/action budget? Two agents show depletion and RESET/GAME_OVER-like recovery behavior, while the physical winner completed without RESET; the exact budget semantics remain unresolved.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the level-3 upper-right reference panel check collision, containment, overlap, complement filling, target contact, or another geometric relation between the transformed upper yellow component and the lower yellow component?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact target-area geometry or collision/placement condition triggered completion, given that the supplied winner transcript verifies level advancement but does not print detailed post-success animation frames?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are the different successful level-3 sibling programs equivalent under different selector/reset states, or do they represent multiple accepted routes through the target geometry?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final lower-right glyph configuration was present immediately before the physical winner's final action, and which individual command meanings, if any, should be attributed to its strokes?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact stable level-3 glyph encoding for LEFT and SHRINK? Sibling reports agree on the visible command effects but differ in whether LEFT is top-only or upper+lower vertical and in stroke-label wording for the shrink glyph.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were the exploratory bottom-icon selection/execution actions in the physical winner required for final completion, or were they information-gathering actions before the lower-right program was revised?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-0 lower marker stems and bars can be toggled by ACTION6. Earlier bottom-blob presses with no or partial marker setups animated or reset without completion; the winner's bottom-blob press after the accumulated marker configuration advanced level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-1 lower-right segmented grid is editable: ACTION6 toggles off-white/color1 strokes to black/color5, and sibling traces show some selected segments can be toggled back. The large lower-right blue blob scans/executes/checks that panel; blank or wrong patterns can animate without completion, while an accepted prepared pattern completes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The observed sufficient level-1 lower-right pattern consisted of all four top-horizontal segments plus all four lower/bottom vertical stems selected black, followed by the large blue run/submit button. This is a supported sufficient historical completion state, not proof that every stroke is individually necessary.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-2 lower-right white glyph panel is an editable six-slot program/tape. ACTION6 clicks on stroke coordinates turn off-white/color1 strokes black/color5 and selected strokes can be toggled back. The large lower-right blue/yellow control scans/executes/checks that program: unedited, incomplete, or incorrect programs animate without completion, while accepted prepared programs advance the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The physical winner and four successful siblings support a sufficient six-slot lower-right pattern interpreted as U,R,R,R,R,U, followed by the large lower-right run control. One successful sibling completed after a different prepared lower-right pattern, so U,R,R,R,R,U is sufficient but not established as unique or minimal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "On level 3, accepted ACTION6 clicks repeatedly consumed one top progress-strip cell, commonly reported as a row-y=1 color9-to-color3 change. This occurred on bottom-icon clicks, lower-right glyph edits, failed blue-run checks, and before final successful transitions, so the strip change is not by itself a completion signal.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level-3 small bottom icon controls select or execute demo states: they move, grow, shrink, or reposition the upper-left dark actor/display, change blue selection frames, and update the lower-left read-only glyph exemplars. These visible effects are real state changes, but icon clicks alone did not immediately complete level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful sibling traces support a level-3 command vocabulary learned from lower-left demos and lower-right executions: top+lower/lowest vertical behaves as UP, upper-vertical-only behaves as RIGHT, top+upper vertical behaves as DOWN, middle-vertical-only behaves as GROW, and top+middle or top+middle/lower variants behave as SHRINK. LEFT is supported but its exact stroke encoding varies across reports between top-only and upper+lower-vertical descriptions, so the vocabulary is useful but not fully isolated or notation-stable.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 3 begins from a NOT_FINISHED checkpoint with ACTION6 and RESET available. The visible layout contains a top progress strip, an upper-left gray actor/playfield panel, an upper-right reference/target panel with two yellow components and magenta/dark structure, lower-left and lower-right glyph/program panels, four small bottom icon controls, and a large lower-right blue blob/run control. Repeated sibling entry frames are treated as one shared checkpoint observation.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The large lower-right blue blob/control executes or checks the lower-right program against the upper-right reference/target scene. Blank, incomplete, or wrong lower-right programs can sweep/animate and roll back without completion; prepared accepted programs followed by the same control advanced level 3 to level 4 in the winner and successful siblings.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-3 lower-right six-slot glyph/program grid is editable. ACTION6 clicks on visible stroke coordinates toggle local three-cell stroke segments between off-white/color1 and black/color5 while consuming one progress cell; individual edits did not immediately complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The supported level-3 completion structure is a prepared lower-right program including a shrink/shape-change relation and directional movement toward the lower yellow target area, submitted by the large blue run control. The exact physical-winner final glyph configuration was not printed, and siblings show more than one successful order/stroke encoding, so this is a sufficient historical completion family rather than a unique exact recipe.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Failed level-3 blue-blob executions visibly animated the upper-right yellow reference component according to the lower-right glyph program, often moving, growing, shrinking, or clipping the large upper yellow component while the lower yellow component remained fixed; failed executions then rolled back the target panel and left the level NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    }
+  ]
+}

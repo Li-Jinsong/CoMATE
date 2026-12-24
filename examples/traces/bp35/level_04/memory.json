@@ -1,0 +1,734 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "bp35",
+  "level_index": 4,
+  "after_level": 4,
+  "card_count": 73,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For checkpoint production at level 0, the physical winner's level-0 completion transition is specifically ACTION3 after reconfiguration and non-completing ACTION3.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across levels 0-3, clearing all visible green/color-14 modules is not a standalone immediate win predicate. Visible green clearing or near-clearing states can remain NOT_FINISHED or lead to blocked movement/GAME_OVER, while completions require additional target, branch, and/or position state.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For checkpoint production at level 1, the physical winner's verified completion transition is ACTION6 at x=33,y=33, advancing level_before=1 to level_after=2 with completed_analyzed_level=True.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For checkpoint production at level 2, the physical winner's verified completion transition is ACTION4 after the magenta plus had been reconfigured into the horizontal corridor and two intervening orange blocks had been opened.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Prior level-2 traces establish orange modules as stateful toggles that can become safety plugs/ceilings rather than merely obstacles, especially around purple/yellow hazard-aligned traversal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful sibling routes on level 2 independently reproduced the high-level frontier that completion came from movement toward/through a prepared magenta-plus relation after orange safety/gate setup, not from direct target clicking.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across levels 2 and 3, magenta/light-magenta plus visibility and direct plus clicking were not standalone completion conditions; successful routes required additional route setup and movement/alignment state.",
+      "observed_levels": [
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For checkpoint production at level 3, the physical winner's verified completion transition is ACTION6 after the late high-plus/red branch and four immediate ACTION3 left moves.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 completion and major red/green outcomes are branch- and alignment-dependent. Safe red/green transitions can still dead-end, and the physical winner's final aligned ACTION6 is not a generic red-click rule.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-3 failed siblings showed ACTION7 behaving like a last-action undo or restoration in some states and like a marker-only action in others; this reinforces ACTION7 as context-dependent rather than a direct route solution.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 failed siblings independently established that simple safe red transitions and all-visible-green-cleared corridors can still dead-end or become fatal; these frontiers remain useful and are not erased by the physical winner's final ACTION6.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "ACTION7 has no established completion role on level 4. It was available at entry and one failed trajectory observed marker-only/no-progress ACTION7 in a post-far-right-green state, but the physical winner did not use ACTION7.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clearing all or many visible green modules is not a supported level-4 completion condition. The winner completed with green still visible before the final action, and failed siblings reached many local-green-cleared states that remained NOT_FINISHED or led to GAME_OVER.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Completing level 4 advanced directly to the next level state: levels_completed increased from 4 to 5 and the returned frame was NOT_FINISHED for the next level, not a terminal WIN frame.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The successful route is consistent with needing a sequence of red, green, orange, movement-induced, and magenta-nearby reconfiguration states before the final ACTION3, but the single winner trajectory does not prove which earlier reconfigurations were individually necessary.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 completion in the physical winner did not require directly clicking the magenta object on the final transition; the completed action was ACTION3 from a magenta-nearby state, not ACTION6 on magenta.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 green interactions are context-dependent: path-aligned greens can trigger large safe scrolls, off-path greens can locally clear to light-blue, and support/hazard-aligned greens can cause GAME_OVER. A green click that does not immediately complete can still be a persistent visible route change.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "From the level-4 start, moving right to the initial red-side alignment and then clicking the initial red with ACTION6 is a repeatable safe large reconfiguration that removes or hides the red and leaves level 4 NOT_FINISHED.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Magenta/pink plus visibility alone is not the level-4 completion predicate. The start frame shows a magenta marker while NOT_FINISHED, one agent's direct ACTION6 on visible magenta changed only the marker and did not complete, and an agent reached a magenta-cross scene without completion after clearing visible greens.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-4 orange X/marker cells are real stateful plug toggles: ACTION6 can build solid orange/black/gray structures, and in some post-red states those plugs made left traversal safer. However, orange toggling alone did not make several tested lower-green interactions safe and did not directly complete level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For checkpoint production at level 4, the physical winner's verified completion transition is ACTION3 from the magenta-nearby reconfigured state, advancing levels_completed from 4 to 5 with completed_analyzed_level=True.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed siblings repeatedly show that the post-lower-red chamber is a critical frontier: moving right immediately, moving right after clearing nearby greens, or clicking certain right/lower greens caused GAME_OVER or remained non-solving in tested configurations.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 red interactions are alignment- or relation-dependent: adjacent/near/first-visible red clicks can be safe progress reconfigurations, while remote or non-aligned red clicks caused GAME_OVER in sibling tests.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 completion was compatible with visible green still existing before the final action: the pre-final state had remaining green lower/right, and the following ACTION3 completed the analyzed level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings mapped a red-alignment contrast: lower/right red clicks from far-left or remote states caused GAME_OVER, while near/first-visible or horizontally aligned lower/right red clicks could be safe progress reconfigurations.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings independently replicated a safe early prefix: horizontal movement to the initial red, ACTION6 on that red, one or more path-aligned green scrolls, movement to a right-side green, and further reconfiguration; all of these left level 4 NOT_FINISHED.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings showed that lower/support greens under or near the avatar are dangerous in several later frontiers: clicking them can cause GAME_OVER even after nearby orange plugs are toggled.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings repeatedly found post-lower-red rightward or green-clear variants to be non-solving and often fatal, including all-greens-intact right traversal, clearing all nearby greens then moving right, clearing only upper greens then continuing right, and clicking certain lower/right greens.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 sibling traces showed direct ACTION6 on the visible magenta plus/cross was not a completion action in the tested state, and a magenta-cross scene could remain NOT_FINISHED after many green clears.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-4 failed siblings established that orange X markers are real local plug toggles but not a universal lower-green safety switch. Toggling the visible orange groups did not make tested lower-green clicks safe at the lower-right-red frontier, while in other post-red states orange plugs helped make a left traversal safe.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clearing all visible green/color-14 modules is the immediate win condition.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected across levels 0-4. Multiple prior traces reached zero or near-zero visible green while NOT_FINISHED; on level 4 the physical winner completed with green still visible before the final action, and failed siblings locally cleared many greens only to remain NOT_FINISHED or trigger GAME_OVER."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row purple marker alone or a fixed action-count threshold is the confirmed completion predicate.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected. The marker advances during blocked/no-effect actions, direct shrine/plus clicks, local module clears, failed approaches, and non-completing route transitions. Level 4 completion occurred only on a specific final ACTION3 transition after many earlier marker advances."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Simply reaching a right-side boundary or spamming ACTION4/right completes the level.",
+      "observed_levels": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected. Blocked right moves can leave the avatar stationary and only advance the marker; level 4 failed siblings repeatedly showed rightward traversal from post-red states causing GAME_OVER rather than completion. The level-4 physical winner completed on ACTION3 leftward movement from a specific late reconfigured state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 on purple/yellow shrine-like structures opens the path or directly completes the level.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected for tested prior states, and level 4 continues to treat purple/yellow/black capped relations as hazard/blocker contexts rather than direct-click route activators. Unsafe green/movement relations near those structures caused GAME_OVER; no level-4 evidence supports shrine clicking as completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Direct ACTION6 on the magenta/light-magenta plus is the completion action.",
+      "observed_levels": [
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected for tested states. Level 2 direct plus clicks did not complete; on level 3, one agent's direct plus click did not complete; on level 4, one agent's direct magenta click changed only the marker, while the physical winner completed with ACTION3 rather than ACTION6 on magenta."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Magenta-plus visibility alone completes the level.",
+      "observed_levels": [
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected as an isolated predicate. Magenta/plus visibility could persist while NOT_FINISHED on levels 2-4. On level 4, start frames include magenta while NOT_FINISHED, one agent reached a magenta-cross scene without completion, and an agent required a final ACTION3 from a specific late state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A previous level's exact final action sequence is a general recipe for the next level.",
+      "observed_levels": [
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected as an inference method. Level 2 completed on final ACTION4 after magenta-plus corridor setup, level 3 completed on ACTION6 after a high-plus/red alignment, and level 4 completed on ACTION3 from a late magenta-nearby state. These are scoped historical observations, not interchangeable recipes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Orange modules are only obstacles to remove, and rebuilding orange residues is always wrong.",
+      "observed_levels": [
+        2,
+        4
+      ],
+      "limits": [
+        "Rejected. Level 2 showed rebuilt orange residues acting as safety ceilings/plugs, and level 4 shows orange X markers converting into solid plug-like structures that can affect traversal safety. However, orange toggling is not universally sufficient by itself."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any red-module click is safe progress or sufficient for completion.",
+      "observed_levels": [
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected. Prior level 3 and current level 4 show red outcomes are relation-dependent. Level 4 initial and near/aligned lower-red clicks can be safe, but remote/non-aligned lower-red clicks caused GAME_OVER; the winner's red interactions before completion did not immediately finish level 4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Orange toggles alone make nearby lower greens safe on level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Rejected for tested level-4 lower-green/frontier states. Multiple failed siblings toggled both visible orange X groups before clicking lower/support greens, and those green clicks still caused GAME_OVER."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The long failed or non-winner sibling routes should replace the physical winner route.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Rejected. Sibling routes provide mechanic, contradiction, and dead-end evidence, but only is_physical_winner=true selects the checkpoint lineage. Level 4 physical lineage remains with the physical winner despite extensive failed exploration."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The post-lower-red level-4 chamber is solved by continuing right or clearing all nearby greens before moving right.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Rejected for tested sibling states. Moving right immediately, moving right after local green clears, clearing all nearby greens, clearing only upper greens, or clicking certain right/lower greens led to GAME_OVER or remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact visual condition triggered level advancement: contact/overlap with the color-7 marker, crossing a boundary, a scroll threshold, or another condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what determines whether ACTION6 causes local opening, safe ascent/reconfiguration, GAME_OVER, or level completion?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what exact spatial relation on the completing ACTION4 triggers completion: avatar contact with the magenta plus, entry into a specific corridor/exit cell, or proximity after rightward movement?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full control semantics of ACTION7 across levels and contexts, and does level 4 have any meaningful ACTION7 state beyond marker-only/no-progress cases?",
+      "observed_levels": [
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 3, which parts of the pre-transition state made the successful agent complete: avatar alignment after four left moves, prior lower-red transition, two right-green transitions, plus position, or a combination?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, what is the role of the magenta/pink cluster: final goal, waypoint, hazard marker, scroll-state marker, or unrelated visual object?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, what is the correct continuation from the post-lower-red chamber, given that immediate right movement, right movement after green clearing, and several lower/right green interactions were fatal or non-solving?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, is the bottom-row marker merely an action counter, or does it encode some progress/reconfiguration threshold that interacts with the final ACTION3?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, what exact condition made the final ACTION3 complete the level: avatar position relative to magenta, crossing a boundary, a scroll trigger, a prior red/green/orange flag sequence, or some combination?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, what exact route relation distinguishes safe lower/right red clicks from fatal remote lower/right red clicks?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, which earlier red, green, orange, and movement-induced reconfigurations in one trajectory were strictly required rather than incidental or interchangeable?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 4, when do orange X/plug toggles provide safety or route progress, and why do they fail to make several lower-green interactions safe?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Across prior levels 0-3, accepted non-reset actions commonly change a bottom-row purple/action-history marker, including useful actions, blocked movement, no-effect clicks, and failed approaches. This marker is visible state, but prior traces reject it as a standalone completion predicate.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Across prior levels 0-3, ACTION6 on green modules is state-dependent. It can locally open green/black/gray blocks into light-blue, trigger large reconfiguration or elevator/scroll states, cause GAME_OVER in unsafe relations, or be part of a final completion context.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across prior levels 0-3, the blue/yellow avatar-shell has a discrete horizontal lane position. ACTION4 generally moves it right and ACTION3 generally moves it left when space is open; blocked horizontal movement can leave the avatar stationary while other visible markers change.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Prior levels repeatedly used large terrain/viewport/stage reconfiguration as route progress. Reconfigurations revealed or repositioned colored modules and target-like objects while the current level often remained NOT_FINISHED.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A light-magenta/color-7 target-like object or plus is completion-associated in earlier levels but is not an isolated visibility predicate. Prior traces show plus/target visibility persisting while NOT_FINISHED, direct plus clicks not completing in tested states, and completion occurring only after additional position/branch setup.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, orange structures were not merely obstacles to delete. ACTION6 opened full orange modules into passage, while ACTION6 on orange dot/cross/X residues rebuilt orange/black/gray plugs, roofs, or safety ceilings that could protect traversal under hazard-aligned lanes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Purple/yellow/white shrine or overhang structures on levels 2 and 3 behaved as hazard/blocker relations in tested states. Direct ACTION6 on them usually produced no useful visible terrain activation beyond the bottom marker, while unsafe movement/ascent into their lanes could cause GAME_OVER.",
+      "observed_levels": [
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 on level 3 was context-dependent: it could restore or undo recent green/red/movement changes in some sibling states, but was marker-only in other states and had no supported completion role.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 introduced persistent branch geometry: red and green interactions could be safe progress, local edits, dead-end state changes, fatal GAME_OVER, or final completion depending on alignment and prior preserved/cleared green geometry.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 4, ACTION4 moves the avatar-shell right and ACTION3 moves it left by discrete lane/module steps when unobstructed. Blocked or stop-state horizontal inputs can leave the avatar stationary while changing only small avatar/internal cells or the bottom marker.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "On level 4, a bottom-row purple/action marker advances across many accepted non-reset actions, including movement, blocked inputs, local module edits, direct target clicks, and route-progress actions. It remains distinct from immediate completion in the observed transitions.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The only supplied completed level-4 route is the physical winner's. Completion occurred on ACTION3 from the magenta-nearby reconfigured state, advancing levels_completed from 4 to 5 and returning the next level as NOT_FINISHED.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Failed level-4 routes show GAME_OVER in unsafe red, green, movement, and hazard-aligned relations. GAME_OVER frames remove or displace the active avatar and are followed by reset to an initial-like level-4 start; these failures do not advance the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION6 on green modules has multiple visible effects on level 4. Some path-aligned green clicks trigger large safe scroll/reconfiguration events, some off-path or later greens locally clear green/black/gray cells into light-blue, and some lower/support or hazard-aligned greens cause GAME_OVER. Many such changes do not immediately complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 uses large scene reconfiguration or scroll-like state changes as route progress. Both movement actions and ACTION6 interactions on red, green, and later route components can change the visible chamber layout, object positions, and available colored structures while level 4 remains NOT_FINISHED.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A magenta/pink plus or marker is visible at level-4 start and reappears in late reconfigured states. Magenta visibility alone is insufficient: start frames with magenta are NOT_FINISHED, a direct ACTION6 click on visible magenta in one trajectory did not complete, and another trajectory reached a magenta-cross scene without completing after clearing several greens. The physical winner completed by ACTION3 from a late magenta-nearby state, not by direct magenta click.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION6 on orange X/marker/plug locations converts nearby light-blue cells into solid-looking orange/black/gray structures. In failed siblings, the orange state can be toggled back toward sparse markers and restored, and in some post-red states orange plugs made previously fatal left traversal safer; however, toggling orange markers alone did not make several nearby lower-green clicks safe and did not directly complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION6 on red modules is relation-sensitive on level 4. The initial red, when approached from the left/adjacent corridor, safely removes or hides the red and causes a large non-completing reconfiguration. Later lower/right red modules can be safe when clicked in a nearby or first-visible aligned relation, but remote or far-left/non-aligned lower-red clicks caused GAME_OVER in failed sibling tests.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 starts or resets to a NOT_FINISHED frame with available actions ACTION3, ACTION4, ACTION6, ACTION7, and RESET. The visible start layout includes the blue/yellow avatar-shell in a lower-left light-blue corridor/chamber, an initial red block to the right, multiple green modules, purple/yellow/white structures, orange-capable marker positions after scrolling, and a magenta/pink plus or marker near the upper area.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "r11l",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 33,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the winning route, clicking an off-white/color-1 diagonal marker at (20,50) changed 121 cells, reduced color-1 markings, shifted or recolored the mixed component, left an isolated color-15 cell at the clicked/path location, and did not complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the winning route, clicking the lower color-3 cluster at (27,58) moved the 12-cell color-3 cluster to an upper region and did not complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final winning ACTION6 caused a scene-scale transition and completed level 0, advancing level_after from 0 to 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The initial visible layout contains target-like colored structures: an upper color-15 pattern, a lower color-1 diagonal/path, a color-15 cluster around a single color-6 pixel near (17,47), and a lower color-3 cluster near the region (25,57)-(30,62).",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The changing left-edge column may encode progress, sequence count, or another persistent state variable, but the traces do not prove what it represents or whether a specific column value caused completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Completion may require clicking the current live color-6 pixel after earlier state changes: the final action was generated after finding the current color-6 pixel and completed the level, while a prior click at the original/stale color-6 coordinate changed state but did not complete.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the winning route, clicking a live off-white/path marker at (29,30) changed 75 cells within region [0,4]-[35,49], decreased color-1 by 17, increased color-5 by 18, decreased color-0 by 1, and did not complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The observed completion was not a one-click completion from the initial board: five earlier ACTION6 clicks each changed board state without completing, and the sixth ACTION6 completed level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "RESET/start alone is insufficient to complete level 0: the reset/start state remained NOT_FINISHED with completed_analyzed_level=false in all visible initialized routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Clicks on several visible special-cell categories appear to advance a shared active-object/path state, because upper color-15, lower color-3, color-1/off-white path markers, and color-6-related state all participated in state-changing clicks before final completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the winning route, clicking the original lower color-6 coordinate (17,47) after the active object had moved still changed the board, but did not complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 starts in NOT_FINISHED state after RESET with ACTION6 and RESET available; ACTION6 is the only visible non-reset gameplay action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the winning route, clicking an upper color-15 pixel at (38,18) changed 116 cells, moved the color-6 pixel, relocated/recolored the lower mixed structure, and did not complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two failed sibling frame inspections independently documented the initial level-0 color counts and visible candidate structures, including a single color-6 cell near (17,47), a color-1 diagonal trail, and a lower color-3 cluster.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The failed siblings support the limited win-predicate boundary that merely reaching the initialized level-0 frame is insufficient for completion; each remained NOT_FINISHED after RESET.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five failed sibling trajectories reached the initialized NOT_FINISHED level-0 state but recorded no visible non-RESET gameplay action, so they provide starting-state coverage but no ACTION6 effect counterexamples.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "RESET or merely entering the initial level-0 frame completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "All visible initialized routes, including the physical winner before its later ACTION6 sequence, report NOT_FINISHED and completed_analyzed_level=false immediately after RESET/start."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the original/stale color-6 coordinate after the color-6 pixel moved is sufficient to complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In one trajectory, clicking the original lower color-6 coordinate (17,47) after earlier state changes produced a 97-cell board change but did not complete the level; completion occurred only after a later ACTION6."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 has no observable effect on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner's first five ACTION6 calls produced visible frame deltas while remaining on level 0; several specific clicks moved or recolored visible components before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The failed sibling routes disprove the ACTION6 completion route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The failed siblings did not record any visible non-RESET ACTION6 gameplay action, while the physical winner did record ACTION6 state changes and a final ACTION6 completion transition."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the left-edge column encode progress, action count, or another state variable, and did it participate in the final completion condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which visible cell categories are valid ACTION6 targets for advancing the active state, and are any of the observed non-winning clicks unnecessary for completion?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the final live color-6 click sufficient for completion, or was the exact preceding sequence of state-changing clicks also required?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact coordinate was used for the final winning ACTION6? The report says the code selected the current color-6 pixel, but the exact coordinate was not printed because the final call did not record an exit/output after the final action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The non-reset ACTION6 sequence position advanced through multiple not-yet-finished board states; five pre-completion ACTION6 calls changed state without completing, and the sixth ACTION6 completed level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The lower color-3 cluster was mutable: after the second ACTION6, the 12-cell color-3 cluster moved from the region (25,57)-(30,62) to the region (36,16)-(41,21), with old cells becoming color-0 and new cells becoming color-3.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The special color-6 pixel was mutable: after the first ACTION6, the single color-6 pixel moved from (17,47) to (32,38). The winner later selected the current color-6 pixel before the final completion transition, but the exact final coordinate was not printed in the supplied report.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The initial level-0 frame was a 64x64 grid containing colors 0, 1, 2, 3, 5, 6, and 15, with a large color-5 field, color-2 outer/border areas, a left-edge color-0 column, an upper color-15 pattern, and a lower mixed component containing a color-1 diagonal/path, color-15 cluster, single color-6 pixel near (17,47), and a lower color-3 cluster.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A visible left-edge column changed during early ACTION6 calls: after the first four ACTION6 clicks, successive single cells at x=0 changed from color-0 to color-5 at y=0, y=1, y=2, and y=3.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level index and completion state changed only on the final winning ACTION6 in the physical winner trajectory, from level_before=0 to level_after=1 with completed_analyzed_level=true.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A mixed component containing color-1, color-15, and color-6-related structure was repeatedly relocated or recolored by clicks before completion, including broad active-region changes after clicks at (20,50), (17,47), and (29,30).",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The board maintained mutable persistent state across ACTION6 calls: in the winning trajectory, a series of ACTION6 events changed the frame while the analyzed level remained NOT_FINISHED and level_after remained 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "At level-0 initialization, RESET entered level 0 in NOT_FINISHED state with ACTION6 and RESET visible as the available actions; ACTION6 was the only visible non-reset gameplay control.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

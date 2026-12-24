@@ -1,0 +1,6 @@
+{"step": 1, "action": "ACTION1", "state": "NOT_FINISHED", "level_before": 5, "level_after": 5, "completed_level": false}
+{"step": 2, "action": "ACTION4", "state": "NOT_FINISHED", "level_before": 5, "level_after": 5, "completed_level": false}
+{"step": 3, "action": "ACTION1", "state": "NOT_FINISHED", "level_before": 5, "level_after": 5, "completed_level": false}
+{"step": 4, "action": "ACTION4", "state": "NOT_FINISHED", "level_before": 5, "level_after": 5, "completed_level": false}
+{"step": 5, "action": "ACTION4", "state": "NOT_FINISHED", "level_before": 5, "level_after": 5, "completed_level": false}
+{"step": 6, "action": "ACTION4", "state": "NOT_FINISHED", "level_before": 5, "level_after": 5, "completed_level": false}

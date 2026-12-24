@@ -1,0 +1,524 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sk48",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 54,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, Level 0 completion occurred on ACTION4 from a state with earlier visible color-8 and color-14 progress/contact marks and a final lane repositioning. Multiple successful siblings also completed Level 0 on a final ACTION4 after prior manipulation of color 8 and color 14, often with the final phase aimed at color 9/blue.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The lower strip's visible color order 8 then 14 then 9 is likely relevant to the Level 0 objective: successful sibling routes built or targeted interactions consistent with 8\u219214\u21929, while several wrong-order partial trains did not complete before reset or stopping. The evidence does not isolate whether the displayed order is strictly necessary in every possible route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Extending to or visibly contacting color 8 or color 14 was not by itself sufficient for Level 0 completion. Such contacts/progress changes occurred while level_after remained 0 and state remained NOT_FINISHED until later actions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 coordinate clicks tested in Levels 0 and 1 produced no visible change and no immediate level completion in the tested states. This is a tested-state observation, not proof that ACTION6 is universally irrelevant.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION7 behaves like a contextual undo/back action in both levels: it can restore recent visible cable/block/status arrangements, but it is not established as necessary for completion and can also be a no-op or reversal of only the recent state.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across Levels 0 and 1, the visible movement model is consistent: ACTION4 extends or pushes the connector/train rightward, ACTION3 retracts or pulls leftward, and ACTION1/ACTION2 move the source/cable vertically while carrying only connected/bridged parts when not blocked.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 completed on a final ACTION4 in the physical winner, after visible lower-panel progress had reached red, orange, and blue and the final phase was a later green-stage ACTION4. One successful sibling also completed Level 1 on a final ACTION4, but its exact winning geometry was not inspected after the transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For Level 1, the lower legend/order source\u21928\u219212\u21929\u219214 is strongly relevant, while simply connecting through the initial upper physical order 14\u21929\u219212\u21928 is insufficient: straight-through attempts changed connector/block state but did not immediately complete or mark the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level 1 lower-legend hollowing is not a simple always-permanent collected-token record. It can persist through some later movement and compaction, but it can also disappear after disconnection, over-retraction, unfavorable peel actions, or undoing the accepting action.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "In Level 1, a target color is marked or accepted only after more than first contact in several examples: first ACTION4 contacts that still allow a block or chain to slide can push the target without marking it, while red and orange marks appeared after the target had been pushed/connected to an apparent far-right terminal relation. The precise stop rule remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 partial lower-legend progress is insufficient by itself. Red alone, red+orange, and in the winner red+orange+blue all appeared before the level remained unfinished; level advancement was observed only on a later final ACTION4.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 visible block sorting, pairing, or staging states are not equivalent to completion. Siblings built separated rows, a red+orange pair, or red+orange accepted states, but these remained NOT_FINISHED until a successful trajectory achieved the later final ACTION4 transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In Level 1, straight ACTION4 extension through the initial upper physical order was repeatedly a dead end for immediate solving or marking, despite producing visible connector and train changes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Multiple failed siblings independently reached red-only or red+orange lower-legend progress but did not complete Level 1. These traces preserve the frontier that partial ordered progress is real but insufficient.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Left-limit ACTION3 peeling or detaching tail colors is a replicated Level 1 sorting mechanic: failed siblings used it to separate the initial reversed train into rows or prefixes, but those partial separated layouts did not alone complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 clicks on Level 1 colored blocks were independently tested by siblings and produced no visible change or level transition in those contexts.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several sibling attempts identified a concrete blue/green staging obstacle after red and orange progress: compacting the accepted red-orange chain too far left or descending with a long cable can push or block the remaining blue/green pair instead of enabling blue acceptance.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any connected train containing all or multiple colored blocks completes Level 0 regardless of order.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple wrong-order or partial train arrangements were visible and remained NOT_FINISHED before reset or stopping. This rejects the simple any-order model, while not proving every such state is unrecoverable."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly extending to or marking the color-8/red target alone completes Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Color-8/red contact and lower/status changes were observed while level_after remained 0 and state remained NOT_FINISHED; later actions were required before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly extending to or marking the color-14/green target alone completes Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Color-14/green contact or manipulation was observed before the level transition and remained unfinished until later final ACTION4 actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 was necessary for Level 0 completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "A successful sibling trajectory reported ACTION7 available but untested and still completed Level 0, so ACTION7 cannot be necessary for every successful Level 0 route."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION2 is always a no-op.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": [
+        "Although ACTION2 was blocked or produced no visible change in some lower states, many Level 0 and Level 1 traces show ACTION2 moving the assembly or attached colored structures downward with visible changes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Red+orange lower-legend progress alone completes Level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Failed siblings reached red+orange marked states and still remained on Level 1; the winner also continued through blue and a later green-stage final ACTION4 before advancement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 coordinate clicking is an immediate solve for Level 1 in the tested contexts.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "ACTION6 clicks on visible colored blocks produced no visible changes and no level transition in the tested Level 1 states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Red/color-8 lower-legend hollowing alone completes Level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Red was hollowed/marked in multiple trajectories while Level 1 stayed NOT_FINISHED; later colors and a final transition were still required in successful routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A visually ordered partial pair such as red\u2192orange, or a separated staircase of colors, is by itself enough to complete Level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Siblings built red/orange pairs, staircases, or partial ordered layouts that remained NOT_FINISHED; completion required a later successful final transition not present in those failed states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Straight-through Level 1 connection in the initial upper physical order color14\u2192color9\u2192color12\u2192color8 immediately solves the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Winner and sibling traces show that extending through the initial upper order changed connector/block state but left Level 1 unfinished and did not establish the lower ordered progress."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 1 lower-legend marks are always permanent collected tokens after first contact, regardless of later cable state.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Several trajectories show marks reverting or being undone after disconnection, over-retraction, unfavorable peeling, or ACTION7 undo. Other traces show marks persisting through some movements, so the correct rule is contextual rather than always permanent."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate did the final ACTION4 satisfy in Level 0: current contact with color 9, completion of an ordered 8\u219214\u21929 relation, a particular connected-section shape, lower-panel status state, lane alignment, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the separator/status-row cells around y=53 that change during several actions but do not themselves complete the level?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How broad is ACTION7's undo depth and scope across levels, especially for status marks versus only recent cable/block movements?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are the tested ACTION6 coordinates simply irrelevant, or is ACTION6 broadly unused for these levels?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Under what exact conditions do Level 1 lower-legend marks persist, revert, or require an active source-connected chain? Evidence shows both persistence through some movement and reversion after detachment or over-retraction.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is strict lower-panel order required as a general rule for Level 1, or did successful routes merely happen to complete by following source\u2192red\u2192orange\u2192blue\u2192green?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule governs Level 1 marking versus pushing: what counts as the right-side terminal/stop, and why do some ACTION4 contacts push a target while later ACTION4s hollow the lower legend?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the safest general staging rule for the later Level 1 colors, especially blue and green, so that vertical moves do not sweep a long cable through parked blocks or compact an accepted chain into a blocking state?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the final green-stage ACTION4 visibly mark the green lower legend before the Level 1 transition, or does the level transition occur immediately upon satisfying the final target condition?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 coordinate clicks in tested Level 0 states produced no visible grid changes and did not complete the level. This covers only the tested coordinates and board states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "In Level 0, ACTION7 can restore a previous visible state when used immediately after a movement in several contexts, and at an untouched initial state it can also produce no visible grid change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In Level 0, ACTION1/ACTION2 change the plug/cable assembly's vertical lane when not blocked, ACTION4 extends or pushes the patterned connector rightward, ACTION3 retracts or pulls engaged colored blocks/trains leftward, and attached colored blocks can be carried vertically with the source/cable.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 lower-panel colored modules can visibly hollow or change when corresponding target interactions occur. In the physical winner, color-8 and color-14 lower modules changed before final completion; another successful route showed similar lower status changes and possible reversion under disconnection.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "RESET from non-initial exploratory states restored the initial-style Level 0 layout, returning colored blocks to their separate right-side arrangement and resetting visible status/separator changes; RESET itself did not complete Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Several Level 0 non-final actions changed individual separator/status-row cells, often described as row-y=53 cells changing from color 2 to color 3. RESET can restore such cells. These changes did not independently coincide with level completion, and their semantic role remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 starts with a large upper playfield containing a left-side magenta/white 6/0 plug-like assembly, a vertical guide/rail, and three separated 4x4 colored blocks at the right. A lower strip visibly shows a small 6/0 module followed by colored modules in order 8, 14, then 9.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 coordinate clicks tested on Level 1 colored blocks produced no visible cell changes and did not complete or advance the level in those tested states. This does not prove ACTION6 is globally inert.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "In Level 1, ACTION7 can undo or restore recent visible states, including cable positions, block arrangements, and in some cases status marks. It is a contextual recent-state undo rather than a demonstrated full reset or required completion action.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 colored blocks can be engaged by the cable, moved as ordered trains, pushed right, pulled left, carried vertically if connected, or left behind when connector links are peeled/retracted. Several failed siblings used ACTION3 at left-side stops to peel or detach tail colors and separate the initial reversed row into multiple lanes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In Level 1, ACTION4 extends the two-row patterned connector rightward through empty cells and can push or extend connected colored-block chains to the right. ACTION3 retracts the connector leftward and can pull connected colored blocks/trains left while the level remains unfinished in non-final states.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 lower legend/status blocks can hollow internally when corresponding colored targets are accepted or marked. The winner marked red, then orange, then blue while the level stayed unfinished, and the level advanced only on a later green-stage ACTION4; failed siblings independently reached red-only or red+orange marked states without completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 lower legend marks are stateful but context-dependent. Marks can persist through some later movements and compaction, as in the winner and failed red/orange runs, but marks can also revert when a connection is over-retracted, detached, peeled in an unfavorable state, or undone.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "RESET on Level 1 restores the visible entry/reset layout with the source at the lower-left lane and the upper row ordered color 14, color 9, color 12, color 8, while leaving the game on level 1 and not completed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "In the Level 1 physical winner, a small separator/status-row visual variable around y=53 changed between colors 2 and 3 during several move, extend, or retract actions without immediate level completion. The exact role of this row remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "In Level 1, ACTION1 moves the source/cable assembly upward by one coarse rail slot and ACTION2 moves it downward when movement is available. Vertical movement can carry connector spans or colored blocks currently linked to the cable, while unlinked blocks remain parked; some downward moves can be blocked or no-op.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 entry/reset layout visibly has the active source/cable at the left, four upper 4x4 colored blocks in left-to-right order color 14, color 9, color 12, color 8, and a lower legend/status panel showing source followed by color 8, color 12, color 9, and color 14.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

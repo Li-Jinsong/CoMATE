@@ -1,0 +1,318 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sk48",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 33,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION3 can retract an empty connector segment and, when the connector has engaged a colored block or train, can pull or alter that colored block/train leftward while preserving visible order in multi-block examples. These ACTION3 changes did not immediately complete the level in the observed intermediate states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION4 can extend the 1/2-pattern connector rightward in segment-sized increments when unobstructed, and after colored-block engagement can push or extend the connected train/configuration rightward. Early or intermediate ACTION4 extensions frequently changed visible cells while Level 0 stayed unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 coordinate clicks tested on the lower/status panel, colored blocks, or intersected colored-block states produced no visible change and did not immediately complete Level 0; this is only a tested-state observation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION7 behaved like an undo/back action in contexts where it was used immediately after a movement, restoring a prior frame; at the untouched initial state it could be a no-op. It is not established as necessary for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, Level 0 completion occurred on ACTION4 from a state with earlier visible color-8 and color-14 progress/contact marks and a final lane repositioning. Multiple successful siblings also completed Level 0 on a final ACTION4 after prior manipulation of color 8 and color 14, often with the final phase aimed at color 9/blue.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1 and ACTION2 change the active assembly's vertical lane and can carry attached connector length and colored blocks/trains with it. Lane movement alone was insufficient for completion in all observed non-final lane moves.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The lower strip's visible color order 8 then 14 then 9 is likely relevant to the Level 0 objective: successful sibling routes built or targeted interactions consistent with 8\u219214\u21929, while several wrong-order partial trains did not complete before reset or stopping. The evidence does not isolate whether the displayed order is strictly necessary in every possible route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Extending to or visibly contacting color 8 or color 14 was not by itself sufficient for Level 0 completion. Such contacts/progress changes occurred while level_after remained 0 and state remained NOT_FINISHED until later actions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Most effective non-final actions visibly changed the grid while Level 0 remained unfinished, so visible cell changes, target movement, or status-row changes were not equivalent to completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Wrong-order or partial train states were repeatedly observed not to complete Level 0 before reset or stopping: examples include green-then-blue, color14-color9-color8, red-blue-green, and color14-then-color9-then-color8-like arrangements. This supports that simply connecting colored blocks in any order is insufficient, but it does not prove those states were unrecoverable.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several non-winner successful trajectories explicitly demonstrated a clean ordered route from a reset state: align with color 8/red, attach or mark it, carry/manipulate toward color 14/green, then finish with final ACTION4 actions toward color 9/blue. This is a sibling knowledge route and does not replace the physical winner's transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION2 is context-dependent rather than globally inert: it was blocked or no-op in some lower-position states, but in other states it moved the assembly and attached colored structures downward with large visible changes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 coordinate clicking is an immediate Level 0 solve in the tested contexts.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "All tested ACTION6 coordinate clicks produced no visible grid change and no level completion in the supplied traces. This does not prove ACTION6 is globally irrelevant outside those states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any connected train containing all or multiple colored blocks completes Level 0 regardless of order.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple wrong-order or partial train arrangements were visible and remained NOT_FINISHED before reset or stopping. This rejects the simple any-order model, while not proving that every such state is unrecoverable."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly extending to or marking the color-8/red target alone completes Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Color-8/red contact and lower/status changes were observed while level_after remained 0 and state remained NOT_FINISHED; later actions were required before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly extending to or marking the color-14/green target alone completes Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Color-14/green contact or manipulation was observed before the level transition and remained unfinished until later final ACTION4 actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION2 is always a no-op.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Although ACTION2 was blocked or produced no visible change in some lower states, many traces show ACTION2 moving the assembly or attached colored structures downward with visible changes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 was necessary for Level 0 completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "A successful sibling trajectory reported ACTION7 available but untested and still completed Level 0, so ACTION7 cannot be necessary for every successful Level 0 route."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate did the final ACTION4 satisfy in the physical winner: a current connection/contact with color 9, completion of an ordered 8\u219214\u21929 relation, a particular connected-section shape, lower-panel status state, lane alignment, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the precise post-contact ACTION3/ACTION4 rules for altering connected regions, especially when multiple colored blocks are near each other or when color cells are transformed rather than simply shifted?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How general is ACTION6's lack of visible effect: are the tested coordinate clicks simply irrelevant coordinates/states, or is ACTION6 broadly unused for Level 0?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact semantic state is represented by the row-53 separator/status cells changing from color 2 to color 3, since these changes occurred on several non-final actions and reset restoration but did not by themselves complete the level?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the lower strip's 8\u219214\u21929 display encode a strict required order, a progress display, a live connection template, or only a helpful visual cue? Sibling evidence strongly correlates it with successful routes, but necessity is not isolated.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 coordinate clicks in tested Level 0 states produced no visible grid changes and did not complete the level. The evidence only covers the tested coordinates/states and does not prove ACTION6 is globally inert.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 can restore a previous state when used immediately after a movement in several contexts, behaving like an undo/back action; at the untouched initial state it can also produce no visible grid change. It was not required by at least one successful sibling route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The visible available actions for Level 0 were ACTION1, ACTION2, ACTION3, ACTION4, ACTION6, ACTION7, and RESET; no ACTION5 was reported available in these Level 0 traces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Colored blocks can become engaged with the connector. After engagement, ACTION3 can pull a colored block or train left, ACTION4 can push/extend the train right, and ACTION1/ACTION2 can carry attached colored blocks vertically. Multi-block trains visibly preserve their left-to-right color order during several observed moves.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active assembly has a horizontal two-row 1/2-pattern connector length/position. ACTION4 commonly extends or pushes it rightward in segment-sized increments, while ACTION3 retracts, reverses, or pulls the connected configuration left. Empty connector changes alone did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "RESET from non-initial exploratory states restored the initial-style Level 0 layout, returning colored blocks to their separate right-side arrangement and resetting visible status/separator changes; RESET itself did not complete Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Several non-final actions changed individual separator/status-row cells, often described as row y=53 cells changing from color 2 to color 3. RESET can restore such cells. These changes did not independently coincide with level completion, and their semantic role remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Contact/progress marks are visible in the lower status/reference area for colored targets in some traces. In the physical winner, contact near color 8 changed four lower-legend color-8 cells to 0, and later contact near color 14 changed four lower-legend color-14 cells to 0. In another successful route, bottom red and green status modules gained four 0 cells when reached, and red holes could disappear if the connection was lost.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The plug/cable assembly has a vertical lane position. ACTION1 moved it upward by one coarse lane and ACTION2 moved it downward by one coarse lane when not blocked; attached cable or colored-block trains can be carried with the plug during vertical moves. Lane moves changed visible cells but did not by themselves complete Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 starts with a large upper playfield containing a left-side magenta/white 6/0 plug-like assembly, a vertical guide/rail, and three separated 4x4 colored blocks at the right. A lower strip visibly shows a small 6/0 module followed by colored modules in order 8, 14, then 9.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

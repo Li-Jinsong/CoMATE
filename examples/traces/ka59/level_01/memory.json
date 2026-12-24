@@ -1,0 +1,561 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ka59",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 59,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, ACTION6 on a green token center switches selection to that token; the clicked token center becomes color 0 and the previously active center becomes dark/off-black.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, pushing toward an inactive token can relocate that inactive token, including beyond the purple separator, while the purple barrier remains visible and the active token does not simply walk through it.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, directional actions move the selected/white-centered green token by one 3-cell tile step when unblocked: ACTION1 up, ACTION2 down, ACTION3 left, and ACTION4 right.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the successful level-0 traces, completion is supported as a two-frame/two-token predicate: one token must be established in the right/upper hollow frame area and the other in the left/lower frame area, with completion occurring on the final adjustment into the remaining frame relation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 0, the physical winner's actual completion action was ACTION3, advancing level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, single-frame occupancy and bottom-row strip changes were not by themselves sufficient for completion; they occurred while the level remained unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 siblings tested the simple pressure-plate idea: putting a token in the accessible left frame, selecting/deselecting it, or swapping which token occupied that frame did not open/remove the purple barrier or complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 sibling routes observed collision variants beyond the physical winner's route: vertical push/slide and horizontal repulsion variants could displace the inactive token while the active token stayed selected.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION6 on a green piece center selects that piece: its center cells become color 0/white, while the previously active center returns to a dark/off-black or underlying pad color.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 bottom-row strip conversion is not itself the completion predicate, because bottom-row color changes occurred on many non-winning movement, selection, blocked, or minimal-effect actions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A selected level-1 piece cannot simply drive itself through the purple/gray divider or barrier by ordinary directional movement; direct attempts were blocked or produced only nonlocal bottom-strip changes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION1/2/3/4 move the selected component by 3-cell tile steps up/down/left/right respectively when unblocked.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "At level-1 entry, the board exposes ACTION1, ACTION2, ACTION3, ACTION4, ACTION6, and RESET and shows four movable green piece shapes, multiple color-4 outline pads, separator/partition areas, and a bottom status strip.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final completing piece/action is not fixed to the physical winner's final vertical-piece ACTION1 sequence: sibling successes completed by restoring the small piece with ACTION2 or restoring the horizontal piece with ACTION1/ACTION2 after the other pieces were positioned.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the successful level-1 traces, completion is supported as a four-piece/four-pad predicate: the small 3x3, horizontal 6x3, vertical 3x6, and large 6x6 pieces must all be established in their matching outline/pad regions. The exact hidden geometry is not fully exposed because the post-completion frame is already level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 partial placements were insufficient: placing the small 3x3 alone, placing the horizontal 6x3 in the right-side pad, placing the large square in the lower-left pad, or placing the vertical piece in the upper-left pad while another piece was displaced left the level NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 1, the physical winner's actual completion action was ACTION1, the second consecutive ACTION1 after ACTION6 selected the final relevant component; the preceding action did not complete, while the second ACTION1 advanced level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 uses a push/teleport transport mechanic: an active pusher moved into/against an inactive piece near a partition can cause the inactive piece to appear across a vertical or horizontal separator while the active pusher remains on its side.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 siblings demonstrated several push/teleport variants: vertical-to-square, large-to-vertical, horizontal-to-vertical, and horizontal-to-large contacts can relocate inactive pieces across vertical or horizontal partitions while the pusher remains on its side.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 siblings directly tested divider traversal and found selected-piece self-movement blocked at vertical and horizontal barriers, even though push/teleport could move inactive pieces across those same separator regions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 siblings showed that the final completing piece/order varies: t03, t05, and t07 completed by returning the small piece to the lower-right pad, while t08 and t02 completed by restoring the horizontal piece to the right-side pad.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 successful siblings independently strengthened the four-piece/four-pad completion model: routes completed only after restoring the remaining displaced piece while the other three appeared seated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A selected level-0 token can cross the purple separator by direct directional movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Direct ACTION4 movement into the color-15 barrier was blocked in multiple sibling trajectories and did not complete the level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Bottom-row strip conversion is itself the level-0 objective.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Bottom-row cells changed on many actions that left the level unfinished, including movement, selection, and some no-main-scene-effect actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Putting either one level-0 token in the accessible left socket/frame passively opens the purple barrier.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple sibling traces placed or swapped a token in the left frame, selected/deselected it, and still observed level 0 unfinished with the purple barrier present."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Right-frame placement alone is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner and siblings reached right-frame/right-outline placement states that remained on level 0 until later movement of the other token or final correction."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Placing the level-1 large 6x6 square in the lower-left outline is sufficient by itself.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and sibling routes placed or restored the large square to the lower-left outline while the level remained NOT_FINISHED until remaining pieces, especially vertical or displaced right-side pieces, were resolved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Placing the level-1 small 3x3 component in the lower-right outline is sufficient by itself.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and successful siblings placed the small 3x3 component in/near the lower-right pad while the level remained NOT_FINISHED until other pieces were also arranged."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's exact final sequence\u2014ACTION6 at about x=10,y=17 followed by two ACTION1 moves\u2014is the only way level 1 can complete.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner did complete with that exact sequence, but successful siblings completed with different final pieces and actions, including final small-piece ACTION2 sequences and horizontal-piece restoration sequences."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 bottom-row strip conversion is itself the objective.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Bottom-row cells changed repeatedly on actions that left level 1 unfinished, including selection, movement, and blocked-looking actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A selected level-1 piece can directly drive itself through the vertical or horizontal divider/barrier.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Sibling traces directly attempted separator traversal and observed no local piece movement, only bottom-row changes, or no visible grid change; successful transport instead used inactive-piece push/teleport."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Placing the level-1 horizontal 6x3 component in the right-side horizontal outline is sufficient by itself, or sufficient together only with the small piece.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Multiple successful trajectories placed the horizontal component in the right-side outline after the small piece and still remained on level 1 until the vertical/large components and/or a displaced final piece were also resolved."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, does the win check require exact centering in both hollow frames, or is partial overlap/edge contact with the frame area sufficient in some final configurations?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What was the exact final level-0 winning geometry immediately before the winning transition, since the post-transition frame is already level 1?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule determines level-0 collision-push distance and stopping position, including why some pushes slide locally while others relocate a token across the purple barrier?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the bottom-row strip across levels: action/history indicator, move counter, constraint, or unrelated visual state?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is active selection/center color part of the level-1 completion predicate, or only the mechanism needed to move the final displaced piece into place?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why do some level-1 blocked-looking actions change only bottom-row cells while other blocked attempts show no visible grid change?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact contact geometry triggers level-1 push/teleport, and what determines the destination and stopping position across vertical and horizontal separators?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final level-1 visual relation caused the final action to complete, as distinct from the immediately preceding non-completing action and earlier non-completing placements in outline regions?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact pixel-level occupancy or centering is required for each of the four matching outline pads, given that post-completion frames are already level 2?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How does the environment determine component membership after level-1 pieces overlap, merge with outlines, or trigger larger reconfigurations rather than simple translations?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active/selected level-0 token is indicated by a color-0 center. ACTION6 on another token center switches activity to that token and changes the previously active center to a dark/off-black color.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A separate bottom-row color-4 strip changes cells to color 0 during many level-0 actions, including actions that do not move a token and actions that do not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The analyzed-level status/index remains level 0 during ordinary movement/selection actions and changes to level_after=1 on a successful completion action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION1, ACTION2, ACTION3, and ACTION4 move the currently active level-0 token by one 3-cell tile step up, down, left, and right respectively when the destination relation is allowed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-0 color-4 hollow rectangular frames act as visible socket/target areas. Tokens can move into or over these frame cells, visually overwriting them while occupied; sibling traces show frame cells can be restored when tokens leave.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The vertical color-15 barrier in level 0 blocks ordinary selected-token movement into it and remains visibly present during tested clicks, socket-occupancy tests, and collision-push traversal.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When the active level-0 token is pushed into or against the inactive token, the inactive token can slide, jump, or relocate nonlocally while the active token remains on its side; this includes moving a token into the right room without visibly opening the purple barrier.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 contains two movable color-14, 3x3 ring-like tokens whose centers encode token state; their board positions change during directional movement and collision/push interactions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active level-1 component is visually encoded by color-0/white center cells. ACTION6 on another green component center transfers the color-0 center to the clicked component and changes the previous active center back to a dark/off-black or underlying pad color, often color 4 when seated on an outline.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 selected-piece motion can be blocked by limits or divider/barrier relations. Blocked attempts may produce no local piece motion, may change only bottom-row indicator cells, or occasionally produce no visible grid change.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A bottom-row color-4/status strip changes cells to color 0 during many level-1 non-reset actions, including movement, selection, and some blocked-looking actions. Its gameplay interpretation remains unresolved and it is not itself sufficient for completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The analyzed-level status/index remains level 1 during ordinary level-1 movement/selection/push actions and changes to level_after=2 on a successful completion action.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, ACTION1, ACTION2, ACTION3, and ACTION4 move the currently selected green component in 3-cell tile steps up, down, left, and right respectively when the destination relation is allowed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 completion is supported as a multi-component arrangement involving all four green pieces occupying their shape-matched color-4 outline/pad regions. Partial one-, two-, and three-/near-four-piece placements remained NOT_FINISHED until the remaining displaced piece was restored or finally seated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 exposes four movable green ring-like components with distinct apparent shapes/sizes\u2014small 3x3, horizontal 6x3, vertical 3x6, and large 6x6\u2014and corresponding color-4 outline/pad regions in lower-right, upper/right, upper-left, and lower-left areas.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Color-4 outline/pad cells in level 1 are passable/occupiable targets rather than solid walls: green pieces can be seated in matching pads, overwrite pad cells while active/occupied, and show color-4 center/underlay when inactive on a pad.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has a collision/shove/teleport relocation state: moving an active component into or against an inactive component near a partition can leave the pusher on its side while the inactive component reappears across a vertical or horizontal separator.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

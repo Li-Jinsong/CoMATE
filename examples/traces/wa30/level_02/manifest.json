@@ -1,0 +1,61 @@
+{
+  "format": "comate.n6.trace.v1",
+  "game": "wa30",
+  "level_index": 2,
+  "route_count": 6,
+  "selection_policy": "all-routes",
+  "active_routes": [
+    "route-01",
+    "route-02",
+    "route-03",
+    "route-04",
+    "route-05",
+    "route-06"
+  ],
+  "solved": true,
+  "winner_route": "route-04",
+  "routes": [
+    {
+      "route_id": "route-01",
+      "outcome": "success",
+      "action_count": 100,
+      "visible_steps": 100,
+      "trace_available": true
+    },
+    {
+      "route_id": "route-02",
+      "outcome": "stopped",
+      "action_count": 189,
+      "visible_steps": 192,
+      "trace_available": true
+    },
+    {
+      "route_id": "route-03",
+      "outcome": "stopped",
+      "action_count": 191,
+      "visible_steps": 194,
+      "trace_available": true
+    },
+    {
+      "route_id": "route-04",
+      "outcome": "success",
+      "action_count": 88,
+      "visible_steps": 88,
+      "trace_available": true
+    },
+    {
+      "route_id": "route-05",
+      "outcome": "success",
+      "action_count": 121,
+      "visible_steps": 122,
+      "trace_available": true
+    },
+    {
+      "route_id": "route-06",
+      "outcome": "stopped",
+      "action_count": 188,
+      "visible_steps": 194,
+      "trace_available": true
+    }
+  ]
+}

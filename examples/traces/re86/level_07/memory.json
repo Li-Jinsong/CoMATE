@@ -1,0 +1,1033 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "re86",
+  "level_index": 7,
+  "after_level": 6,
+  "card_count": 96,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 completed on the final ACTION1, which changed the analyzed level from 0 to 1 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five level-0 failed sibling trajectories only reached the initialized level-0 state via RESET and did not submit ACTION1-ACTION5 gameplay actions; they remain coverage abstentions rather than evidence about mechanics or win conditions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 changes which large shape/sub-shape is active, with active selection usually shown by a white center/cursor and the prior cursor cell restored. Level 6 shows the cycle through light-blue plus, orange rectangle, and light-magenta long T/cross, and selection after partial placements does not by itself undo placed shapes.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row purple/off-white strip changes during play, but its trigger and role in completion or progress tracking remain unresolved and it is not a simple every-action/every-move counter. Level 6 again shows changed and unchanged cases during non-completing states, including blocked moves and selection/movement actions.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Directional controls translate the currently selected large colored shape by 3 cells per press when unobstructed: ACTION1 up, ACTION2 down, ACTION3 left, and ACTION4 right where observed. Levels 5 and 6 also show obstacle deformation, blocked moves, and clipping can make movement differ from rigid translation.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The exact completion predicate remains unresolved: evidence supports same-color or target-color marker coverage/alignment, with swatch recoloring and obstacle deformation on later levels, but it does not distinguish whether the hidden rule checks full outline placement, marker-center coverage only, shape centers, exact assignments, overlap counts, current object color for every shape cell, deformation state, object identity, or another related condition.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 completion is consistently explained by all three large colored shapes being positioned so their colored cells/arms/outline cover the same-colored marker centers.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1's physical checkpoint was produced by the second ACTION2 after the selected color-9/blue plus had been moved left seven times; an earlier action did not complete and the second ACTION2 advanced from level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 sibling routes show order flexibility: some reproduce the physical winner's color-12 then color-13 then color-9 ordering, while others complete with different final colors/actions after the broad all-three-shape alignment relation is satisfied.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 completion is consistently explained by placing all three red/color-8 movable outlines onto the marker constellation: horizontal bar through the top pair, X/hourglass-like outline through the right-side cluster, and diamond/lozenge-like outline through the left/lower cluster.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2's physical checkpoint was produced by an ACTION1 in the final X/hourglass-like placement phase; earlier actions remained level 2 / NOT_FINISHED and that action advanced to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five successful level-2 sibling trajectories independently support the same broad red-outline target-cover relation as the physical winner and show route-order/final-action flexibility, including final ACTION3 and final ACTION2 variants.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 completion is consistently explained by using swatches to recolor the plus/cross to color 12 and the X/diamond-like object to color 14, then placing/returning them to corresponding marker geometries. Wrong-color pure geometry and plus-only recolor were insufficient in tested states.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3's physical checkpoint was produced by a final ACTION3/left move of the recolored X phase, which changed level_before=3 to level_after=4 and completed the analyzed level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 siblings reveal path-dependent recoloring hazards: after repainting the X/diamond-like object green, returning through a magenta swatch can repaint it back to color 6 and leave the level unfinished until green is restored.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five successful level-3 siblings independently support the level-3 color-matched solution relation: swatches repaint the plus/cross to color 12 and the X/diamond-like object to color 14, then both are returned to their corresponding marker geometries before completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Framed color swatches recolor the active movable object as a whole when that object contacts/overlaps the swatch region; recolor can persist and can be overwritten by later swatch contact. Level 6 confirms this on all three active object families, including the red T, blue rectangle, and yellow plus used in successful routes.",
+      "observed_levels": [
+        3,
+        4,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4 completion is consistently explained by recoloring and placing the X-like shape as color-9/blue on the upper color-9 pair, recoloring and placing the plus/T-like shape as color-9/blue on the lower color-9 group, and recoloring/placing the diamond-like shape as color-8/red on the red/color-8 constellation. Six successful level-4 trajectories completed only after a route consistent with this broad color-matched geometry relation.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4's physical checkpoint was produced by an ACTION1 after the route had recolored and placed the X-like, diamond-like, and plus/T-like shapes for the observed color-matched target relation. The action advanced from level 4 to level 5 with completed_analyzed_level=True.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three level-4 sibling traces reveal hidden red/color-8 marker structure under or near the initial plus/T. The level did not complete when only the initially visible red pair or a wrong red shape was addressed; later red-diamond placement over the broader constellation led to completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five successful level-4 siblings independently support the broad level-4 solution relation: blue/color-9 X for the upper blue pair, blue/color-9 plus/T for the lower blue group, and red/color-8 diamond for the red constellation, with completion on their own final transitions.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 siblings show final-action and final-object flexibility: two siblings completed on final ACTION1 after moving an X/top-pair phase, another completed on final ACTION1 after moving the blue plus/T, and two more completed after final diamond movements.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Target-marker contact is distinct from framed swatch contact: moving shapes over colored marker centers can overwrite or cover the marker visually without recoloring the whole active object. Level 6 supports this distinction because magenta over yellow targets stayed magenta, while swatch contact recolored active shapes.",
+      "observed_levels": [
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level 5 completion is consistent with a same-colored marker-coverage/alignment relation involving the yellow rectangle covering the yellow marker centers and a deformed blue plus/T aligned to the blue marker layout. The relation is only mixed-supported because the final pre-transition level-5 winning render was not inspected directly and there is only one successful level-5 trajectory.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 5's physical checkpoint was produced by an ACTION1 in the final upward blue-movement sequence; it changed level_before=5 to level_after=6 with completed_analyzed_level=True, and the following step is already the next level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The central off-white ring/obstacle is not passive decoration: it can pin part of the active shape while another part continues moving, producing deformation, aspect-ratio tradeoffs, or offset T-like forms. Level 6 confirms the same effect on the long T/cross, rectangle outline, and plus/cross.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A blue placement alone did not complete level 6. The blue wide rectangle or blue target-covering shape could be placed over the two blue centers while the level remained NOT_FINISHED because red and/or yellow were unresolved.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 completion is consistently explained by a broad color-matched deformed-object relation: a red long T/cross covers the four red centers, a blue wide shallow rectangle covers the two blue centers, and a yellow plus/T covers the three yellow centers. Both completed level-6 trajectories support this relation, while exact checked cells and minimality remain unresolved.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 starts with five top framed swatches, a central off-white obstacle/ring, nine off-black target markers with red/blue/yellow centers, three lower movable shapes, a white cursor initially on the light-blue plus, and a bottom purple row.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The light-magenta long T/cross can be deformed/recolored into a red T relation over the red target centers, with a vertical stem through (9,9) and (9,27) and a horizontal bar through (3,15) and (36,15). This red mapping is supported by the physical winner and successful sibling and by failed-route red subproblem observations.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6's physical checkpoint was produced by the final ACTION2 after red, blue, and yellow placement work. It changed level_before=6 to level_after=7 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The light-blue plus can be recolored yellow and obstacle-deformed/positioned into a T-like relation for the yellow target centers: a vertical segment reaches the upper yellow center and a horizontal row covers the two lower yellow centers. Completion in both successes occurred during or after this remaining yellow phase.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The orange rectangle can be deformed into a wide shallow 19x7 outline, recolored blue, and placed so the two blue centers at (57,18) and (39,24) are covered. This blue-rectangle mapping is supported by the physical winner and successful sibling and explored in failed siblings.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "In one trajectory, an attempt to finish red after blue and yellow work caused GAME_OVER and RESET, while the later successful route solved red first, then blue, then yellow. This supports a route-local ordering hazard, not a universal proof that all alternate orders fail.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Correct red plus blue placement was still insufficient for level-6 completion while the yellow group remained unresolved; completion occurred only later during the yellow phase.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Correctly coloring and placing the red long T/cross over the four red target centers was not sufficient for level-6 completion; the winner and sibling traces remained on level 6 after red was placed while blue and yellow were unresolved.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The exact final successful action for level 6 was not unique: the physical winner completed on final ACTION2, while one successful sibling completed on final ACTION1 after a route consistent with the same broad red/blue/yellow relation.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 6, matching geometry with the wrong color did not complete the level. Examples include the red-shaped T recolored yellow, a blue-target geometry in the wrong color, and swatch-overwritten candidates that remained NOT_FINISHED.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A yellow-group state or simple yellow-plus translation was insufficient by itself. Failed routes formed yellow T-like relations without completing because other groups were unresolved, and the physical winner did not complete immediately after simple yellow recolor/placement attempts before the final deformation/translation sequence.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "One level-6 successful sibling and one failed sibling show that an orange rectangle can be reshaped into a wide shallow 19x7 outline by obstacle pressure; one of them additionally recolored and placed it as the blue module. This strengthens the blue-rectangle subrelation independently of the physical winner.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four failed level-6 trajectories provide useful local mechanics, contradictions, and partial modules, but none of them completed level 6; their directly visible state changes remain evidence, while their failed high-level explanations do not by themselves establish the win condition.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three failed level-6 siblings independently explored and rejected simple rectangle-for-yellow plans: side/top/bottom obstacle pressure kept the rectangle in axis-aligned width/height tradeoff families that failed to cover the yellow top-over-lower-pair constellation or complete the level.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed level-6 siblings show swatch-route hazards: moving an active shape horizontally while still high in the swatch band can recolor it away from the intended color, causing wrong-color geometry to remain NOT_FINISHED.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "One successful sibling independently supports the same broad level-6 red/blue/yellow relation as the physical winner but completed on a different final action: final ACTION1 after red and blue placements and a yellow-plus sequence, while the physical winner completed on final ACTION2.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row purple/off-white indicator is simply a counter that changes on every action or every directional move.",
+      "observed_levels": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": [
+        "Across levels, some actions changed the bottom row while others did not. Level 6 repeats this with actions that change the row during non-winning states and blocked/no-op actions that may or may not change it."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A visible white cell is always present whenever a shape is selected.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "limits": [
+        "Successful and failed traces show hidden or zero-visible-change selection states followed by later movement proving an active object existed or changed; level 6 adds hidden-cursor movement while the selected orange/other shape still moved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's exact final sequence is the only successful way to complete a level.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "limits": [
+        "Contradicted on levels 1-4 by successful siblings with different route orders/final actions, and on level 6 by a sibling completing on final ACTION1 while the physical winner completed on final ACTION2. The physical lineage is preserved, but sibling successes show route flexibility."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, simply covering all marker centers with the geometrically matching original-colored shapes is sufficient.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The physical winner and all five successful level-3 siblings reached or documented geometric coverage by wrong-colored original shapes while the level remained NOT_FINISHED; completion came only after swatch recoloring and return."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On levels with swatches, the framed color swatches are passive decoration or merely a legend.",
+      "observed_levels": [
+        3,
+        4,
+        6
+      ],
+      "limits": [
+        "Level 3, level 4, and level 6 traces show selected shapes undergoing bulk recolor when they contact framed swatch regions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the initially visible two red/color-8 markers are the only red targets that matter.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Successful siblings exposed two additional red-centered markers under/near the plus/T, and the level only advanced after later diamond adjustment toward the broader red constellation rather than only the initially visible pair."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Colored target-marker centers themselves act as recolor pads.",
+      "observed_levels": [
+        4,
+        5,
+        6
+      ],
+      "limits": [
+        "Sibling and winner evidence distinguishes target contact from framed swatch contact: moving shapes over marker centers could overwrite or cover them without recoloring the shape, while framed swatch contact caused bulk recolor. Level 6 specifically shows magenta over yellow targets did not recolor magenta."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, placing or covering the yellow marker centers with the yellow rectangle is by itself sufficient for completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "In the physical winner, the yellow outline was positioned as a tall component covering the yellow marker centers, but the level stayed at level 5 until later blue-shape handling and final transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, simple translation of the blue plus/T through or onto blue marker positions is sufficient, or cumulative past visits permanently satisfy blue targets.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "After yellow placement, the winner moved the blue plus/T around the upper-left target area and over or near blue marker positions while the level remained NOT_FINISHED; completion occurred only later after obstacle-deformed blue staging and additional upward movement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Failed routes prove the central obstacle or deformation mechanic is irrelevant or wrong.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": [
+        "Failed routes only show that specific tested sequences did not solve. Their visible frame deltas still support a real obstacle/deformation mechanic, and successful traces on levels 5 and 6 used obstacle-deformed states before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On levels 5 or 6, the central off-white ring is passive decoration or has no observable effect on movable shapes.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": [
+        "Both successful and failed traces show shape geometry/placement changing when objects are pushed near the central off-white component; level 6 repeats this on the long T/cross, rectangle, and plus."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, simple translation of the initially clean shapes can solve every target constellation without deformation.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Route analyses and gameplay show the initial shapes do not have simple-translation fits for all constellations, and successful level-6 routes used obstacle deformation for the red T/cross, blue rectangle, and yellow plus."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, geometry alone is sufficient regardless of final color.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Wrong-color geometry remained NOT_FINISHED in several level-6 traces, including red geometry left yellow and blue target geometry in green/magenta colors."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, red and blue placements are sufficient even if the yellow group is unresolved.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "In both successful level-6 trajectories, the level remained NOT_FINISHED after red and blue were placed and advanced only during the later yellow phase."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, blue placement alone is sufficient for completion.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Blue placement states were reached in the physical winner, one sibling, and failed siblings without level completion; red and/or yellow were still unresolved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, the red T/cross placement alone is sufficient for completion.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "The physical winner and successful sibling placed the red relation while the level remained NOT_FINISHED until blue and yellow were also handled."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, sequentially visiting or temporarily covering target centers permanently satisfies them regardless of final configuration.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Successful and failed traces show target centers being covered or visited without completion until a final simultaneous-looking color-and-geometry relation was established; one agent's magenta/yellow detour and earlier blue-only states remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, the orange rectangle is the yellow carrier in the successful solution.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Multiple failed siblings explored rectangle-for-yellow deformation and found only axis-aligned width/height tradeoff forms that did not solve. The physical winner and successful sibling instead support orange rectangle as the blue wide-outline carrier, while the plus handled yellow."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, a yellow-plus or yellow-group placement alone is sufficient for completion.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Failed siblings formed yellow T-like or yellow target-relation states while other groups remained unsolved, and the physical winner did not complete immediately after simple yellow recolor/placement states."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What functional role, if any, does the bottom-row purple/off-white strip have, given that it changes in many non-completing states and not on every action?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate triggers completion: full outline placement, coverage of marker-center cells, required shape center coordinates, exact object-to-cluster assignment, overlap counts, current object color for all occupied cells, required deformation state, object identity, or another related geometric/color relation?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact rendering and state behavior when movable shapes cover marker cells: are marker colors restored from hidden state, overwritten visually only, or modified persistently in board state?",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are all observed same-color placements strictly necessary on levels 1-6, or has the evidence only shown that tested partial states were insufficient and the all-shape aligned/color-matched or deformed aligned states were sufficient?",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact rendering priority for the selected white center when shapes overlap, are recolored, deformed, clipped, or share/obscure centers, and can hidden selected centers affect control or only visibility?",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For swatch recoloring, what exact contact condition triggers repaint: any body-cell overlap, a particular swatch interior cell, frame contact, cursor/anchor overlap, crossing a boundary, or rendering overlap priority?",
+      "observed_levels": [
+        3,
+        4,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact action/contact boundary causes obstacle deformation on levels 5 and 6, and why do some interactions preserve total color counts while changing component bounding boxes/cursor positions?",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 6, what exact yellow-plus geometry and cell coverage existed immediately before or after the physical winner's completing ACTION2?",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 6, why did one agent's red-after-blue/yellow attempt enter GAME_OVER, and is that a formal ordering/overlap rule or a route-specific collision/state hazard?",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which exact level-6 deformation steps are necessary rather than incidental? Both successful routes used obstacle-deformed red, blue, and yellow objects, while many failed deformations were insufficient, but the supplied evidence does not isolate minimal required transformations.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 6, is the formal completion rule exactly same-color coverage of every target center, or does it require additional shape geometry, target-outline coverage, object identity constraints, current cursor/anchor positions, or simultaneous full-object placement?",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Directional actions translate the currently selected large shape in 3-cell increments when unobstructed. Across observed levels the mapping remains ACTION1 up, ACTION2 down, ACTION3 left, and ACTION4 right, while obstacle, boundary, or overlap constraints can convert a nominal translation into deformation, blocking, clipping, or no visible shape movement.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The bottom row is a persistent visual state variable that begins largely or fully as color-15/purple and changes during play, often by turning right-end cells to color 1/off-white. It is not a simple every-action or every-move counter: some selections, moves, blocked moves, and ordinary movements change it while other actions do not, and changes occur in non-completing states. Level 6 repeats the unresolved pattern in winner and sibling traces.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Action outcomes expose level progress: ordinary movement/selection/reset actions can leave the analyzed level NOT_FINISHED, while a successful completion action advances to the next level with completed_analyzed_level=True. This is observed through physical winners of levels 0-6, successful sibling routes on levels 1-4 and 6, and failed local actions that visibly stayed on the current level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Levels contain fixed-looking off-black 3x3 marker blocks with colored center cells that define visible target constellations for movable shapes. Level 6 has red centers at (9,9), (3,15), (36,15), and (9,27), blue centers at (57,18) and (39,24), and yellow centers at (45,30), (39,48), and (51,48). Repeated level-6 entry reports share a common checkpoint-entry observation and are not over-counted as separate static evidence.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active movable object is controllable. ACTION5 cycles or changes selection among large shapes, usually moving a white cursor/anchor and restoring the old cursor cell. On level 6, ACTION5 cycles the initial light-blue plus, orange rectangle, and light-magenta long T/cross; after red placement in the winner it could still select the plus and rectangle.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Movable shapes can pass over markers, swatches, and other colored cells without being blocked or immediately ending the level. Frame deltas show marker/background/shape colors being visually overwritten and later restored or revealed. Level 6 again distinguishes target-marker contact from swatch contact: covering yellow target centers with magenta did not recolor the magenta shape, while top swatches did recolor active shapes.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, the recurring completion-relevant relation is aligning all three large colored shapes with their same-colored marker-center sets. Six successful level-1 trajectories completed only after movements consistent with placing the remaining unplaced colored shape into this relation; tested partial one-color or two-color states stayed on level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The active selection can persist even when a visible white cursor is hidden, overlapped, or a selection action causes no visible frame-cell changes. Later movement can reveal which object is active. Level 6 adds ordinary cursor transfers and hidden-cursor cases where the selected orange rectangle or other shape continues moving while the cursor is obscured.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, completion is consistently associated with translating the three red/color-8 movable outlines so their strokes align with the red centers of the off-black marker boxes: horizontal bar on the top pair, X/hourglass-like outline on the right-side cluster, and diamond/lozenge outline on the left/lower cluster.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 3, completion is consistently associated with swatch-recoloring the plus/cross to color 12 and the X/diamond-like object to color 14, then returning them to the corresponding marker geometries. Pure original-color geometric placement and one-shape-only recolor states were insufficient in the tested traces.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Framed solid-color swatches/panels are active recolor regions for the selected movable object. Contact/overlap during movement can recolor the active shape as a whole to the swatch color, and later swatch contact can overwrite the color. Level 6 repeats this strongly: the T/cross, rectangle, and plus can be recolored through the top swatch band, including red, blue, and yellow roles used before completion.",
+      "observed_levels": [
+        3,
+        4,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 4, the supported successful relation is simultaneous color-and-geometry matching: a color-9/blue X-like object covers the upper color-9 pair, a color-9/blue plus/T covers the lower color-9 group, and a color-8/red diamond covers the red/color-8 marker constellation. The physical winner completed after the plus/T phase; siblings completed with different final objects, strengthening the broad relation while leaving the exact hidden predicate unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Some level-4 red/color-8 marker centers were initially hidden or only partially visible under/near the orange plus/T. Moving the plus/T away in successful sibling traces exposed red-centered off-black marker structure, and completion in those routes occurred only after the red diamond was moved to cover the broader red constellation rather than only the initially visible pair.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Several level-5 intermediate states were visibly insufficient: yellow marker coverage alone stayed on level 5, simple blue translation around the upper-left target area stayed on level 5, cumulative touching/covering of some blue marker positions stayed on level 5, and a failed six-action yellow-only route did not solve. These observations bound over-simple win models but do not prove every prior deformation step is globally necessary.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "On level 5, completion is associated with two colored movable shapes and same-color marker constellations: a yellow rectangular outline is deformed/positioned as a tall component covering the four yellow marker centers, then the blue plus/T is selected, translated, clipped/deformed/staged, and moved upward to the completion transition. The broad relation is supported as the observed solved route, but exact checked cells and the final level-5 winning render remain unresolved because the following step is already the next level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A central off-white obstacle/ring is a persistent deformation/collision state variable on levels 5 and 6. Pushing selected shapes against it can pin or hold one part while another part moves, producing deformed shapes rather than rigid translations. Level 6 shows this on the long T/cross, orange rectangle, and yellow/light-blue plus; failures and successes agree that the effect is real even when a particular deformation is insufficient.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "When selected shapes are pushed into hard constraints such as board edges, already constrained obstacle states, or certain boundary contacts, some actions can clip, shorten, or leave the visible shape unchanged. This was first isolated on level 5 for the blue plus/T near edges and repeats on level 6 in magenta recovery/clipping tests and repeated blocked moves.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 begins with five framed top swatches, a central off-white obstacle/ring, red/blue/yellow colored-center off-black target markers, three lower movable shapes, a bottom purple row, and a white cursor initially on the light-blue plus/cross. The other shapes are an orange hollow rectangle and a light-magenta long T/cross.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "In one sibling, attempting a red/magenta movement after blue and yellow had been placed produced GAME_OVER, after which RESET restored a start-like level-6 board. The later successful route solved red first, then blue, then yellow. This is a route-local ordering hazard, not proof that every alternate order is impossible.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 has several observed insufficient partial states. Red placement alone stayed unfinished; red plus blue stayed unfinished while yellow was unresolved; blue placement alone stayed unfinished; yellow placement alone in failed routes stayed unfinished; wrong-color target geometry also stayed unfinished. These facts bound simple models but do not prove the involved mechanics were irrelevant.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 completion is supported by a broad simultaneous color-and-geometry relation: a red recolored long T/cross covers the four red target centers, a blue recolored/deformed wide shallow rectangle covers the two blue target centers, and a yellow recolored/deformed plus/T covers the three yellow target centers. The physical winner and successful sibling both reached this family of states before level 6 advanced to level 7, although their final actions differed.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "RESET restores the visible board to the current level's clean entry-like layout and does not itself complete or advance the level. On level 6, RESET restored the plus-selected layout with original colors and bounding boxes in the winner and failed/sibling traces; in one trace a GAME_OVER state was followed by RESET back to a start-like level-6 board.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    }
+  ]
+}

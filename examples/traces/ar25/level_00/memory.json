@@ -1,0 +1,271 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ar25",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 28,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION7 is not a simple no-op: in tested contexts it changed the central object arrangement horizontally, often reversing or reproducing an ACTION3-style offset, while not advancing the right-edge trace and not immediately completing level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every recorded successful level-0 trajectory ended the analyzed level with ACTION2, after prior object movement on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The lower-right color-11 L-like region is likely the goal/silhouette for the color-4 L-like moving object: sibling routes explicitly align color4 near x=51..60 and then descend until level completion. The exact rule is still mixed because the final successful transition immediately changes to the next level and does not expose a stable solved level-0 frame.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful routes support a two-phase observed pattern: horizontal translation first places the color-4 object toward the lower-right color-11 region, but horizontal alignment alone leaves level 0 unfinished; subsequent ACTION2 descent is what eventually reaches the completion transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Many actions that left level 0 NOT_FINISHED nevertheless visibly changed the grid, including central-object movement and persistent right-edge trace updates; non-completion is not evidence of no effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The recorded non-reset winner sequence ACTION4, ACTION7, ACTION3, ACTION2, ACTION3\u00d74, ACTION2\u00d79 was sufficient to reach the completion transition; the trace does not prove that each prefix action was necessary.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 0 was an ACTION2 that advanced from level_before=0 to level_after=1 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1 was observed only in sibling routes, not in the physical winner. In tested states it shifted both central objects upward by 3 rows, advanced the right-edge trace by one cell, and did not immediately complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 was a sibling-only tested mechanic: it changed the right-edge trace but did not move the central polyominoes or immediately solve the level in the tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 coordinate clicks tested in sibling routes did not visibly change the frame and did not immediately complete the level; this remains scoped to the specific coordinates and states tested.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single basic exploratory action from the reset/early tested states immediately solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Sibling tests of ACTION1, ACTION2, ACTION3, ACTION4, ACTION5, ACTION7, and tested ACTION6 contexts all left level_after=0/NOT_FINISHED, even when the actions had visible effects."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Horizontal alignment of the color-4 object by itself is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple successful routes reached a far-right/horizontally aligned color-4 state while level 0 remained NOT_FINISHED; completion occurred only after subsequent ACTION2 descent."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The tested ACTION6 clicks visibly move the pieces or complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the tested sibling coordinates/states, ACTION6 produced no visible frame change and did not complete level 0. This rejects only the tested-click claim, not every possible ACTION6 use."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Non-completing actions on level 0 are no-ops.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Many non-completing actions visibly moved the central shapes and/or advanced the right-edge trace while leaving level 0 unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The right-edge color-11-to-color-5 trace alone immediately triggers completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The trace advanced through many rows while level 0 remained unfinished, and ACTION5 could advance only the trace without moving the objects or completing the level. Completion was observed later during ACTION2 descent after horizontal positioning."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the persistent right-edge color-5 trace required for completion, or is it an incidental visible action-history marker?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were the physical winner's early ACTION4 then ACTION7 prefix actions necessary, or did they mainly leave an action-history/right-edge marker while returning the central objects toward an earlier horizontal state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial/color-contact condition made the final ACTION2 complete level 0, rather than the preceding late-delta ACTION2 steps that already interacted with the lower-right color-11 region?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Would a direct clean route from reset, such as repeated ACTION3 to align the color-4 object with the lower-right region followed by repeated ACTION2 descent, complete without the sibling exploratory ACTION1/ACTION4/ACTION5/ACTION6/ACTION7 prefixes?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do ACTION1, ACTION5, or ACTION6 have any necessary hidden or alternate-context role, given that ACTION1/ACTION5 were used only by siblings and tested ACTION6 clicks had no visible effect?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION5, in the tested sibling states, did not move the central shaped objects and did not complete the level; its visible effect was one additional right-edge x=63 color-11-to-color-5 change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 coordinate clicks tested in four successful sibling routes produced no visible grid/hash change and did not complete the level. This is only established for the tested coordinates and states, not for every possible ACTION6 coordinate or context.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 starts/reset-displays as NOT_FINISHED with levels_completed=0 and available ACTION1-ACTION7 plus RESET. The visible layout includes a mostly color-9 field, a vertical color-10 divider around x=30..32, a color-5/0 shaped object left of the divider, a color-4 shaped object right of the divider, color-11 material on the right edge/lower-right, and a color-5 bottom row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "In five successful trajectories, the final descent entered a late precompletion phase where ACTION2 still left level 0 unfinished but had a different visual delta than earlier 109-cell movement steps, including color-11 loss and small color-4/color-5 changes. This is strong evidence of a late interaction near the lower/right structure, but those altered-delta steps were still insufficient until the later completing ACTION2.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The lower-right color-11 L-like region is a repeatedly observed target-like area. Successful sibling routes horizontally positioned the color-4 object near the lower-right color-11 region and then used ACTION2 descent until completion. The physical winner also used horizontal separation plus repeated ACTION2 descent and completed on ACTION2, but the exact hidden contact/overlap rule is not isolated.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Horizontal controls move the two central objects in opposite directions around the color-10 divider. ACTION3 separates them, moving the color-5/0 object left and the color-4 object right by 3-column steps. ACTION4 moves them back toward center in tested contexts. ACTION7 can also change/reverse the horizontal object placement in context, usually without advancing the right-edge trace.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The two central shaped objects form a paired vertical-translation system. ACTION1 can shift both objects upward by one 3-row step in tested sibling states, while ACTION2 shifts both objects downward by one 3-row step. Repeated ACTION2 descent was used before every recorded successful level-0 transition, including the physical winner.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A persistent right-edge trace/counter is visible: many non-click controls convert successive x=63 color-11 cells to color-5 from the top downward. ACTION7 did not visibly advance this trace in the tested contexts, and tested ACTION6 clicks produced no visible advance. The trace persisted across movement reversals, but its necessity for completion remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

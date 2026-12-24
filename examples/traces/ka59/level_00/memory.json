@@ -1,0 +1,318 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ka59",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 33,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on a green token center switches selection to that token; the clicked token center becomes color 0 and the previously active center becomes dark/off-black.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Bottom-row strip changes are not by themselves a sufficient completion condition because they occur during many actions that leave level 0 unfinished, including actions with no main-scene token movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The route to the right-side room is supported by a token-token collision/push/repulsion mechanic: pushing toward an inactive token can relocate that inactive token, including beyond the purple separator, while the purple barrier remains visible.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Directional actions move the selected/white-centered green token by one 3-cell tile step when unblocked: ACTION1 up, ACTION2 down, ACTION3 left, and ACTION4 right.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The dark/color-4 hollow frames are not solid walls: green tokens can be moved into or over them, visually overwriting frame cells; sibling traces show underlying frame cells restored when the token leaves.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-0 entry scene exposes ACTION1, ACTION2, ACTION3, ACTION4, ACTION6, and RESET, and contains two green ring tokens, two dark hollow frame areas, a vertical purple barrier, and a bottom-row dark strip.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 clicks on the purple barrier or empty/right-frame target areas did not visibly open the barrier, select a new movable object, or complete the level in the tested sibling routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the successful traces, level 0 completion is supported as a two-frame/two-token predicate: one token must be established in the right/upper hollow frame area and the other in the left/lower frame area, with completion occurring on the final adjustment into the remaining frame relation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 0, the physical winner's actual completion action was ACTION3, advancing level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A selected token adjacent to the purple/color-15 barrier cannot simply walk into or through it with ordinary directional movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A single occupied frame/socket state was not sufficient for completion: left-only or right-only/one-frame placements remained on level 0 in the observed traces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Siblings tested the simple pressure-plate idea: putting a token in the accessible left frame, selecting/deselecting it, or swapping which token occupied that frame did not open/remove the purple barrier or complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling routes observed collision variants beyond the physical winner's route: a vertical push/slide can send the inactive token downward while the selected token stays active, and a local horizontal repulsion can temporarily deform the selected token before displacing the inactive token.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Putting either one token in the accessible left socket/frame passively opens the purple barrier.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple sibling traces placed or swapped a token in the left frame, selected/deselected it, and still observed level 0 unfinished with the purple barrier present."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Bottom-row strip conversion is itself the level objective.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Bottom-row cells changed on many actions that left the level unfinished, including movement, selection, and some no-main-scene-effect actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A selected token can cross the purple separator by direct directional movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Direct ACTION4 movement into the color-15 barrier was blocked in multiple sibling trajectories and did not complete the level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Right-frame placement alone is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner and siblings reached right-frame/right-outline placement states that remained on level 0 until later movement of the other token or final correction."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A translated or mirrored left-side arrangement can substitute for putting a token in the right-side room/frame.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The tested translated/mirror-template positions did not complete the level or change the purple barrier."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the purple barrier, an empty right-side target, or a hollow frame with ACTION6 activates the board, opens the barrier, or completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Tested ACTION6 clicks outside token centers produced no relevant board activation; at most the bottom-row strip changed."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is active selection/center color part of the completion predicate, or only the mechanism needed to move the final token into place?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule determines collision-push distance and stopping position, including why some pushes slide locally while others relocate a token across the purple barrier?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the win check require exact centering in both hollow frames, or is partial overlap/edge contact with the frame area sufficient in some final configurations?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What was the exact final level-0 winning geometry immediately before the winner transition, since the post-transition frame is already level 1?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the bottom-row strip: action/history indicator, move counter, constraint, or unrelated visual state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are token identity and order relevant, given that some successful routes complete on a left-frame final adjustment while others complete on a right-frame correction?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active/selected token is indicated by a color-0 center. ACTION6 on another token center switches activity to that token and changes the previously active center to a dark/off-black color.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A separate bottom-row color-4 strip changes cells to color 0 during many actions, including actions that do not move a token and actions that do not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION1, ACTION2, ACTION3, and ACTION4 move the currently active token by one 3-cell tile step up, down, left, and right respectively when the destination relation is allowed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two color-4 hollow rectangular frames act as visible socket/target areas. Tokens can move into or over these frame cells, visually overwriting them while occupied; sibling traces show frame cells can be restored when tokens leave.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The analyzed-level status/index remains level 0 during ordinary movement/selection actions and changes to level_after=1 on a successful completion action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The vertical color-15 barrier blocks ordinary selected-token movement into it and remains visibly present during tested clicks, socket-occupancy tests, and collision-push traversal.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When the active token is pushed into or against the inactive token, the inactive token can slide, jump, or relocate nonlocally while the active token remains on its side; this includes moving a token into the right room without visibly opening the purple barrier.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 contains two movable color-14, 3x3 ring-like tokens whose centers encode token state; their board positions change during directional movement and collision/push interactions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

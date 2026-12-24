@@ -1,0 +1,318 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "g50t",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 33,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 is a non-directional slot/timeline action: it changes the top-left UI state, can return or switch the active blue avatar to a start-like state, and can cause a gray clone/replay of a recorded route to appear or act while the active blue avatar moves independently.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Blocked or invalid directional inputs can be accepted without visible main-board movement and without level completion; this is not the same as saying the action has no effect, because bottom-row/timeline state may still change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Changing the bottom-row strip is not by itself the immediate win condition, because many strip changes occur during non-completing movement, blocked actions, and ACTION5 transitions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Simply driving the active blue avatar down the left shaft without the red gate opened/held is insufficient: the avatar reaches the lower red obstruction/dead-end and cannot pass or complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION4 moves the active blue avatar right, ACTION3 moves it left, and ACTION2 moves it down when the destination corridor/passages are valid; movement occurs in discrete coarse tile steps rather than sliding continuously to the next wall.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across all successful level-0 trajectories, completion occurred on a final ACTION4/right movement after the active avatar had descended through the opened lower route and moved along the lower horizontal corridor.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A successful level-0 route can use a recorded gray/top-route state to occupy or hold the upper red control/endpoint while the active blue avatar descends through the lower-left passage; this timing is sufficient to make the lower route traversable in the observed successful trajectories.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The lower-right blue C/socket-like object is the likely level-0 goal relation for the active blue avatar, because successful completions occur only after routing the active avatar through the opened lower corridor toward that object; however, exact overlap/contact/adjacency is not isolated in a visible solved frame.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The red connected object is not a fixed lethal wall or immediate goal: occupying/pushing the upper red endpoint/control reconfigures the red network and opens/shifts the lower-left passage, but moving off it or using ACTION5 in some states can restore the closed configuration; red interaction alone does not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner's minimal verified level-0 completion event was its final ACTION4: level_before=0, level_after=1, completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "From the pushed upper red endpoint, simply continuing farther right, up, or down does not route through the red spine and does not complete the level; the pushed endpoint behaves like a local dead-end unless the replay/gate timing is used.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Later-run or malformed-history ACTION5 commits at the red control may fail to leave a useful visible gray holder, whereas clean successful routes recorded the upper-control route in the effective slot before sending the active avatar down.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Using ACTION5 after a pushed/open upper red endpoint does not simply preserve the opened lower passage for a fresh avatar; sibling traces show ACTION5 restoring or closing the red layout in that context.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1 functions as upward movement when an upward corridor is open, and is blocked at the top/start boundary; the physical winner did not independently establish an open upward move.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row strip filling/depleting is the immediate level-0 completion condition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Bottom-row strip changes occurred many times during blocked actions, ordinary movement, and ACTION5 transitions without completing the level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Opening the red gate strictly requires simultaneous occupation of both lower and upper red endpoints.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "This strict form is not supported: active-only upper endpoint interactions can reconfigure red, and successful routes are explained by a recorded/gray upper holder while the active avatar descends through the opened lower route. The exact timing rule is still open, but lower-endpoint simultaneity is not established as necessary."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The red object is lethal on contact, or the red-shift interaction alone is the win condition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Contacting/pushing or overlapping the upper red endpoint changed the red network and left the level playable and unfinished in multiple traces; successes required subsequent lower-route traversal and final rightward movement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 can be used after opening the red gate to preserve the open red layout while recalling the active avatar to the start.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Successful and failed sibling traces directly tested this idea and observed ACTION5 restoring or closing the red configuration rather than preserving the opened lower passage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A simple direct one-avatar descent down the left shaft is enough to reach the goal.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple traces show the active avatar reaching the lower-left red obstruction/dead-end and then being blocked without completion when the red gate is not opened/held."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pushing or occupying the upper red endpoint permanently opens the lower-left passage, so the avatar can back away and then traverse the lower route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Sibling and winner-visible red interactions show the red configuration restoring or closing when the active avatar moves off the upper endpoint/control; the push/backtrack plan failed."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact red-gate timing/update rule: does the lower passage depend on current clone occupancy, route replay tick, active movement success, red-endpoint overlap, or action count?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the precise ACTION5/slot model: two-slot swap, route commit, replay activation, checkpoint recall, or a combination, and why do some later or red-interaction commits fail to produce a useful holder?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is a gray clone/top-route holder at the upper red control strictly necessary for completion, or only one sufficient solution route among possible red-gate manipulations?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial relation on the final ACTION4 completes level 0: overlap with the lower-right blue socket, entering a specific opening, adjacency, or another condition not visible in the post-transition frame?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full semantic meaning of the bottom-row strip: action budget, timeline/replay meter, route-recording indicator, or another persistent UI variable?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why did one trajectory later observe GAME_OVER on a fresh upper red push in a particular slot/timing state, while other trajectories pushed or occupied the upper red endpoint without immediate game over?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5-controlled slot/timeline state. ACTION5 changes top-left HUD slot colors/markers, can return or switch the active blue avatar to a start-like state, can restore broader board/red state in some contexts, and can enable a gray replay/clone from a recorded route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Relation between the active blue avatar and the separate lower-right blue C/socket-like object. All successful routes moved the active avatar through the opened lower route and then rightward in the lower corridor toward that object; the final exact contact/overlap/adjacency condition remains unresolved because completion loads the next level on the same action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Position of the active hollow blue 5x5/ring avatar in the black maze corridors. Directional inputs move it one coarse maze step when the destination footprint is passable; the winner exercised right, left, and downward movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Blocked position state: directional actions into walls, red obstructions, or local dead ends can leave the main maze board visually unchanged and not complete the level, while the action may still be accepted and may update UI/timeline state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Bottom-row strip or meter state. Many non-reset actions, including blocked moves and ACTION5 switches, change bottom-row blue cells to off-white/gray; these changes are distinct from local avatar movement and do not by themselves complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Gray replay/clone state: after ACTION5/slot switching, a gray 5x5 marker can replay a prior route while the active blue avatar moves independently. In successful routes, a gray or recorded top-route state occupied/held the upper red control/endpoint while the active blue avatar traversed the lower route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Red network/gate configuration. The upper red cap/endpoint can be occupied or pushed from the side, causing the red connected obstacle to shift/reconfigure and opening the lower-left passage; without the right holder/timing, moving away or using ACTION5 can restore the closed red configuration. In successful timing windows, the red path is open/reconfigured while the active avatar descends.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

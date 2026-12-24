@@ -1,0 +1,728 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "su15",
+  "level_index": 3,
+  "after_level": 3,
+  "card_count": 77,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-0 bottom-row color0 depletion is a visible persistent side effect of many ACTION6 submissions, but supplied traces do not establish a required depletion count or threshold for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported level-0 completion pattern is stateful: advance the lower color15 marker along the diagonal route toward the upper-right target area, then perform a final ACTION6 near/at the endpoint region. Direct upper-right/target clicks before sufficient progression did not solve.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A binary endpoint-selection model is insufficient for level 1: endpoint-only layouts, including all-16 sweeps in failed trajectories and endpoint/midpoint layouts in the successful sibling before its later solve, did not transition the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The two successful level-1 trajectories support a staged historical completion pattern: cyan pairs create magenta 2x2 markers; magenta pairs create purple 3x3 patches; purple patches combine into yellow 4x4; a later yellow-stage ACTION6 completes. The exact final yellow/blue predicate is not isolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on or near a cyan pair creates a 2x2 magenta marker and removes the pair's cyan endpoints; converting one or all four cyan pairs to magenta is not sufficient for completion by itself.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed sibling trajectories on level 1 independently discovered that endpoint-only choice hypotheses were a dead end, including all-16 endpoint sweeps and code-like endpoint layouts; this strengthened the boundary that level 1 is not solved by binary endpoint selection alone.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on an accepted level-2 playfield cyan/color10 pair endpoint creates a 2x2 magenta/color6 block and removes the partner cyan dot; converting all playfield cyan pairs is not sufficient for completion by itself.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The six successful level-2 trajectories support a staged historical completion pattern: create color6 material, merge color6 into color15, merge two color15 markers into color11, then reach a final stage involving color11 and a remaining color15 interacting with two lower color9 blobs before final ACTION6. The exact final predicate is not isolated.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 reuses and extends the shape ladder: color6 2x2s can move and merge into color15 3x3s; color15s can move and merge into color11 4x4; color11 can move into/over lower color9 blobs.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-2 siblings supplied clearer final-stage contrast than the physical winner summary: yellow/color11 in or near one lower blue/color9 blob alone was not enough, and completion followed only after the remaining purple/color15 object was also moved toward or into the other blob and a final ACTION6 was made.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION7 on level 3 is an undo/no-op tool rather than a demonstrated solver: it can undo recent object/color7/gray changes or be inert from a clean start, does not consistently restore bottom-strip cost, and no supplied level-3 completion transition used ACTION7.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, ACTION6 on an accepted playfield color10/cyan pair endpoint creates a 2x2 color6/magenta block, removes the paired endpoint, moves the color7 shape, and often consumes bottom-strip cells; converting all visible playfield color10 pairs is not by itself a completion condition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-3 final click appears to be a late-stage ACTION6 validation or last movement from a constructed color11/block-to-lower-left-blob configuration, but the exact causal trigger is unresolved because color11-near-blob states were still nonterminal before the final click and the physical winner's final geometry is not fully isolated.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Turning the lower-left color9 blob and header color11 block gray/color2 is not established as progress and is not required for successful level-3 completion. Multiple successful branches either undid or reset gray/corrupted states, and clean successful branches preserved color9/color11 until the final color11-to-blob stage.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several level-3 milestones are not terminal by themselves: converting all playfield cyan pairs to color6, creating one or two color15 blocks, creating the color11 4x4 block, and placing/clicking gray/corrupted target states all left tested states NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The five successful level-3 trajectories support a staged historical completion pattern: create color6 blocks from color10/cyan pairs, arrange/merge color6 pairs into two color15 blocks, merge the color15 blocks into a color11 4x4, move the color11 block toward the lower-left color9 blob, and make a later ACTION6 in/near the blob to complete. The exact final spatial/click predicate is not isolated.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 supports the same visible shape ladder with an added moving color7 constraint: color6 2x2 blocks can move and merge into color15 3x3 blocks; color15 blocks can move and merge into a color11 4x4 block; the color11 block can then move toward the lower-left color9 blob.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 sibling and failed routes showed that gray-blob or gate-only interpretations were dead ends: driving magenta/purple blocks through gray/corrupted blobs, clicking gray interfaces, or preconverting route cyan gates before sprite contact did not complete and could reach GAME_OVER or require reset.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "RESET on level 3 is a real board-state reset, not level loss: sibling routes used it to restore the clean level-3 layout after degraded gray branches while remaining on level 3, and successful siblings then solved from the clean branch.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 sibling routes exposed endpoint/order sensitivity for safe cyan conversion and later paths: different lower-right endpoints and conversion orders changed color6 placement, color7 path/safety, or generated cyan locations; a simple 'click any endpoint in any order' model is insufficient.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 siblings exposed a moving color7 hazard/constraint: certain ACTION6 routes that let the color7 shape interact with cyan/color6/color15 objects turned the color9 blob and header color11 block gray/color2, disturbed constructed objects, and did not complete. ACTION7 or RESET could recover in observed branches.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-3 siblings clarified the clean final-stage route more explicitly than the physical winner summary: after forming a color11 4x4, moving it to the top/edge of the lower-left color9 blob and then clicking in/near the blob completed level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A fresh direct click on the level-0 upper-right blue/color9-color3 target/core is sufficient to solve level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Direct upper-right/core clicks before route progression repeatedly failed, while later completions occurred only after lower-marker route progression."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Putting a single magenta marker or a single purple 3x3 block into the blue blob completes level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Tested magenta/blue and single-purple/blue states stayed NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 1 is solved by any binary endpoint selection or by code-like endpoint patterns based on top swatch colors.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Multiple endpoint-only configurations and all-16 sweeps failed, and successful play required later movement and shape-combination stages."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 1 is solved by simply converting all four visible cyan pairs into magenta markers.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and successful sibling both remained unfinished after all cyan pairs were converted to magenta; failed siblings repeatedly observed the same insufficiency."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Creating a level-2 color15 3x3, creating multiple color15 markers, or creating the color11 4x4 is by itself terminal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "All of these milestones were observed while level 2 stayed NOT_FINISHED; successful routes required additional movement/blob positioning and a later final ACTION6."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 2 is solved by simply converting all visible playfield cyan/color10 pairs into magenta/color6 blocks.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner and several successful siblings remained level 2 / NOT_FINISHED after all cyan pairs were converted; later movement, merging, and blob-interaction stages occurred before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any endpoint of a level-2 cyan/color10 pair can be clicked interchangeably to convert the pair.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The right-side pair repeatedly showed endpoint asymmetry: clicking around (55,23) produced no persistent playfield conversion, while clicking around (61,23) converted the pair."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Turning the level-3 blue/color9 blob and header yellow/color11 block gray/color2 is sufficient or required for completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Gray/color2 branches repeatedly remained NOT_FINISHED, often required ACTION7 or RESET, and clean successful branches completed with the color9 blob preserved until the constructed color11 block was moved near it."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 3 is solved by simply converting all visible playfield color10/cyan pairs into color6/magenta blocks.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The physical winner and successful siblings remained NOT_FINISHED after all four playfield pairs were converted, and later color6-to-color15, color15-to-color11, and color11-to-blob stages were required before successful transitions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A gate-only or sprite-survival interpretation solves level 3 if all initial cyan route points are preconverted.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The failed trajectory preconverted route cyan pairs in multiple endpoint variants but still reached GAME_OVER on final generated cyan; successful routes instead completed through the constructed color11 block near the lower-left color9 blob."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking the lower-left blob solves level 3 regardless of constructed-object position.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Sibling routes clicked blob/gray/blob-interface areas before the color11 block was in the final relation and stayed NOT_FINISHED; successful transitions occurred only after the color11 4x4 had been moved near the blob."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 is a general commit/solve action on level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "ACTION7 was observed as inert or undo-like and did not produce completion; every supplied level-3 completion transition was ACTION6."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Creating a level-3 color15 3x3, creating two color15 blocks, or creating the color11 4x4 is by itself terminal.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The winner and siblings remained NOT_FINISHED after these milestones; level 3 completed only after later color11 movement/activation near the lower-left color9 blob."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact final predicate distinguishes the physical winner's completing ACTION6 near (44,19) from sibling completions near (48,15): marker adjacency, overlap with the upper-right color3 block, a particular endpoint cell, or a broader target-region condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the exact legal movement and merge thresholds for level-1 magenta, purple, and yellow objects: maximum click distance, required footprint relation, terrain restrictions, and whether merge triggers depend on clicking a source block, gap, or target coordinate?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact yellow/blue spatial condition caused the physical winner to complete level 1, given that yellow creation and the prior yellow move into/against blue were nonterminal?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which part of the final level-2 ACTION6 transition is causal: the color11/yellow 4x4 relation to one lower color9 blob, the remaining color15/purple 3x3 relation to the other blob, a final validation click, bottom-strip state, or another visible feature?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visible object geometry and positions existed immediately before the physical winner's completion, after the unresolved movements?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What determines safe versus unsafe level-3 cyan endpoint/conversion order, especially for lower-right and upper/right pairs whose placement can affect color7 path, gray-out risk, or generated cyan path in failed gate branches?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the level-3 bottom strip only a visible action/resource counter, or does its value affect valid moves, GAME_OVER timing, or completion eligibility?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact role of the level-3 color7 shape: moving hazard, active-object selector, path constraint, progress animation, or some combination? It moves across many ACTION6 transitions and is associated with gray/corruption in unsafe configurations, but successful routes also tolerate its movement.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which prior route steps were necessary for the physical winner, versus merely part of that successful trajectory? The evidence verifies the observed transition but does not provide counterfactual runs from alternate pre-transition states.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the exact legal movement and merge thresholds for level-3 color6, color15, and color11 objects, including maximum click distance, active-object priority, color7 relation, and whether merge clicks must target a source block, midpoint, gap, or destination footprint?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact color11-to-lower-left-color9 spatial/click predicate completes level 3? Sibling successes show color11 adjacent/near the blob before final ACTION6, but color11 creation and earlier near-blob moves were nonterminal.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level-0 ACTION7 was state-dependent: in some pending moved-marker states it restored or reversed marker placement, while without such a pending state it produced no visible change in tested routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 had a bottom-row color0 strip that often changed during ACTION6 submissions, usually by rightmost remaining cells changing to color5/background. It was visible state, but not isolated as the exact win threshold.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-0 status remained NOT_FINISHED through multiple marker-movement route steps, then changed to level_after=1 and completed_analyzed_level=True on a later ACTION6 after sufficient route progression.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower level-0 color15 marker progressed along a diagonal route. Intermediate ACTION6 route steps moved the marker and stayed on level 0; later endpoint/near-target ACTION6 completed the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 had a persistent lower movable 3x3 color15 marker. ACTION6 at reachable lower route/local positions moved this marker by clearing its old 3x3 location and placing a new 3x3 color15 block.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level-1 ACTION7 was state-dependent. It could undo recent cyan-to-magenta placements and restore paired cyan cells, but in stable/no-op contexts it could produce no visible grid change. ACTION7 did not complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-1 bottom color0 strip changed during many accepted ACTION6 playfield or object clicks, commonly to color5. RESET restored it; depletion could lead to GAME_OVER in failed routes. Its completion role was not isolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, ACTION6 on or near an unconsumed cyan/color10 playfield pair consumed both endpoints and created a persistent 2x2 magenta/color6 marker. Creating such markers was not by itself completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 2x2 magenta markers were movable state. Accepted ACTION6 clicks at nearby, blank, endpoint, or interior coordinates could relocate markers, including off original pair segments and into/onto blue cells.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two appropriately arranged level-1 2x2 magenta markers could transform into one 3x3 purple/color15 playfield block. The source magenta markers disappeared, and purple creation itself left the level unfinished.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two playfield purple 3x3 blocks on level 1 could transform into a playfield 4x4 yellow/color11 block. Yellow creation itself was observed while the level remained NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-1 yellow 4x4 block was movable by ACTION6 after purple-to-yellow conversion. Yellow creation and one yellow move into/against blue were still nonterminal in the physical winner; completion occurred on a subsequent yellow-stage ACTION6.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-2 bottom color0 strip was visibly affected by many ACTION6 clicks, including no-playfield-change clicks. It did not by itself establish a required completion threshold.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, ACTION6 on an accepted color10/cyan pair endpoint converted that pair into a 2x2 color6/magenta marker. Converting all visible playfield pairs was not sufficient for immediate completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 cyan-pair conversion was endpoint-sensitive. The right-side pair repeatedly had an endpoint around (55,23) that did not convert, while the partner around (61,23) converted the pair.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful level-2 routes converged on a final-stage state involving a constructed color11 4x4 and a remaining color15 3x3 interacting with the two lower color9 blobs, followed by a final ACTION6. The exact final spatial predicate remains unresolved.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 entry/current frames contained ACTION6, ACTION7, RESET, header examples, six playfield color10 dots, existing color6 blocks, two lower color9 blobs, and a bottom color0 strip.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 supported a staged shape ladder: color6 2x2 markers could move and merge into color15 3x3s; color15s could move and merge into a color11 4x4; color11 could move into/over lower color9 blobs. Intermediate milestones alone were nonterminal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level-3 ACTION7 was state-dependent. It could be inert from an untouched start, undo recent cyan/color6/color7 transformations, or reverse gray/corruption states, while generally not restoring bottom-strip/action cost. ACTION7 did not complete level 3 in supplied traces.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-3 bottom color0 strip changed persistently during many animated ACTION6 actions, typically by right-side color0 cells becoming color5. ACTION7 did not restore already consumed strip cells in observed undo examples. Its exact role as counter, resource, or completion prerequisite remains unresolved.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 3, ACTION6 on an accepted playfield color10/cyan dot consumed that dot plus its paired dot, created a 2x2 color6/magenta block near the clicked endpoint, moved the color7 shape, and often consumed bottom-strip cells. Converting all visible playfield color10 dots was not sufficient for immediate completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-3 playfield color11/yellow 4x4 block could be moved by ACTION6 toward the lower-left color9 blob. Successful routes completed only after a color11 block had been moved near/adjacent to the top or edge of the color9 blob and a later ACTION6 was made in/near the blob; the exact final spatial predicate is not isolated.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two level-3 color15/purple 3x3 blocks could merge into one 4x4 color11/yellow playfield block. The two color15 components disappeared, a 4x4 color11 block appeared, and creation of this block itself was not terminal.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 3x3 color15/purple blocks could be moved stepwise by nearby ACTION6 clicks. Moving or having two color15 blocks was nonterminal before the color11 stage.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two appropriately arranged level-3 color6/magenta 2x2 blocks could merge into one 3x3 color15/purple block. Source color6 blocks disappeared, a 3x3 color15 block appeared, and the merge itself left level 3 NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 2x2 color6/magenta blocks were movable by accepted ACTION6 clicks near or around existing blocks. Old color6 cells cleared or restored while a same-sized color6 block appeared at a new location; movement alone was nonterminal.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-3 8-cell color7 shape moved across many ACTION6 transitions, including cyan conversions, block moves/merges, color11 creation/movement, and the final transition. It is a real visible state variable and not merely decoration.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 had reversible or resettable color2/gray transformed states in which the lower-left color9 blob and/or header color11 block changed to color2, often after the moving color7 shape interacted with cyan/color6/color15 objects. These states were nonterminal and were not required by the clean successful branches.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 entry visibly contained eight playfield color10 dots in four apparent pairs, a lower-left color9 blob, an 8-cell color7 shape near the upper-right playfield, top/header swatches, a larger header color11 block, and a bottom color0 strip.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 status remained level 3 / NOT_FINISHED through cyan conversion, color6 movement, color15 creation, color11 creation, gray/corruption branches, and color11 movement stages. It changed to level_after=4 only on each successful route's final ACTION6.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "RESET on level 3 restored the clean level-3 board variables, including the active color9 blob, header color11 block, color7 shape, original color10 dot set, and bottom strip, while staying on level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    }
+  ]
+}

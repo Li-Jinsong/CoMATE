@@ -1,0 +1,699 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tu93",
+  "level_index": 4,
+  "after_level": 4,
+  "card_count": 73,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The exact observed physical-winner level-0 completion transition ended with ACTION2 completing the level from the reached pre-final state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two failed sibling routes independently tested RESET then ACTION4 on level 0. Both observed the marker move rightward and the bottom-row strip change, but neither completed the level. This shows one initial ACTION4 alone is insufficient, not that ACTION4 has no effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, simply moving up to the upper corridor and continuing right into the color-8/color-15 region is not sufficient for completion; in supplied successful trajectories that tried it, that approach caused GAME_OVER and required RESET before a later solution.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1 is not an unconditional win command on level 1: from earlier states it moves upward or clears the 8/15 block without completing, and only from the final upper-right approach state does it complete.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 completion is consistently observed on a final ACTION4 after the route has handled red/purple markers and navigated toward the lower-left green/color-14 area; the exact final geometry remains unresolved.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, removing red/purple blocks is not itself the completion predicate; red-removal transitions remain level 2/NOT_FINISHED before later movement to the green/color-14 goal area.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three level-2 sibling trajectories established a strategy frontier around a down-facing red: entering or crossing its front node caused GAME_OVER, so the central connector route to green is unsafe while that sentry remains live.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four level-2 sibling trajectories directly show blocked movement is not a no-op: the blue player stayed in place and the level remained NOT_FINISHED, but the bottom color-6 row still shrank.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For the physical winner, the supported level-3 completion transition is ACTION3, advancing to level 4 after red removal and subsequent positioning.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 successful traces converge on a final ACTION3 after red has been removed and the avatar has been positioned near the color-14 green block; sibling traces with visible pre-final states show the avatar immediately right of green before the completing ACTION3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, red removal alone is not the completion predicate: the physical winner and siblings remain level 3/NOT_FINISHED immediately after red is removed, before a later positioning step and final ACTION3 completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 sibling traces established a red-hazard strategy frontier: the direct route into the green-adjacent node while red is alive caused GAME_OVER, whereas approaching red from the side/top removed it and allowed later movement toward green.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five level-3 successful siblings found successful routes ending in ACTION3 after red removal and green-adjacent positioning. These support the knowledge lineage but do not replace the physical checkpoint lineage.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Completion required more than merely taking actions or consuming the bottom-row color-6 counter: many earlier blocked and successful moves changed bottom-row cells and did not complete, while only the final state-dependent ACTION3 advanced to level 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, a simple direct top-row or central-column approach is incomplete and often fatal: four consecutive ACTION3 moves from start and direct ACTION2 descent from the top central branch caused GAME_OVER in multiple trajectories, including a central descent failure in the physical winner.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, ACTION1/ACTION2/ACTION3/ACTION4 act as up/down/left/right movement attempts on the 3x3 corridor graph when the adjacent path exists; blocked attempts leave blue and hazards in place while still changing the bottom row/action count.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For the physical winner, the concrete supported level-4 completion transition is ACTION3; it advanced the analyzed level from 4 to 5 with completed_analyzed_level=True.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION3 is not an unconditional level-4 win command. Early ACTION3 inputs moved left or caused GAME_OVER depending on hazard phase, while the final ACTION3 completed only after the route reached a safe green-area relation.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-4 green block can be temporarily hidden or replaced when an orange/purple hazard occupies its coordinates, and it can later reappear without reset; disappearance after a move is not by itself completion or permanent target loss.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The central green block is supported as the level-4 goal/exit area: the physical winner and five successful siblings all completed on a final ACTION3 after approaching that area safely, and one agent visibly had blue on the right side of the green before the final ACTION3. However, the exact contact, overlap, adjacency, or facing predicate remains unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 orange/purple hazards advance or change phase after accepted blue movement, but tested blocked wall-bump actions do not advance their positions; blocked actions still alter the bottom color-6 row.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The observed lower/right-side successful routes, including the physical winner's post-reset route and multiple sibling variants, are proven sufficient for their trajectories but are not proven necessary or minimal.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five level-4 successful siblings also completed on final ACTION3 after lower/right-side approaches to the green area. This strengthens the knowledge-lineage completion predicate but does not replace the physical checkpoint lineage.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four level-4 siblings independently showed that four consecutive ACTION3 moves from the clean start/top row are unsafe at the tested phase: the fourth left move caused GAME_OVER rather than completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 siblings showed that reaching a near-goal or below-goal position is not sufficient by itself: bad-phase upward entry into the green/goal area caused GAME_OVER, while corrected right-side approaches completed on final ACTION3.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 sibling reports provide a strengthened patrol-timing model: valid moves animate blue first and then hazards sweep to their next phase, so GAME_OVER can occur during the post-move hazard sweep into the blue destination.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five level-4 siblings independently established a central-column strategy frontier: even after left/right timing to reach the top central branch, direct ACTION2 descent at the tested phase caused GAME_OVER.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION2 is an unconditional win command independent of board state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "On level 0, one ACTION2 did not complete, while another ACTION2 completed only after a different pre-final state had been reached."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single ACTION4 from the initial state immediately solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner's first ACTION4 and two failed sibling ACTION4 attempts all left the level unfinished while changing the frame."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Blocked or no-main-object-movement actions have no observable effect.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Across multiple levels, blocked/no-object-movement actions still changed the bottom color-6 row while leaving the main player/object stationary and the analyzed level unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 2, any interaction with a red/purple block immediately completes the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner and successful siblings show red/purple removal transitions while level 2 remains NOT_FINISHED; completion occurs later on ACTION4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, removing red immediately completes the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The physical winner and siblings remain on level 3/NOT_FINISHED immediately after red removal; a later positioning action and final ACTION3 are still required."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, red is irrelevant scenery that can be ignored on the route to green.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Five successful sibling trajectories show that entering the green-adjacent/protected node while red remains alive caused red to descend into the avatar and produce GAME_OVER; later successful continuations removed red first."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, standing below or adjacent to the green goal is sufficient for completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Sibling traces reached below/near the green without completing, and pressing upward into the goal area at a bad hazard phase caused GAME_OVER rather than completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the direct top-row route or central vertical shaft is a simple safe solution.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Four consecutive left moves from start caused GAME_OVER in multiple siblings, and direct descent from the top central branch caused GAME_OVER in the physical winner and siblings. Later successes used lower/right-side timing routes instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, blocked moves are useful waits because they advance hazard phase.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The directly visible blocked ACTION1/ACTION2/ACTION4 tests changed the bottom row/action count but left blue and hazard positions unchanged; accepted movement was what advanced hazards."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, ACTION3 is an unconditional win command.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Many earlier ACTION3 inputs on level 4 produced ordinary left movement or GAME_OVER without completion; only the final ACTION3 from a route-specific safe green-area state advanced to level 5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the green target is permanently destroyed or removed when first covered by an orange hazard.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Multiple traces show the green 3x3 block disappears when covered by orange/purple and later reappears without reset."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, consuming the bottom color-6 row or merely taking enough actions is the completion predicate.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Many non-final actions, including blocked actions, consumed bottom-row cells and did not complete; the completion transition was a state-dependent final ACTION3 near the green area."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate triggered completion on level 0: overlap with the lower-right target-like object, entry into a target tile, adjacency, direction/facing, or another route-state condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the gameplay meaning of the bottom-row color-6 strip that changes during movement, blocked actions, hazard interactions, GAME_OVER, and reset across levels?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 1, what exact rule distinguishes the GAME_OVER side/rightward approach to the 8/15 block from the safe upward-from-below replacement?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 2, what exact final green/color-14 completion predicate is satisfied by ACTION4: attempting to enter green, touching it from an adjacent node, facing it with the internal dark pip, occupying a specific coordinate, or another state relation?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 3, what exact rule determines red's danger and safe removal: purple-marker facing, the node directly below red, approach direction, line of sight, animation timing, or another spatial relation?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 3, what exact pre-transition configuration satisfied the physical winner's completion check: avatar contact with color-14 green, adjacency from the right, overlap/entry, facing/internal marker orientation, coordinate, or another state relation?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact rule for the single dark/color-4 pixel inside the blue object on level 4? It changes side after some movements, but whether it encodes facing, orientation, or another condition relevant to completion remains unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were the repeated top-row pacing and lower/right-corridor approaches necessary for level 4, or are they only sufficient ways to synchronize the blue object with a safe final green entry?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full level-4 hazard patrol period and exact movement rule for each orange/purple object? The traces support deterministic patrols and sibling t08 proposed a period-42 model, but the full rule for all phases was not conclusively isolated across all routes.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact level-4 completion predicate: blue overlapping the green block, moving into it, becoming adjacent to it from the right, facing it with the dark pixel, or satisfying another goal-zone relation?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What does the color-15/purple pixel inside orange hazards encode on level 4? It appears related to travel direction or phase, but this remains unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the bottom color-6 row / progress counter affect level-4 failure or completion beyond displaying consumed actions? It changes on non-reset actions and resets visually, but the successful transition is not explained by the counter alone.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 includes a bottom-row color-6 strip that changes during nonterminal actions. Its exact gameplay role remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 completion occurred on the winner's final ACTION2 from the reached pre-final state, not on every ACTION2.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 has a movable color-9/color-4 marker with persistent board position on a maze-like grid. Movement actions update that position before completion; a single initial ACTION4 moves the marker but is not sufficient to complete.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 completion occurs on an ACTION1 after the route has cleared/overwritten the color-8/color-15 block from below and moved right toward the upper-right color-14 area. Earlier ACTION1 uses in the same level do not complete.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 uses a persistent 3x3 color-9/color-4 moving block on lanes/nodes. In observed connected positions, ACTION1 moves upward, ACTION2 downward, and ACTION4 rightward; the color-8/color-15 block has approach-dependent behavior, killing on the direct upper approach but being safely overwritten/removed from below.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Across levels 1, 2, and 3, a bottom color-6 row visibly changes during actions, including blocked/no-main-object movement actions, and is restored by reset after GAME_OVER. The traces establish it as a visible action/counter-like state but not whether it is a timer, energy bar, move counter, or part of a win/loss predicate.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 uses a blue color-9/color-4 player on a node graph. ACTION1/ACTION2/ACTION3/ACTION4 act as up/down/left/right movement attempts when the corresponding connector exists; blocked attempts leave the player in place while still changing the bottom row.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 successful traces complete only after navigating toward the lower-left green/color-14 block from a post-red-removal route state. The final observed command is ACTION4, but the exact contact/adjacency/entry predicate remains unresolved.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, removing red/purple blocks is an intermediate progress state, not the immediate completion predicate. Successful routes remain level 2/NOT_FINISHED after the last red removal before later movement toward the green/color-14 area.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2's red/color-8 objects with purple/color-15 markers have approach-dependent behavior. Front-node interactions can cause GAME_OVER, while safe route-specific approaches remove red/purple blocks and leave the level NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 completion is observed on a final ACTION3 after red has been removed and the avatar has been positioned near the color-14 green block. Exact contact/overlap/facing geometry remains unresolved.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 has a color-12/color-15 orange patrol on the right-side vertical route. It advances after successful avatar moves, does not advance on blocked actions, and mis-timed use of its column can cause GAME_OVER.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 uses a color-9/color-4 avatar with persistent macro-node position. On connected nodes, ACTION4/right, ACTION3/left, ACTION1/up, and ACTION2/down move by one node; blocked moves leave avatar and patrol unmoved but still change the bottom row.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-3 red color-8/color-15 block is hazardous while live when entering the guarded front/green-adjacent node. Safe side/top interaction removes or neutralizes it without immediate completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The blue 3x3 object contains a single dark/color-4 pixel whose side changes with some moves, consistent with an orientation/facing-like visible state. This dimension is repeatedly visible, but its completion relevance is unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The level-4 bottom color-6 row is stateful: non-reset actions, including blocked actions, consume or convert right-side bottom cells, while RESET restores the visible bottom row. The displayed level_non_reset_action_count can remain cumulative across visual resets, so the visual reset state and displayed count are distinct state dimensions.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Simple direct routes were blocked by timing: four consecutive left moves from start or direct descent from the upper central branch caused GAME_OVER in sibling traces, and the physical winner also observed a central descent GAME_OVER before reset. These observations establish a strategy frontier rather than proving the movement actions have no effect.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 4, ACTION1/ACTION2/ACTION3/ACTION4 act as up/down/left/right movement attempts on open corridors. When blocked by local geometry, the blue object and hazards stay visually fixed while the bottom row/action count still changes.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 starts or resets to a 64x64 maze-like 3x3-node corridor layout with the blue/dark 3x3 controllable object near the upper-right, a central/lower-middle green 3x3 block, four orange/purple 3x3 moving objects, and a full bottom row of color 6.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 completion is consistently observed on a final ACTION3 after a lower/right-side approach toward the central green area and a safe hazard phase. The physical winner completed on ACTION3; successful siblings also completed on final ACTION3. The exact predicate\u2014overlap, entry, adjacency, facing, or another green-zone relation\u2014remains unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 4, moving into or remaining where an orange/purple hazard reaches can produce GAME_OVER; the blue object disappears or is absent in the terminal frame, available actions reduce to RESET, and RESET restores the clean level-4 layout and normal actions.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 orange/purple 3x3 objects are moving hazards/patrols. Accepted blue moves advance hazard positions or phases and can temporarily cover the green block; blocked moves leave hazards unchanged. The green block can disappear under an orange/purple block and later reappear without reset.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sc25",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 48,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "ACTION1 and ACTION2 can alter the upper token's internal color-9/color-10 arrangement without immediately solving the level; whether these orientation/arrangement changes were necessary for the eventual successful routes remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION3 moves or rewrites the active upper color-9/color-10 token left along available color-2 path cells when passable; this movement occurs before and after the lower-board transformation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION4 is not a one-step initial solve and is context-dependent: from the initial/right-end context it showed no persistent final-frame movement or completion in multiple trajectories, while after a prior left move in one trajectory it visibly rewrote the upper token region rightward.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on lower-right board color-0 targets changes the clicked 3x3 target square to color 14; the clicked targets visually match the lower-left color-15 clue pattern in the successful traces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The far-right strip changes from color 14 to color 0 in segments during some actions, but the traces do not determine whether this strip is a progress meter, cost, timer, prerequisite, or unrelated indicator.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Completing the four observed clue-matching lower-right board clicks causes the board/object transformation, but the fourth click is not itself a level-completion transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the verified physical-winner completion transition, ACTION3 from the step-19 NOT_FINISHED state with the small post-panel-transformation pawn near/adjacent to the fixed upper block advanced level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Both completed level-0 trajectories first resolved the lower-right board into the transformed/small-pawn state, then completed only after additional ACTION3 left-movement steps of the upper pawn. This is a historical level-0 observation, not a generalized prescription for later levels.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on the lower-right panel's white target blocks changes selected targets and advances visible side state in the far-right strip; the first two matching target clicks mark targets color-14 and do not complete Level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The visible lower-left marked positions correspond to the lower-right white 3x3 target positions selected in all successful Level 1 traces. This supports a clue-to-target interpretation for the observed route, but the exact encoding rule and whether nonmatching cells fail were not isolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All six completed Level 1 trajectories reached completion only after selecting the three corresponding lower-right panel targets with ACTION6, reaching the panel-cleared/relocated-block state, then applying two ACTION1 actions from that phase. Five routes used exactly ACTION6, ACTION6, ACTION6, ACTION1, ACTION1; the remaining route added four nonfinal pre-panel actions before the same panel and final ACTION1 phase.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The Level 1 far-right color-14 strip changes to white/color-0 in successive segments during state-changing actions, but the traces do not establish whether the strip is a progress meter, cost, timer, prerequisite, or merely a visible state-linked indicator.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the verified physical-winner completion transition for level 1, after three ACTION6 clicks on the lower-right panel targets and one nonfinal ACTION1, the second consecutive ACTION1 advanced from level 1 to level 2 with completed_analyzed_level=True.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After the panel transformation has placed the blue/cyan color-9/color-10 block in the upper/mid central track, ACTION1 advances the block state upward or into the upper-region arrangement; the first such ACTION1 does not complete, while the second consecutive ACTION1 completes Level 1 in the observed successful routes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Pre-panel ACTION2/ACTION3/ACTION4 actions are not required by the observed five-action Level 1 solution pattern: the physical winner and four successful siblings solved without using ACTION2, ACTION3, or ACTION4 on Level 1. One nonwinner trajectory showed those actions can change the lower block before panel clearing, but they did not replace the later panel-clear and ACTION1 completion phase.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The third matching ACTION6 panel click is a transformation/progress step, not the win transition: it clears or resolves the selected panel area and relocates/enables the central mover near y19-22, while Level 1 remains incomplete.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION4 has no observable effect in all contexts.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Initial ACTION4 often had no persistent final-frame displacement, but one agent reported temporary animation changes and another showed ACTION4 after a prior left move visibly rewriting the upper token region rightward. Lack of immediate completion is therefore not evidence of universal no-effect."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling the four lower-right target cells is by itself the level-0 win transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Both successful traces remained NOT_FINISHED immediately after the fourth target click/panel resolution and required later ACTION3 movement before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION4 from the initial/top-right state directly completes level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the physical winner and two failed sibling traces, ACTION4 from the initial/right-end context did not complete or advance the level; t04 and t05 also reported unchanged final frames."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Short early upper-only sequences such as ACTION4 then ACTION3 or ACTION4 then ACTION1 solve level 0 without the lower-board transformation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Failed siblings remained NOT_FINISHED after ACTION4\u2192ACTION3 and ACTION4\u2192ACTION1; successful traces also show early upper-control actions causing state changes or animations rather than immediate solves."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pre-panel ACTION2, ACTION3, or ACTION4 actions are required for the observed Level 1 solution.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and four successful siblings completed Level 1 in five actions without using ACTION2, ACTION3, or ACTION4. Another agent did use those actions before the panel sequence, but they did not replace the later ACTION6 target selections and ACTION1 completion phase."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single ACTION1 after the Level 1 panel transformation is sufficient to complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "In every successful Level 1 route, the first ACTION1 after panel transformation changed the central block state but did not complete; the second consecutive ACTION1 was the completion transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The third ACTION6 panel click at approximately (30,55) is itself the Level 1 completion transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Across all six successful Level 1 trajectories, the third matching ACTION6 click caused panel clearing and block relocation but left Level 1 NOT_FINISHED; completion occurred only later after ACTION1 actions."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the exact level-0 completion trigger contact/merge with the fixed upper color-9/color-10 block, entry into a particular coordinate, or some other condition reached by the final ACTION3?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What role, if any, does the far-right strip play in level-0 logic or completion?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Did the earlier level-0 ACTION1/ACTION2 internal arrangement changes affect whether later lower-board resolution or upper-pawn movement could succeed?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Coverage abstention: two agents provide initial/reset observations but no post-RESET gameplay-action deltas, so they cannot support or contradict any non-reset action mechanic or completion predicate.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is resolving the level-0 lower-right board and shrinking/reconfiguring the upper token strictly necessary for completion, or merely part of the two observed successful routes?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 1, are the three panel selections strictly necessary for completion, or are they only the shared setup used by all supplied successful routes?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact same-level geometry occurs on the final Level 1 ACTION1 completion step is unresolved, because visible traces record the level transition and broad frame replacement rather than a clean in-level post-contact crop.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does Level 1 completion specifically require the upward-moving block to contact, dock with, or enter the upper blue/cyan region, or is the final ACTION1 checking a different predicate?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 1, was the exact order of the three lower-right panel target clicks necessary, or would alternate orders of the same three target cells also trigger the same panel-clearing relocation?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What role, if any, does the Level 1 far-right strip play in level logic or completion?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full Level 1 role of ACTION2, ACTION3, and ACTION4 outside the single pre-panel exploration? They visibly control lower-block arrangement/position there, but their relevance to alternate completions remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The far-right two-column color-14 strip is stateful: in successful traces, multiple actions changed successive 2-row by 2-column strip segments from color 14 to color 0. Its role as progress meter, cost, timer, or completion prerequisite remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "After RESET, level 0 consistently appeared NOT_FINISHED with available actions ACTION1, ACTION2, ACTION3, ACTION4, ACTION6, and RESET. The visible scene was mostly color 5, with an upper color-2 rail/path and color-9/color-10 clusters, lower framed clue/board structures, and a far-right color-14 strip.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the fourth matching lower-right board click, the lower-right board resolved/cleared to color-2 cells and the upper movable object changed into a smaller 2x2 color-9/color-10 pawn. This transformation was an intermediate progress state and did not itself finish the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-left color-15 clue pattern corresponds to four lower-right color-0 3x3 target cells. ACTION6 on those lower-right target cells changes the selected 3x3 square from color 0 to color 14; the first three matching clicks did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The upper token has an internal color-9/color-10 arrangement/orientation state. ACTION1 and ACTION2 can swap color-9 and color-10 cells inside the upper token area without immediately completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active upper color-9/color-10 object has a visible position on the upper color-2 path. ACTION3 shifts or rewrites that object left along passable path cells before and after the shrink transformation; ACTION4 is context-dependent, showing no persistent movement at the initial right/end context but rightward rewriting after a prior left move in one sibling.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on the first two selected lower-right white 3x3 target blocks changed each clicked block from white/color-0 to color-14 and changed successive top segments of the far-right color-14 strip to white/color-0. These first two target selections did not complete Level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-left framed panel displayed three marked clue groups, and the lower-right larger panel displayed corresponding white 3x3 target blocks at upper-left, upper-middle, and center/middle-middle positions. In every successful Level 1 trace, those three lower-right white target blocks were selected with ACTION6 before the later movement/completion phase.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The far-right two-column color-14 strip is stateful on Level 1: across observed non-reset actions, successive upper segments changed from color-14/green to white/color-0. The traces establish it as a visible state-linked indicator, but do not determine whether it is a progress meter, cost, timer, prerequisite, or unrelated marker.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 entry consistently appeared NOT_FINISHED with levels_completed=1/6 or level 1 active, non-reset action count 0 for fresh routes, and available actions ACTION1, ACTION2, ACTION3, ACTION4, ACTION6, and RESET. The visible layout contained a central light-gray track/playfield with blue/cyan or color-9/color-10 blocks and yellow/color-11 markers, lower-left and lower-right framed panel regions, and a far-right two-column color-14 strip.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the three-target ACTION6 panel transformation placed the blue/cyan color-9/color-10 block in the upper/mid central track, the first ACTION1 changed the central upper-track block state and did not complete Level 1. In the winner and most siblings this is described as an upward shift from about y19-22 to y15-18, with the vacated cells restored to light-gray/yellow-mark track cells; another sibling records the same phase as an upper-region color/arrangement update rather than an isolated local completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "In one non-winner only, before panel clearing, the lower blue/cyan color-9/color-10 block had visible position and arrangement controls: ACTION2 from the initial state swapped the lower block's internal color arrangement without translating it, ACTION1 moved it upward, ACTION3 moved it left, and ACTION4 moved it right/back. None of those pre-panel actions completed the level, and the route later still used the panel-clear and ACTION1 completion phase.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A second consecutive ACTION1 from the state produced by the first post-panel ACTION1 completed Level 1 in all six successful trajectories, advancing from level_before=1 to level_after=2 with completed_analyzed_level=True where recorded.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The third ACTION6 on the center/middle-middle target, after the first two target cells had been marked, triggered a larger transition: selected lower-right panel cells cleared or changed to light gray/color-2, the lower central blue/cyan color-9/color-10 4x4 block region was cleared, and a corresponding 4x4 block appeared in the upper/mid central track around x31-34,y19-22. This transformation was progress but did not immediately complete Level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

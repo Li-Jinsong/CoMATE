@@ -1,0 +1,280 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ls20",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 29,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The bottom color-11/yellow strip visibly tracks many ordinary movements by losing one two-cell column per normal move, but blocked upper pushes and marker/switch actions show exceptions; no supplied trace establishes that a specific strip count is required for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-0 completion transition is not just an ordinary local 5x5 movement: the final successful action advances level_after from 0 to 1 and produces a large board redraw/transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, ACTION1/ACTION2/ACTION3/ACTION4 are directional controls for the 5x5 color-12/color-9 block, moving it up/down/left/right by one 5-cell tile when the destination is passable.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After the block leaves the marker, the marker cells can reappear while the lower-left display remains changed, separating marker visibility from the remote display/switch state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Moving the block onto the small color-0/color-1 marker is not by itself a level-completion trigger: it hides/overwrites the marker and changes the lower-left display, but level 0 remains NOT_FINISHED immediately afterward.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Merely moving into the upper approach or partially overlapping the top framed pattern is insufficient for immediate completion; several routes reached an upper/partial-overlap state and remained on level 0 before a later action or changed prerequisite state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the analyzed successful level-0 trajectories, completion occurred on a final ACTION1 from an upper target/lock/chamber state after earlier route steps had interacted with the marker/display; this is a scoped historical observation of level 0, not proof of the exact geometric rule.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Before marker/display activation, direct upper-chamber ACTION1 attempts can fail or be blocked with no completion; after marker interaction and return to the top chamber, the corresponding upper ACTION1 completed in two trajectories. This supports a marker/display gate for the upper lock, while leaving the exact gate state unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "Lower-right color-8/red HUD-like marks were visible in the initial layout and remained functionally unresolved; one agent explicitly reported them staying present across inspected frames, and one route finished before any exhaustion/failure state was observed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The simple model 'every non-final action consumes the bottom strip' is too broad: sibling traces show blocked upper pushes with no strip change and marker/switch-triggering actions that do not visibly shrink the strip, even though ordinary open-floor moves usually do.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In sibling traces, the lower-left display can be visually compared with the top blue target pattern: one sibling reported the marker-changed panel appearing to match the upper chamber pattern, and another explicitly used switch cycling to match the bottom-left display to the top target before the successful upper-lock route. Matching/standing on the switch alone still did not immediately complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any overlap with the top framed pattern completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected: multiple routes observed partial overlap or upper approach states that remained NOT_FINISHED before a later/further ACTION1 transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The small color-0/color-1 marker is an immediate collectible-style win trigger.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected for level 0: in the winner and all successful siblings, moving the block onto the marker changed marker/display state but left level_after at 0 and state NOT_FINISHED immediately afterward."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Simply driving the block to the upper chamber before interacting with the marker/display is sufficient to solve level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected by sibling-controlled contrasts: two siblings reached the upper chamber before marker activation and an additional ACTION1 did not complete; after marker/display interaction and return to the upper chamber, the final ACTION1 completed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Trying each basic direction near the starting configuration solves the level immediately.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected: early exploratory ACTION1/ACTION2/ACTION3/ACTION4 moves only repositioned the block and changed HUD state while level 0 remained unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every movement or non-final action always decrements the bottom color-11/yellow strip.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected as an unqualified rule: ordinary open-floor moves often decrement the strip, but blocked upper pushes and marker/switch actions in sibling traces can have no visible strip decrement."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional meaning of the lower-right color-8/red HUD-like clusters, if any?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which lower-left display state is required, if any: the first marker press state, a pattern matching the top target, a particular cycle count, or simply any marker activation before the upper lock?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is marker/display activation strictly necessary for every possible level-0 solution, or only for the tested successful routes? Sibling contrasts show direct top attempts failing before marker activation, but the supplied traces do not exhaust all alternate routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial relation between the 5x5 block and the upper framed pattern triggers completion: crossing a boundary, entering a chamber cell, matching/overwriting specific cells, or pressing into a lock after satisfying a display state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the bottom color-11/yellow strip have a causal role such as fuel, timer, or move budget, and what would happen if it were exhausted? All supplied routes completed before any exhaustion/failure state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Movable actor position is the 5x5 color-12/color-9 block. When destination space is open, ACTION1 moves it up by one 5-cell tile, ACTION2 down, ACTION3 left, and ACTION4 right; the vacated footprint is restored to the underlying floor or marker colors.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Blocked or ineffective upper-chamber push before marker/display activation: in sibling routes, after the block had reached the top chamber approach before marker interaction, an additional ACTION1 produced no level completion; in two trajectories the blocked push also produced no final grid change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Bottom color-11/yellow strip state: ordinary successful movement actions generally convert the next two-cell column of the bottom strip from color 11/yellow to color 3, advancing left-to-right. Sibling traces show exceptions for blocked upper-chamber pushes and marker/switch-triggering moves, so the strip is a movement/progress or fuel-like meter with interaction-specific exceptions; no trace establishes a required strip value for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level completion transition state: the successful level-0 routes all ended with ACTION1 from an upper target/lock state, changing level_after from 0 to 1 and setting completed_analyzed_level=true, with a large board redraw rather than only a local 5x5 movement delta.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Lower-left display state: marker/switch interaction changes the lower-left panel, including repeated 9\u21945 swaps in an 8-cell region. The changed display can persist after the block leaves the marker, and in one sibling trajectory repeated entries onto the marker cycled the display through distinct patterns.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Small color-0/color-1 marker occupancy/restoration: the movable block can cover the marker, causing its visible 0/1 cells to disappear under the block, and when the block moves away the marker cells reappear. Covering/pressing the marker also changes remote lower-left display cells, but the marker interaction alone does not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 reset layout: a 64x64 scene with a gray corridor/arena, a 5x5 two-color block with color 12 on its top rows and color 9 on lower rows near x34-38,y45-49, a small color-0/color-1 marker around x20-22,y31-33, a top framed color-5/color-9 pattern/chamber around x32-40,y8-16, a lower-left display panel, and bottom HUD-like elements including a color-11/yellow strip and color-8/red clusters.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Top boxed pattern/upper chamber relation: moving the block into the upper target/chamber area is completion-relevant, but merely reaching a partial-overlap or approach state does not immediately finish the level. The observed level-completing transition is a further ACTION1 from that upper-region state after prior marker/display interaction.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "cd82",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 27,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 is context-dependent: before the final setup it can paint, overwrite, toggle, or no-op visible target/canvas cells without completing the level; in a later context the same control completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 applies the currently active color through the current stencil/tool footprint onto the lower target/canvas region, including overwriting prior color in the same footprint.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on top swatch coordinates changes the active color/indicator and recolors the active tool or region; ACTION6 selection/recoloring alone was not an immediate completion event in the observed routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 0, the physical winner's checkpoint-producing transition is the final ACTION5, not any sibling route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1-ACTION4 operate as context-dependent pose/position controls for the active stencil/tool/object: they can tilt, restore, move to side/lower variants, or no-op at limits. These pose changes alone did not immediately complete level 0 in the cited transitions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-0 trajectory completed the analyzed level on an ACTION5 transition from level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The top-left white/color-0 over purple/color-15 sample and the top-right swatches are repeated visible sibling observations, giving an externally visible target/reference cue for level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful sibling routes strongly support a level-0 target relation of making the main canvas/block match the visible color-0/white-over-color-15/purple reference. The exact predicate is still scoped to level 0 and should not replace the physical winner transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 clicks on the playfield/canvas or already-selected swatch were not equivalent to swatch selection: sibling tests saw no meaningful board effect beyond possible bottom-row marker changes and no completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling traces expose lower/side stencil modes not fully isolated in the physical winner report: ACTION2 from upper tilted states can enter lower-left or lower-right modes, and ACTION1 can return from lower modes toward upper tilted states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A bare ACTION5 or the first/centered paint stamp by itself solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple trajectories show earlier ACTION5 uses painting or toggling visible target/canvas cells while level 0 remained unfinished; completion occurred only on a later ACTION5 after additional setup."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 color selection/recoloring is itself a completion action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "ACTION6 swatch uses visibly recolored the active region or changed the indicator but left level 0 unfinished in the cited trajectories."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Making the main canvas/block entirely color 15/purple is sufficient for level completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Sibling traces reached all- or near-all-purple canvas states without completing; later selecting color 0/white and applying an ACTION5 was needed for completion in those routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Bottom-row marker advancement alone is the win trigger.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The marker advanced on many non-winning actions across successful trajectories; those actions left the analyzed level at level 0."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION1 or ACTION2 is globally inert on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Although ACTION1/ACTION2 sometimes changed only the bottom marker or no visible playfield cells, later states show they can move or reconfigure the tool/stencil into different pose or lower/side states."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the precise final level-0 winning frame immediately before or during the level transition, given that several reports only expose the broad level-transition diff or the next-level redraw?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should the physical winner's final context, where ACTION6 at x=43,y=4 recolored the active region from color 0 to color 15 before completion, be reconciled with sibling routes whose final successful ACTION5 commonly used color 0/white from a top/center relation after preparing lower color 15/purple?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the exact win predicate simply matching the top-left color-0/white-over-color-15/purple sample on the lower canvas, or does it also depend on final active tool pose/color/history at the moment ACTION5 is pressed?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact object/target relationship made the physical winner's final ACTION5 complete level 0, as opposed to its earlier ACTION5 uses that only toggled a lower 10x5 rectangle?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full pose-transition graph for ACTION1-ACTION4, including limits/no-op cases and lower-left/lower-right modes?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What does the bottom-row marker represent: action history, an input log, progress toward a constraint, or another state variable?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A top swatch/indicator selection controls the active object fill color. ACTION6 on the color-0/white swatch or color-15/purple swatch moves the top indicator and recolors the active tool/stencil region between color 0 and color 15. These recolor/selection actions did not immediately complete the level in the observed traces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A bottom-row marker/action-history-like state repeatedly changes individual row-63 cells from color 4 to color 5 in a right-to-left progression. Many such changes occur without level completion, and some actions show only this marker change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower target/canvas/block retains painted color state. ACTION5 can apply or overwrite the selected active color onto pose-dependent footprints such as a 10x5 band, triangular wedges, side patches, or lower-mode patches. Intermediate painted states were visibly real but often did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level index/completion state changes from level 0 to level 1 on a completing ACTION5. In all supplied successful trajectories, earlier setup actions left the analyzed level unfinished, and the recorded completing transition was an ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Several sibling traces show a static top-left reference/sample panel with color 0/white above color 15/purple, alongside top-right swatches and a lower canvas/target block. This repeated visible invariant supports the target-pattern interpretation, although the physical winner report did not independently describe this panel.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The movable compound object/stencil/tool has visible pose and position states. ACTION1-ACTION4 change, rotate, tilt, move, or sometimes no-op this object depending on the current state; several observed moves change about 200 cells and do not by themselves complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

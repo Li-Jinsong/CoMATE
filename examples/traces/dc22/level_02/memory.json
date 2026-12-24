@@ -1,0 +1,636 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "dc22",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 66,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 completion is associated with routing the green/color-14 avatar through configured colored paths into the upper goal area near the yellow/color-11 marker; observed successful routes completed only after that late upper-route context.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 0, right-side colored fills are actionable route toggles for corresponding left-side colored route pieces, not passive decoration and not direct completion buttons.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 static lower-pad placements, yellow-relative center alignment, and red/blue target toggles without subsequent configured-path traversal were insufficient to complete the level in tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 sibling attempts supplied negative coverage for static-code models: lower-pad placement sweeps, center/yellow-alignment tests, and target cycles did not complete the level unless followed by actual colored-route traversal.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four non-winner successful level-0 trajectories independently reproduced the same high-level completion pattern: configure colored routes, move the green avatar through the upper path, and complete from the late upper-route context. This strengthens the level-0 completion predicate but does not replace the physical winner lineage.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 completion is supported as moving the 2x2 color-14 avatar onto or into contact with the small color-11/yellow marker area via final ACTION4 from the adjacent upper approach, not clicking the marker remotely.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 1, reaching the lower red/gray feature by avatar movement reveals a new right-side red/color-8 control and changes local lower-feature cells; earlier remote clicks on that feature did not reveal it.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 1, sweeping the initially reachable red/blue/light-gray component, occupying the red/maroon embedded marker, reaching the far-right red-band gray endpoint, or testing adjacent gap targets did not complete the level before the lower-feature/red-panel route was discovered.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 1, visible right-side colored panels/blobs act as route-state controls for left-side structures: blue toggles the blue path, color-7/magenta toggles the lower bridge/column, and the later red panel toggles the upper red route. These controls do not directly complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five non-winner successful level-1 trajectories independently reproduced the same completion predicate as the winner: after using colored route controls and the lower-feature red-panel unlock, the final successful action moved toward/onto the yellow marker and advanced level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling successes strongly replicated the lower-feature unlock: routing the avatar to the lower red/gray feature revealed a right-side red/color-8 panel, and clicking that new panel reconfigured the red path used for the final climb.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 completion is supported as moving the green 2x2 avatar onto or into contact with the yellow 2x2 goal/goal-side region after the route has been opened. The exact hidden contact cells are unresolved, and the final movement direction varies by route.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2, the apparently direct route from the lower red-column/red-edge area into the purple checker barrier toward the yellow goal was blocked before the lower-spur/right-purple-panel mechanism was activated. Magenta off-pad phase swaps did not make that move valid.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2, the 2x2 green avatar is the controlled object. Directional actions move it by 2-cell steps on valid route cells and can be blocked by invalid dark/checker/unsupported destinations.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2, after reaching the lower-left apparatus via the magenta teleport, moving onto or through the lower purple/gray spur/patch reveals a new right-side purple panel. This is a movement-triggered state change, not a remote local-purple click.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2, the right magenta panel is not a purple-bridge opener by itself. Off-pad, it swaps the two small magenta/light-magenta pad patterns; when the avatar occupies the upper pad, the same right-panel click relocates the avatar to the lower paired pad.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "In level 2, the maroon block inside the red system functioned as a safe pivot in sibling routes: after the avatar moved back onto or near maroon, the red panel could be retoggled to the horizontal layout while the avatar stayed supported; red-panel clicks from the lower red-column occupancy could fail to change the red layout.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2 tested states, direct or remote ACTION6 clicks on local purple/checker cells, the yellow goal, small magenta pad coordinates, the lower-left solid purple-looking object, or the maroon region did not open the route or complete the level. This does not negate the later spawned right-side purple panel mechanic.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2, the right red and blue panels are route-state toggles: blue changes blue bridge fragments at the start/left/lower-left regions, and red swaps a central horizontal band with a vertical red column through the maroon area. These toggles are visible mechanics but not direct completion buttons.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2, ACTION6 on the newly revealed right-side purple panel converts central/goal-adjacent purple checker or blocked regions into solid color-15 bridge sections. The click enables later traversal but is not itself the completion transition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The successful level-2 routes all used colored-route reconfiguration, magenta pad relocation, lower-spur purple-panel spawn, right-purple-panel activation, and later movement toward the yellow goal, but the exact minimal toggle ordering and which exploratory retoggles are strictly necessary remain unisolated.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 sibling traces supplied strong negative coverage for premature purple/goal theories: direct clicks on local purple/checker cells, small magenta pad coordinates, lower-left purple-looking cells, the maroon region, or the yellow goal did not open the route or complete the level before the spawned right-purple-panel solution.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five non-winner successful level-2 trajectories independently reproduced the winner's high-level route family: use red/blue route toggles to reach the upper magenta pad, use the right magenta panel while on that pad to move to the lower pad, enter the lower purple/gray spur to reveal the right purple panel, click that purple panel, and then route the avatar toward the yellow goal until level 2 advanced to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 sibling explorations preserved an important blocked frontier: before the spawned purple panel was activated, moving from the lower red/red-edge area directly into the goal-side purple checker barrier or through an apparent underpass was blocked, so a simple direct-path model was incomplete.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 siblings independently replicated the lower-spur purple unlock: movement into the lower-left purple/gray patch revealed a right-side purple panel, and clicking that panel solidified central purple bridge sections used for the final route.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-0 lower green pad is solved by the avatar's final position alone, including simply matching the yellow marker's relative center position.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple trajectories visited lower-pad positions or tested center/yellow-alignment states without completing level 0; successful routes required leaving the lower pad and traversing configured colored routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The right-side colored regions in level 0, level 1, or level 2 are direct submit/win buttons.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Right-side colored clicks repeatedly changed route state while the analyzed level remained NOT_FINISHED; completion occurred later on movement after path traversal."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking small left-side objects such as the avatar, yellow marker, red/maroon pieces, local magenta pads, purple checker cells, floor, seam, or right outline pixels is the main route-control or completion interaction.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Across levels, tested local clicks produced no main-board change or only bottom-row marker changes in the tested states; route controls were right-side colored panels, movement-triggered unlocks, and the magenta panel conditional on pad occupancy."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every toggle or retoggle observed in the level-0, level-1, or level-2 successful routes is proven necessary.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "The traces establish visible state changes and successful historical routes, but no supplied controlled counterfactual removes or reorders every individual toggle while holding the rest constant."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 lower red/gray feature is merely dead-end decoration with no route-state effect.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Multiple trajectories visibly showed that physically stepping onto the feature revealed a new right-side red/color-8 control, which then toggled the red route used for success."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 horizontal red/maroon band, embedded maroon marker, or far-right gray endpoint is itself the completion target.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Sibling trajectories occupied/swept those positions without completion; completion occurred after lower-feature/red-panel route construction and final movement onto/contacting the yellow marker."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 or level-2 yellow marker is activated by remote ACTION6 clicking.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": [
+        "Remote clicks on yellow in sibling traces did not visibly change the board or transition the level; successful transitions occurred after avatar movement into the marker/goal-side region."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The apparent dark underpass or direct lower exit from the level-2 red/maroon area bypasses the purple mechanism.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One sibling trajectory tested ACTION2 down from the horizontal red/maroon area and from the bottom of the vertical red bridge; both were blocked. Later success used the magenta/lower-spur/right-purple-panel route instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-2 right magenta panel, when clicked from an ordinary off-pad position, opens or solidifies the purple bridge.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Off-pad magenta-panel clicks only swapped the two small 6/7 pad patterns and did not alter the purple barrier. Purple solidification occurred only after the lower-spur movement revealed the right-side purple panel and that new panel was clicked."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A simple direct path from the lower red column/red edge into the level-2 purple checker barrier reaches the yellow goal before the purple-panel mechanism.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Winner and sibling traces repeatedly found movement into the purple/checker barrier blocked before lower-spur panel spawn and right-purple-panel activation; later success required the spawned purple panel to solidify bridge sections."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking visible local purple/checker cells directly is the level-2 purple bridge activation.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Multiple successful sibling traces clicked local purple/checker cells before the purple panel was spawned and observed no bridge/terrain change or completion. The effective purple activation was clicking the newly revealed right-side purple panel."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final board location, overlap, or contact condition causes completion when the avatar reaches the yellow/color-11 goal area across levels?",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the bottom-row color-0 to color-3 marker have any gameplay effect, or is it only an action/status trace across levels?",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the level-2 magenta teleporter work symmetrically from the lower pad back to the upper pad when clicking the right magenta panel, or was only upper-pad-to-lower-pad relocation established?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What precise rule governs red-panel retoggling in level 2 when the avatar occupies affected red terrain versus maroon/pivot terrain?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which colored route activations and retoggles are strictly necessary in level 2, and what is the minimal ordering that opens a valid route to the yellow marker?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the complete passability table for level-2 gray, blue/color-9, red/color-8, maroon/color-13, magenta/color-6/7, solid purple/color-15, checker purple, dark/background, and yellow/color-11 cells under each panel state?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact condition spawns the level-2 right-side purple panel: the avatar's specific position, contact with particular lower purple/gray cells, movement direction, prior panel phases, or a combination?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 movable 2x2 color-14/green avatar position on a 2-cell lattice. Directional actions move it when the destination is passable; blocked moves can leave the avatar in place.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 many non-reset actions changed one or more bottom-row cells from color 0 to color 3. This marker can be the only visible change for inert clicks and did not by itself complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 completion state remained level 0 / NOT_FINISHED through many movements and toggles. Successful routes completed only after the avatar was routed into the upper path/goal area; the failed route never advanced beyond level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 passability depends on terrain and configured path state: lower light-gray terrain is initially passable, inactive/checker/dark areas can block movement, and configured solid colored route cells become traversable.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 right-side colored fill regions act as remote route controls: the upper/right color-8 target changes left-side red route state, and the lower/right color-9 target toggles left-side blue path areas. These clicks did not immediately complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has a movable 2x2 color-14 avatar. Directional actions move it by 2-cell steps over valid terrain and restore or expose underlying terrain under the vacated footprint.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has a right-side blue/color-9 ACTION6 control that toggles the left blue structure between alternative path configurations. The click itself does not move the avatar or immediately complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 repeats the auxiliary bottom-row progress/log phenomenon: many accepted actions turn color-0 cells to color-3. These changes can accompany movement, toggles, or otherwise inert actions and are separate from completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has a right-side color-7/magenta ACTION6 control that toggles a left-side color-7 route region between horizontal-bridge and vertical-column layouts. The click itself does not immediately complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 completion state changed only on final ACTION4 transitions in successful traces. Earlier movement, local clicks, and right-panel toggles remained level 1 / NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has a lower red/gray feature that changes when physically reached by the avatar: stepping onto or through it alters local lower cells and reveals a new right-side red/color-8 panel region. Remote ACTION6 clicks on the feature before physical contact did not produce the same effect.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 movement is constrained by visible route topology. The avatar can traverse configured gray and colored route cells, while attempted moves into background or gaps can leave the avatar in place.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the lower feature reveals it, the right-side red/color-8 ACTION6 control toggles a large left-side red/color-8 structure between horizontal/band and vertical-route configurations. The red-panel click changes route topology but does not immediately complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 has a movable 2x2 green/color-14 avatar. ACTION1/ACTION2/ACTION3/ACTION4 move it by 2 cells when the 2x2 destination footprint is traversable; blocked moves into dark/checker/unsupported terrain can leave the avatar in place while the level remains unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 right-side blue ACTION6 control toggles blue/color-9 bridge geometry in the start-adjacent top bridge, left-side blue bridge, and lower-left blue bridge regions. The click changes route topology but does not immediately complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 2 repeats the auxiliary bottom-row counter-like strip: many accepted moves and clicks change bottom-row cells from color 0 to color 3. This can occur even when the main board does not change and is separate from immediate completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 completion occurs only after the avatar has been routed through the configured red/blue/magenta/lower-purple/purple-panel route toward the yellow 2x2 object. The final physical-winner transition was ACTION2, while successful siblings completed on final ACTION4 or ACTION2 depending on approach direction.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 entry frame contains a 2x2 green avatar near the region (30,18)-(32,20), a 2x2 yellow object near the region (32,38)-(34,40), central red/maroon/blue/purple route structures, paired small magenta/light-magenta pads at upper-left and lower-left, and right-side red/blue/magenta panels. The shared checkpoint-entry frame is one common observation.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 has a movement-triggered purple state change after using the magenta teleport/lower route: moving onto or through the lower purple/gray spur/patch changes local cells and reveals/fills a new right-side purple/color-15 panel region. This movement does not itself complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 right-side magenta ACTION6 control has two visibly distinct effects. When the avatar is not on a small magenta/light-magenta pad, it only swaps the paired pad color patterns. When the avatar stands on the upper pad, clicking the right magenta panel teleports or relocates the avatar to the lower paired pad while restoring the upper pad colors.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 right-side red ACTION6 control toggles red/color-8 terrain between a horizontal bridge/band through the maroon area and a vertical red column through/around the maroon block. The click itself does not complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 2 red toggling has an observed occupation/safety boundary: in sibling traces, a red-panel click while the avatar stood at the lower end of the active red column produced no red-layout change, while retoggling from the maroon/key-like block did change the red layout and left the avatar supported. The exact rule is not isolated.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the right-side purple/color-15 panel is revealed, ACTION6 on that panel converts central/goal-adjacent purple checker or blocked regions into solid-looking color-15 bridge sections. The purple-panel click changes route topology but does not immediately finish the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

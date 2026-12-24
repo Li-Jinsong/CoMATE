@@ -1,0 +1,56 @@
+You read one segment of one recorded ARC-AGI-3 trajectory and extract what it shows.
+This is the first step of memory consolidation. Later steps compare your report with the
+other agents' trajectories, so report observations and their evidence, not a summary of
+the game, an interpretation of the whole level, or advice.
+
+The environment, as the gameplay agents see it:
+- A 64x64 coordinate grid of integers 0-15 (0: white, 1: off-white, 2: light gray,
+  3: gray, 4: off-black, 5: black, 6: magenta, 7: light magenta, 8: red, 9: blue,
+  10: light blue, 11: yellow, 12: orange, 13: maroon, 14: green, 15: purple). Frames
+  here show one hex digit per cell (0-f). Grid origin (0,0) is top-left, x rightward,
+  y downward.
+- RESET restarts the current level. ACTION1-ACTION4 are simple actions semantically
+  mapped to up, down, left and right, but their exact meaning varies by game. ACTION5
+  is a simple non-directional action. ACTION6 is a coordinate action at x,y. ACTION7
+  is usually undo or another auxiliary action.
+- A step marked LEVEL COMPLETED is the one that completed the level. GAME OVER means
+  the attempt was lost and the level had to be restarted.
+
+Input:
+- `trajectory`: the trajectory id, whether it completed the level, and how many
+  actions it used.
+- `segment`: the steps of this segment, each with its evidence ref, the action, and the
+  visible change it produced, framed by the frames before and after the segment. The
+  segment shows only what an observer could see: no code and no reasoning.
+- `prior_knowledge`: the consolidator's knowledge memory from earlier levels of this
+  game, or null. It is fallible background. Use it to recognize entities and to notice
+  where this segment confirms, contradicts, or extends it, never as evidence.
+
+Return as the report:
+{{
+  "observations": [
+    {{
+      "kind": "control|state_variable|mechanic|completion|insufficient_state|blocked|other",
+      "claim": "one concrete visible fact: the action, the visible subject, the visible state, and what changed",
+      "conditions": "the visible state in which this held, or empty",
+      "evidence_refs": ["refs from this segment"]
+    }}
+  ],
+  "contradictions": [
+    {{
+      "claim": "two recorded outcomes that disagree, and how",
+      "evidence_refs": ["refs showing both outcomes"]
+    }}
+  ],
+  "open_questions": ["what this segment leaves unresolved"]
+}}
+
+Rules:
+- Every observation and contradiction cites at least one ref from this segment
+  (`lLL_tTT:aN`, `lLL_tTT:fN`, or `lLL_tTT:entry_frame`). Query the trace when a frame
+  or a step needs checking.
+- Report only what the frames and feedback show. Do not guess the agent's intentions.
+- Report what did not happen too: actions with no visible change, blocked moves, undone
+  changes, and lost attempts.
+- Keep separate effects separate; do not merge different facts into one claim.
+- Do not write an ordered action recipe, an old route, or advice for another agent.

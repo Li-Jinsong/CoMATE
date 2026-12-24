@@ -1,0 +1,12 @@
+{"step": 1, "action": "RESET", "state": "NOT_FINISHED", "level_before": null, "level_after": 0, "completed_level": false}
+{"step": 2, "action": "ACTION1", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 3, "action": "ACTION2", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 4, "action": "ACTION7", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 5, "action": "ACTION6:19:19", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 6, "action": "ACTION6:31:20", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 7, "action": "ACTION6:31:20", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 8, "action": "ACTION6:43:20", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 9, "action": "ACTION6:43:20", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 10, "action": "ACTION6:43:32", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 11, "action": "ACTION6:43:32", "state": "NOT_FINISHED", "level_before": 0, "level_after": 0, "completed_level": false}
+{"step": 12, "action": "ACTION6:43:44", "state": "NOT_FINISHED", "level_before": 0, "level_after": 1, "completed_level": true}

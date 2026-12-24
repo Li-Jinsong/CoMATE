@@ -1,0 +1,260 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "lf52",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 27,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0's main board interaction behaves like a peg-jump mechanic: ACTION6 selects a green component when it has a legal relation to another green and an empty slot beyond, shows a highlighted landing, and an ACTION6 click on that landing moves/creates the green at the landing while removing/clearing the source and jumped-over occupancy.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint was produced specifically by the physical winner's ACTION6 at (43,44), from the immediately prior selected state around [40,29)-[46,35) with a color2 target near [41,42)-[45,46), advancing level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner's final coordinate (43,44) is not the only successful completion endpoint for level 0: sibling routes also completed on final highlighted landings near (42,25), while other successful routes completed near the lower right-column landing.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The abstract win predicate is likely related to reducing the green components to one remaining peg via legal jumps, but the exact post-final level-0 board is not directly visible because the final click immediately transitions to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across successful routes, the level-0 solve path from the five-component start is consistent with four resolved legal jumps, reducing the board through five, four, three, and two green components before the final landing click advances to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Resolved ACTION6 jumps before the last jump reduce the visible green/color14 count but do not immediately complete level 0; completion occurred only on the final landing click in each successful route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1, ACTION2, ACTION3, ACTION4, and ACTION7 are not direct peg-movement or landing-confirmation controls in the tested level-0 contexts; observed effects were top-row trace changes and no immediate completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The opposite/leftward first jump from the initial adjacent top pair is a demonstrated dead-end or non-solving branch: it did not complete the level and produced the modal/purple restore state in multiple sibling routes, whereas the rightward chain leads to completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 clicks on ordinary background, unhighlighted slots, or non-preview coordinates are not equivalent to clicking a legal highlighted landing: such clicks either made no board change beyond the top-row trace or entered a non-winning modal/purple state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION3 and ACTION4 were specifically tested by sibling routes and did not move selected pieces, confirm landings, alter the board, or complete level 0 in the tested contexts; they only advanced the top-row trace.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The purple/color15 lower-left object functions as a restore control for the non-winning modal state: clicking it removes the modal display and restores the editable five-green board without completing level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directional/simple actions are the primary movement or confirmation controls for level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Across sibling tests and the winner prefix, ACTION1/ACTION2/ACTION3/ACTION4/ACTION7 did not move pegs or confirm highlighted landings in the tested contexts; successful progress used ACTION6 coordinate clicks."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Either initial highlighted jump direction from the top adjacent pair is equally solving.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The opposite/leftward branch from the right/top-middle initial peg repeatedly produced a non-completing modal/purple state, while the rightward jump sequence supported successful completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 0 completion requires the exact physical winner's final landing coordinate at approximately (43,44).",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner did complete at (43,44), but successful sibling routes also completed from final highlighted landings near (42,25), so the final coordinate is not fixed to the physical winner endpoint."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any off-white slot, path tile, or unhighlighted coordinate can be used as an ACTION6 landing.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Sibling tests showed ordinary/unhighlighted ACTION6 clicks either changed only the top-row trace or entered a non-winning modal/purple state; durable progress occurred on highlighted landing previews."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does ACTION7 reliably cancel active ACTION6 selections across level 0 states, or was that only a single sibling-observed context?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What precise rule determines whether a non-ideal ACTION6 click is inert versus entering the modal/purple restore state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are the top-row action-history marks or the early ACTION1/ACTION2/ACTION7 prefix required as hidden preconditions for completion, or are they incidental traces of accepted actions?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-0 board state exists after the final ACTION6 landing click before the transition, and is the true predicate a one-remaining-peg count, absence of legal moves, a legal final jump, or another condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on a highlighted landing resolves a jump-like move: the landing becomes green/color14, the selection/target overlays clear, and visible green/color14 occupancy decreases by one 12-cell component on non-final moves. Non-final resolved jumps remained on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on a selectable green/color14 component creates a selected/outlined region in color3/dark gray and a legal landing/target preview in color2/light gray, while leaving level 0 unfinished until a target click resolves the move.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful routes completed level 0 by clicking a highlighted ACTION6 landing from a late state with two green components remaining after prior jump reductions. The post-click level-0 final board is not separately visible because the transition immediately advances to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The fresh level-0 board repeatedly shows five separated green/color14 components, each 12 cells, at a fixed peg-slot layout: upper row components near [17,18)-[21,22), [23,18)-[27,22), and [35,18)-[39,22), plus right-column components near [41,24)-[45,28) and [41,36)-[45,40).",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level status is visible and changes on successful completion: level 0 begins after RESET as NOT_FINISHED, and the successful final ACTION6 transition advances level_after from 0 to 1 while the overall game can remain NOT_FINISHED for later levels.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Sibling exploratory routes exposed a non-winning modal/purple state: some opposite or non-solving target/path clicks made the green components disappear or convert to light-gray/color2 and produced a purple/color15 object near the lower-left; ACTION6 on that purple object restored the editable green-component board without completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Simple non-coordinate actions tested on level 0, including the winner's ACTION1/ACTION2/ACTION7 and siblings' ACTION3/ACTION4 tests, did not directly move board pieces or immediately complete the level in their tested states; their visible immediate effect was the top-row marker.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Accepted non-reset actions write a visible action/history trace on row y=0 by changing the next top-row cell from color0 to color1/off-white. This marker advances even when the playfield does not otherwise change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

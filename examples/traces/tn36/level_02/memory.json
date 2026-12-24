@@ -1,0 +1,694 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tn36",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 73,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact necessity of all observed level-0 lower-marker parts remains unresolved: the winner demonstrates one sufficient all-toggled observed configuration, and earlier partial tested states did not complete, but no controlled omit-one successful test is supplied.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 0, a bottom-blob press alone or with tested partial lower-marker configurations was insufficient; repeated earlier bottom-blob plays animated/reset while level_after remained 0, and only the later press after the accumulated marker configuration advanced to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In one trajectory, pressing the bottom blob at x=36,y=55 after the accumulated lower-marker configuration was sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five failed level-0 siblings provide only reset/load coverage and no visible non-RESET gameplay mechanic tests. Their unavailable or errored exits are coverage abstentions, not counterexamples to the winner mechanics.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The exact necessity of every level-1 final selected stroke remains unresolved: successful routes show all four top horizontals plus all four lower verticals before submit, and failed subsets rule out some partials, but no successful omit-one or controlled alternative completion is supplied.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Using the large lower-right blue run/blob control on level 1 with the lower-right panel blank or with tested wrong patterns was insufficient for completion, even though it could animate/scan the panel.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several level-1 partial or wrong lower-right programs were insufficient in tested states: top-horizontal-only, top-horizontal plus upper-stem/down-comb, bottom-only, and bottom-comb variants did not complete.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-right level-1 segmented grid is the editable answer/program area: off-white/color1 segments can be turned black/color5 by ACTION6, selected segments can be toggled back off in sibling traces, and edit clicks alone do not immediately complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Successful level-1 routes used a second/right/middle/cap icon or mode state before final submit, but traces do not isolate whether that mode state is strictly necessary if the final lower-right pattern is already set.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the physical winner and three successful sibling trajectories, level 1 completed when the lower-right grid had all four top-horizontal segments and all four lower/bottom vertical stems selected, followed by the large lower-right run/blob submit.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling traces show lower-right selected segments are reversible/toggleable, enabling recovery from wrong programs without RESET when action budget remains.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three successful level-1 siblings independently reproduced the sufficient completion structure: reach the relevant mode/reference state, select all four top-horizontal and all four lower/bottom vertical lower-right segments, then submit with the large blue blob.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 wrong lower-right submissions still supply local mechanic evidence: submitted programs can scan, transiently move or reshape the lower yellow object, and roll back without level completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-right six-slot pattern interpreted as U,R,R,R,R,U, using top+lower-vertical strokes in slots 1 and 6 and upper-vertical-only strokes in slots 2-5, followed by the large lower-right run control, is a supported sufficient level-2 completion state in the physical winner and four successful siblings.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "One successful sibling completed level 2 after a different prepared lower-right pattern, apparently slot1 top+lower-vertical, slots2-4 upper-vertical, slot5 top+lower-vertical, slot6 upper-vertical, followed by the large lower-right run. This supports a route-local alternative and prevents treating the winner's U,R,R,R,R,U program as uniquely required.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 begins in NOT_FINISHED state with ACTION6 and RESET available, showing the multi-panel layout with top progress strip, upper playfield/reference panels, lower glyph/program panels, small bottom controls, and a large lower-right run control.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact minimal level-2 completion predicate is unresolved. The winner and four siblings support U,R,R,R,R,U as sufficient, but another sibling supplies a different successful prepared program, and no controlled omit-one or selector-state isolation test is supplied.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Specific incomplete or wrong level-2 lower-right programs were insufficient: one agent's program with the final slot top-only failed before adding the final lower vertical, and another agent's middle rightward commands encoded with both upper and lower vertical strokes failed before those lower verticals were toggled off.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The large lower-right blue/yellow control on level 2 is state-dependent: unedited, incomplete, or wrongly encoded lower-right programs produced scans/animations without completion, while accepted prepared programs followed by the same control advanced to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-right level-2 glyph panel is directly editable in stroke groups: clicking a stroke coordinate changes a three-cell segment between color1 and color5, while edit clicks alone leave the level unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 2 only on its tenth fresh ACTION6 click, after the sequence (35,58), (34,33), (34,48), (39,36), (44,36), (49,36), (54,36), (59,33), (59,48), then (57,58); the first nine clicks visibly changed state but did not complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The upper-right level-2 reference/maze panel plausibly relates the successful programs to a path between yellow/color11 shapes around magenta/color6 barriers, but the supplied evidence proves only visible geometry plus successful program submissions, not the exact internal target/path rule.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The small level-2 bottom controls change selection/demo state, move or animate the upper-left dark shape, and alter lower-left glyph displays, but tested small-control use by itself did not complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, accepted non-transition ACTION6 actions repeatedly changed one top-strip color9 cell to color3, but this was not a sufficient win signal because many such actions left the level at index 2 NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 sibling traces map the small bottom controls to direction-like demonstrations: the controls move the upper-left dark shape down, up, left, and right in coarse steps, update the lower-left glyph display, and change bottom selection highlighting.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 successful siblings established important failed-state boundaries: unedited scan/run attempts, a final-slot top-only incomplete program, and middle rightward commands encoded with both upper and lower vertical strokes did not complete, even though the same large control could scan or animate.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four level-2 siblings independently reproduced the physical winner's main sufficient U,R,R,R,R,U lower-right program-plus-run structure, though with different exploratory prefixes before the final accepted program.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A level-0 bottom-blob press alone, or with any tested partial lower-marker setup before the final configuration, is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Earlier bottom-blob plays produced animations and resets while level_after remained 0; only the later bottom-blob press after the accumulated lower-marker configuration advanced to level 1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the upper color11 piece or a level-0 board block directly moves that piece/block or completes level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The tested direct clicks produced no local object movement/completion; visible persistent effects were limited to the top-row color9-to-color3 trail tick."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The large lower-right blue blob is inert or useless because early level-1 clicks did not solve.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Early blank/wrong run clicks did not complete, but the same control executed scans/animations and completed level 1 after the lower-right pattern was edited correctly."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All-column top-horizontal plus upper-stem/down-comb commands are the level-1 solution.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "That pattern was tested and did not advance level 1; successful traces used lower/bottom vertical stems with top horizontals instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking the level-1 upper-left dark shape or upper-right yellow reference/motif edits or solves the puzzle.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Those direct clicks produced no persistent local object/reference change and no completion beyond ordinary top-strip consumption."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Only selecting the four top-horizontal lower-right segments solves level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Top-horizontal-only submissions failed in multiple traces; top horizontals were sufficient only as part of the later top-horizontal plus lower-vertical pattern and submit."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A visible dark-shape/reference alignment or selecting the second icon alone is sufficient to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "In one trajectory, a run click after the right-icon action and visible shape/reference match did not solve; final completion followed only after lower-right answer edits and another run click."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The lower-left segmented panel is the directly editable answer grid for level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Direct lower-left panel clicks in siblings changed only the top action/progress strip, while lower-right segment clicks toggled full segments and successful submissions used the lower-right panel."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Middle rightward level-2 commands should include both upper and lower vertical strokes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One agent submitted a U,R,R,R,R,U-like program with the four middle rightward slots encoded using both upper and lower vertical strokes and did not solve; toggling those lower vertical strokes off, leaving upper-only middle slots, preceded the successful run."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Small bottom-control clicks alone solve level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Small controls moved/animated the upper-left shape, changed lower-left glyph displays, and moved selection highlights, but the tested small-control actions left level 2 unfinished; completion followed prepared lower-right edits plus the large run control."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's U,R,R,R,R,U lower-right program is the only possible level-2 solution.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner and four siblings support U,R,R,R,R,U as sufficient, but one successful sibling completed after a different prepared lower-right pattern. The winner route must be preserved as the physical lineage, but uniqueness is contradicted or at least not established."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-2 top progress strip alone is the win condition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The strip changed on many non-winning ACTION6 clicks across all successful level-2 trajectories; completion occurred only on broad run/transition actions from prepared states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-2 large lower-right run control is inert or irrelevant because early/default scans did not solve.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Default or wrong scans failed, but the same control completed level 2 in the physical winner and siblings after accepted lower-right programs were prepared."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was every toggled lower-marker part necessary for level-0 completion, or was the final observed all-toggled configuration only one sufficient configuration?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact target, collision, or path condition caused the small color11 component's final successful level-0 animation to advance the level?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role, if any, of the top-row/top-strip color3 trail across levels 0-2, given that it advances on many non-completing ACTION6 actions as well as before successful transitions?",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the second/right/middle/cap bottom-icon mode strictly required for level-1 completion, or would the same lower-right pattern and submit solve from a clean/default mode?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were all eight lower-right level-1 final strokes individually necessary, or is all-four top-horizontal plus all-four lower-vertical merely one sufficient pattern?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exactly is the functional role of the physical winner's first level-2 click at (35,58): selecting a direction/mode, setting a start position, preparing a reference display, changing button focus, or another state prerequisite?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visible animation or object relation occurs during the successful level-2 final submit? Several reports verify the level transition, but many winning-animation details are absent or incomplete after the successful run action.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were all eight lower-right edits in the physical level-2 winner individually required, or would a subset, different positions, or different order have produced completion under the same selected/demo state?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the level-2 upper-right reference/maze panel define an actual path from a lower yellow/color11 shape to an upper yellow/color11 target around magenta/color6 barriers, and if so what relation is checked by the run control?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should one agent's successful alternative pattern be reconciled with the replicated U,R,R,R,R,U pattern? Possibilities include different selected/demo state, different start/target interpretation, or multiple accepted paths.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Non-winning ACTION6 actions on level 0 repeatedly changed one top-row cell from color9 to color3 while the level remained unfinished; the final successful action produced a broad level transition instead of only another isolated trail tick.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A bottom color9 blob can be pressed with ACTION6. Earlier presses animated and reset without completion in tested partial states, while the winner's later press after the accumulated lower-marker setup completed level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 begins after RESET in a NOT_FINISHED 64x64 grid with ACTION6 and RESET available. Repeated reset/load observations are treated as one common checkpoint observation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The accumulated lower-marker configuration affected the bottom-blob animation path of the small color11 component. Different partial configurations changed movement before reset; after the winner's accumulated configuration, the next bottom-blob play advanced the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Lower-row marker stems and bars could be toggled from color1 to color5 by ACTION6 clicks. The winner toggled vertical stems and horizontal bars at x=26, x=36, and x=41 before the final bottom-blob play; individual toggles did not immediately complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Accepted level-1 ACTION6 inputs repeatedly consumed one right-end top-strip blue/color9 cell by changing it to gray/color3. This happened on edits, icon/control clicks, submit/run clicks, and inert display clicks, so the strip is not by itself a sufficient win signal.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The small bottom icon/card controls change mode/reference state rather than directly completing the level. They move/change the dark preview/work shape, alter icon highlights, and change lower-left reference strokes. Successful level-1 routes used the second/right/middle/cap mode before final submit, but strict necessity remains unisolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 begins from a NOT_FINISHED checkpoint with ACTION6 and RESET available, showing a top progress strip, paired upper panels, lower segmented panels, bottom small icons/cards, and a large lower-right blue blob/run control. Repeated sibling entry frames are one shared checkpoint observation.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The large lower-right blue blob/disk is a run/submit control for the lower-right panel. With blank or wrong patterns it can scan/animate and leave the level NOT_FINISHED; after the successful selected pattern it completes level 1 in the winner and successful siblings.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-left level-1 segmented panel behaves as a displayed/reference or mode-dependent panel rather than the main directly edited answer grid: direct lower-left segment clicks did not toggle strokes, while icon/mode changes altered the displayed lower-left pattern.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-right level-1 segmented grid is an editable answer/program area: ACTION6 can turn off-white/color1 stroke segments black/color5, and sibling traces show some selected segments can be toggled back off.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "RESET on level 1 restored the top strip/action counter and cleared or restored the lower-right panel to a clean checkpoint-like layout without advancing the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The observed successful level-1 lower-right pattern consisted of all four top-horizontal segments plus all four lower/bottom vertical stems selected black, followed by the large blue run/submit button. This is a supported sufficient historical completion state, not proof that every stroke is individually necessary.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Wrong submitted level-1 lower-right programs could still have visible scan/animation effects, including lower-yellow motion or shape changes, followed by rollback/no completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "On level 2, non-transition ACTION6 clicks repeatedly consumed one top progress-strip cell: reports describe one color9-to-color3 top-strip change on icon/control clicks, lower-right glyph edits, failed scans, and other non-winning clicks. This visible change is not by itself a completion signal because many such actions left level_after=2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "One successful sibling appears to have completed level 2 after a different lower-right six-slot pattern: slot 1 top plus lower vertical, slots 2-4 upper vertical, slot 5 top plus lower vertical, and slot 6 upper vertical, followed by the large lower-right run. This is a single-route supported historical observation and a counter-boundary against treating the winner's U,R,R,R,R,U pattern as uniquely required.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful and exploratory sibling traces support a direction-glyph mapping in which top plus lower-vertical strokes function as an up-like command and an upper-vertical-only stroke functions as a right-like command under the successful U,R,R,R,R,U program. The exact semantics can depend on selected/demo state and are not fully isolated by the winner alone.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 2 begins from a NOT_FINISHED checkpoint with ACTION6 and RESET available. The visible layout includes a top progress strip, upper-left gray playfield with a dark/color4 shape, upper-right reference/maze-like panel with yellow/color11 and magenta/color6 features, lower-left and lower-right glyph/program panels, four small bottom controls, and a large lower-right blue control. Repeated entry frames are treated as one shared checkpoint observation.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The large lower-right blue/yellow control acts as a scan/execute/submit control for the lower-right program state. With unedited, incomplete, or incorrectly encoded programs, sibling traces show visible scans/animations without completion; with a prepared accepted program, the same control advanced level 2 to level 3 in the winner and successful siblings.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-2 lower-left glyph panel changes in response to small bottom-control selections and demonstrations, showing direction-like glyph patterns. It was not the direct target of the winning edit sequences; the winning edits were applied to the lower-right panel.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-2 lower-right white glyph panel is an editable six-slot program/tape. ACTION6 clicks on stroke coordinates turn a three-cell off-white/color1 stroke to black/color5; selected lower vertical strokes can also be toggled back from color5 to color1. Individual edits did not immediately complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Small bottom controls on level 2 change selection/demo state and can animate the upper-left dark shape among coarse positions. Sibling traces show down, up, left, and right-like movements, bottom highlight/frame swaps, and lower-left glyph-display changes. The physical winner exercised this control region at (35,58), which changed multiple visible UI/state regions without completing the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The physical winner and four successful siblings support a sufficient six-slot lower-right pattern interpreted as U,R,R,R,R,U: slot 1 top plus lower-vertical strokes, slots 2-5 upper-vertical strokes only, and slot 6 top plus lower-vertical strokes, followed by the large lower-right run control. This is a sufficient historical pattern, not proof of uniqueness or minimality.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

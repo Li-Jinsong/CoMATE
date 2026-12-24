@@ -1,0 +1,732 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "lp85",
+  "level_index": 4,
+  "after_level": 4,
+  "card_count": 77,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact level-0 completion predicate remains mixed: completion coincided with a final side-control click, central tile phase changes, and accumulated far-left progress, while successful routes included differing total action counts and some no-visible-change non-side clicks.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, non-final side-control clicks visibly changed central tiles and/or border progress while leaving the level unfinished, so failure to complete immediately did not mean the side-control interaction had no effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 sibling traces with slot tables strengthen the interpretation that side controls move colors through a closed central loop or phase sequence, while the final solved tile arrangement was not separately isolated before transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, red/green controls operated visible upper, middle, and lower token tracks and often changed the far-left strip while leaving the level unfinished until a final successful action.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The strongest level-1 win-predicate hypothesis remains that movable color-11/yellow tokens must occupy fixed yellow bracketed sockets, but it is mixed because the final old-level solved socket crop was generally replaced by the next-level frame.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 bottom-control clicks rotate or permute 2x2 tile colors in overlapping loops: left controls affect the left/central region and right controls affect the right/central region. Non-final control clicks changed many cells while level_after remained 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The best-supported level-2 completion hypothesis is that the movable color-11 tile must occupy the color-11-marked left slot and the movable color-12 tile must occupy the color-12-marked right slot. This is strengthened by successful routes and sibling contrasts against swapped or unrelated slot colors, but remains mixed because the final old-level solved board is inferred rather than preserved as a post-click old-level crop.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The swapped special-tile arrangement, color 12 in the color-11-marked left slot and color 11 in the color-12-marked right slot, is not sufficient to complete level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Non-winner level-2 routes independently confirmed that the lower controls cycle slot interiors through visible color states and affect overlapping left/right playfield regions, including both color-8-side and color-14-side coordinates of the lower clusters.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 horizontal and vertical ACTION6 endpoint/control clicks visibly shift existing 2x2 tile contents through row-band and column-band regions. Non-final clicks often changed many cells while level_after remained 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "Level-3 far-left/top-edge color-14-to-color-5 marks change on some effective ACTION6 clicks, including some non-final clicks, while other tile-moving clicks do not change the marker. The marker is real, but its role in completion is unresolved.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The best-supported level-3 completion hypothesis is that the movable color-11/yellow 2x2 tile must occupy the lower-right color-11-marked slot and the movable color-12/orange 2x2 tile must occupy the neighboring color-12-marked slot. This is strengthened by successful routes and partial-state contrasts, but remains mixed because the final old-level solved slot crop is generally replaced by the level-4 frame.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Partial or wrong lower-right slot states were not sufficient for level-3 completion: yellow alone in the yellow-marked slot did not finish, orange alone in the orange-marked slot did not finish, and orange in the yellow-marked slot did not finish.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Non-winner level-3 successful trajectories independently confirmed the broad two-control-family mechanic: horizontal controls shift row-band tiles and vertical controls shift column-band tiles, with non-final clicks visibly changing cells while remaining NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Non-winner level-3 traces exposed important strategy-frontier boundaries: inverse endpoint pairs can restore the main tile layout without solving, and a naive model treating horizontal rows as independent was contradicted by observed snake-like wrapping.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4 begins in NOT_FINISHED state with ACTION6 and RESET available on a board containing many 4x4 colored block slots, left color-8 and right color-14 control-like shapes, two small color-11-marked top-row target-like slots, and a far-left color-14 strip/indicator.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 upper controls operate the top-row five-slot band. From entry, an upper-left click near (10,8) changes the five top 4x4 slot colors from [10,9,2,15,1] to [9,2,15,1,10] and does not complete the level; sampled upper-right clicks can reverse this top-row shift.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 lower-left and lower-right controls operate a broad long loop through many 4x4 block slots. Non-final lower-control clicks changed hundreds of cells and often but not always advanced the far-left indicator while remaining on level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Many level-4 ACTION6 clicks visibly transformed top-row or broad-loop block states while leaving level_after=4 and state NOT_FINISHED. Non-completion on those clicks is therefore not evidence that the clicked control had no effect.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The best-supported level-4 completion hypothesis is that both top-row slots bracketed by small color-11 markers must contain the two movable color-11 4x4 blocks. This is strengthened by six successful routes and by partial-target contrasts, but remains mixed because final successful clicks transition to level 5 instead of preserving a final old-level solved crop.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A partial level-4 top target state is not sufficient: one color-11 tile in only the left marked top slot, one color-11 tile in only the right marked top slot, or sampled top targets left=11/right=2 all left level 4 NOT_FINISHED.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The level-4 far-left color-14-to-color-5 indicator changes on many effective ACTION6 clicks but not all of them. It is an observed visible state variable, but the evidence does not establish it as the completion predicate or as a simple every-click counter.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-4 final actions are visible as level transitions rather than ordinary local top-row or long-loop moves: they advance level_after to 5 with completed_analyzed_level=True and produce a broad next-level frame replacement.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, from the recorded pre-state after ten current-level ACTION6 clicks, an action at approximately (38,38) completed level 4 and advanced to level 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two non-winner level-4 trajectories directly established inverse-control strategy frontiers: upper-left and upper-right can undo the top-row five-slot shift in sampled states, and lower-right can oppose or reverse a preceding lower-left long-loop movement in sampled states, but restoring sampled layouts alone did not solve.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three non-winner level-4 successful routes independently reproduced the same 11-action overall solve length as the physical winner and used the same four control regions, with completion on their final lower-right-control click after earlier non-final top-row and broad-loop mutations.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single left/red side-control click from the early/reset state is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The first left/red side-control click in the level-0 winner and siblings changed the board but left level 0 unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-0 ordinary central tiles, framed tiles, small pips/markers, or top dash marks are direct buttons that visibly transform the board or immediately complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The tested coordinates of those types produced no visible grid change and did not complete level 0. This rejection is limited to the tested coordinates."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single effective source/endpoint/control click is sufficient to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and siblings show individual effective control clicks changing the board and/or far-left strip while leaving level_after=1 and state NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking an ordinary 2x2 colored token or fixed yellow marker directly moves it or completes level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Ordinary token clicks and tested yellow marker/frame clicks produced no visible grid change and did not complete level 1; visible movement came from red/green controls."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single bottom-control click from level-2 entry is sufficient to complete level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Single left or right bottom-control clicks in the physical winner and siblings visibly changed tile state but left level_after=2 and state NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The swapped level-2 special-tile placement, color 12 in the left color-11-marked slot and color 11 in the right color-12-marked slot, completes the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Multiple sibling traces reached the swapped slot-color state and remained on level 2 in NOT_FINISHED state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling only one of the two lower-right level-3 targets is sufficient for completion, or any special color in any lower-right marked slot satisfies the objective.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The winner and siblings remained NOT_FINISHED with only one target filled or with orange/color-12 in the yellow-marked slot."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single level-3 horizontal or vertical belt-control click from entry is sufficient to complete level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "First effective horizontal and vertical clicks in the winner and siblings visibly rearranged tiles but left the analyzed level at level 3 / NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 horizontal row belts are independent simple rows with no wrap between upper and lower/right modules.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Tracked tile positions in two trajectories contradicted the independent-row model by showing snake-like wrapping across bands."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-4 completion is determined by one fixed total count of current-level ACTION6 clicks.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Successful level-4 trajectories completed after different action counts: four trajectories completed at 11 actions, one at 15 actions, and one at 21 actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A level-4 state with sampled top targets left=11 and right=2 is sufficient for completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "One trajectory reported sampled target slot colors left=11 and right=2 after a nine-click attempted sequence, and the level was still NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single upper-left or lower-left level-4 control click from entry is sufficient to complete level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Entry clicks near (10,8) and then near (12,38) visibly changed the top row or broad loop and sometimes the left-edge indicator, but the level remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-4 far-left indicator increments on every effective control click or alone determines completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Several visibly effective level-4 tile-moving clicks reported no net color-count delta or no far-left change, while many indicator-changing clicks remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Having only one movable color-11 tile in either top color-11-marked level-4 slot is sufficient for completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "In one trajectory, one color-11 in the left marked top slot with the other outside did not solve, and one color-11 in the right marked top slot with the other outside also did not solve."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-4 control clicks that do not immediately complete the level are no-ops.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Many non-final level-4 controls visibly changed 4x4 block slots and/or left-edge cells while leaving level_after=4."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-0 completion predicate fired on the winning side-control click: central tile phase/target alignment, far-left border progress, count of effective side-control clicks, total non-reset action count, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were both level-1 color-11/yellow bracketed socket areas visibly filled with color-11/yellow 2x2 tokens immediately before completion, or did another objective condition trigger the transition?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the exact pre-transition winning level-2 board directly displaying color 11 in the left color-11-marked slot and color 12 in the right color-12-marked slot, or is that final slot state inferred from the modeled loop sequence and transition action?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule governs the level-2 x=0 border/counter changes, and are those changes only an action/progress display or part of the level-2 completion condition?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the exact level-3 completion predicate only the two visible lower-right matching target slots, or does it also include edge/counter state or another hidden/visual state? The final transition supports the target-slot hypothesis, but most traces replace the old-level solved crop with the next-level frame.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact internal or visual rule is represented by the level-3 far-left/top-border color-14-to-color-5 marks, and are they required for completion or merely incidental counters/side effects?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact per-slot mapping is applied by each level-4 right-side control, especially repeated lower-right clicks after later route states?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which of the ten pre-completion clicks in the physical level-4 winner were necessary to reach the completing state, as opposed to being one successful route among alternatives?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the level-4 left-edge color-14-to-color-5 changes, and why do some broad-region or tile-moving clicks show no net color-count delta?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the level-4 completion rule exactly that both color-11 4x4 movable blocks occupy the two top-row slots bracketed by color-11 markers, or is that only a visible correlate of the completed states reached by the supplied routes?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do the sampled level-4 inverse relations hold across all phases for both top-row and long-loop controls, or only in the observed states where two agents performed direct inverse tests?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the minimal level-4 route from checkpoint entry? The physical winner and three siblings used 11 actions, while other successful siblings used 15 and 21 actions; these traces verify successful historical transitions but do not isolate a minimal sequence.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 completed only on final successful side-control clicks in the supplied completed trajectories; earlier observed side and non-side clicks stayed on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Tested level-0 clicks on ordinary central tiles, framed/highlighted positions, pips/markers, or top bars produced no visible grid change and no immediate completion, though they could still be part of a trajectory history.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 used two large side ACTION6 controls. Non-final side-control clicks visibly changed central colored-block phase and/or far-left border/progress-like color-14-to-color-5 cells; returning central colors after paired side clicks was not itself completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "On level 1, tested non-control clicks on ordinary 2x2 tiles, empty playfield cells, top bars, or yellow marker pixels produced no visible grid change and no immediate completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 had effective upper/perimeter, middle-row, and lower-row control dimensions. ACTION6 on visible red/green endpoints rotated or permuted existing 2x2 tokens and often advanced a far-left strip while leaving the level unfinished until a final successful transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 repeatedly showed movable color-11/yellow 2x2 tokens and fixed color-11/yellow bracket-like socket markers. Successful routes support a yellow-token-to-yellow-socket objective hypothesis, but the final old-level socket crop was generally replaced by the next-level frame. Every supplied level-1 completed route advanced to level 2 on a final ACTION6 click.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A visible x=0 border/counter-like state changes from color 14 to color 5 on many, but not all, level-2 bottom-control clicks. Some clicks rotate playfield tiles without a reported border-cell change, so non-advancement of the counter is not equivalent to no mechanical effect.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 bottom-control clicks rotate or permute existing 2x2 tile colors in overlapping left/central and right/central loop regions. Adjacent halves of the lower clusters can act as opposite or reverse-like operations in sampled states.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 begins in NOT_FINISHED state with ACTION6 and RESET available. The board contains many 2x2 colored tiles, bottom paired control clusters, and two marked 2x2 slots: a color-11-marked left slot and a color-12-marked right slot, with separate movable color-11 and color-12 tiles visible initially.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-2 completion output state changed on final successful ACTION6 bottom-control clicks: the analyzed level completed, level_after became 3, and the frame changed by a large full-scene transition rather than a small local loop update.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The visible slot-color state with color 12 in the color-11-marked left slot and color 11 in the color-12-marked right slot was reached in sibling traces but did not complete level 2, supporting that swapped special-tile placement is insufficient by itself.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Several level-3 sibling traces directly showed paired endpoint controls reversing a belt direction, and later traces showed that horizontal and vertical belts can wrap in snake-like ways rather than as independent row or column segments.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 begins in NOT_FINISHED state with ACTION6 and RESET available. The visible board has many uniform 2x2 colored tiles, cross/plus-like row and column conveyor groups, and lower-right color-11/yellow and color-12/orange corner-marked slots.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A far-left/top-border counter-like state changes from color 14 to color 5 on some level-3 ACTION6 results, while other belt-moving clicks have no such net color-count delta. These visible marker changes accompany some effective clicks but are not independently established as the completion predicate.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 ACTION6 clicks on horizontal endpoints shift or permute existing 2x2 tile contents in horizontal row-band regions, and clicks on vertical endpoints shift or permute 2x2 tile contents in vertical column-band regions. Non-final belt moves visibly change cells while leaving the level unfinished.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Every supplied completed level-3 route advanced from level 3 to level 4 on a final ACTION6 click with completed_analyzed_level=True. The resulting frame was a large next-level transition rather than an ordinary local belt shift.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The lower-right color-11/yellow and color-12/orange corner-marked slots are repeated visible state variables. Successful trajectories support the hypothesis that matching movable tiles must occupy their same-color marked slots, and observed partial or mismatched lower-right target states did not complete level 3. The final solved old-level crop was often replaced by the level-4 frame.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Two top-row 4x4 positions, near x=17,y=6 and x=41,y=6, are bracketed by small color-11 marker components. The strongest level-4 objective hypothesis is that the two movable color-11 4x4 blocks must occupy both of these marked top slots. This is supported by multiple successful modeled routes and by single-target insufficiency contrasts, but remains mixed because the completed old-level frame is replaced by the level-5 transition rather than preserved as a final solved crop.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 begins in NOT_FINISHED state with ACTION6 and RESET available. The shared checkpoint-entry frame shows a 64x64 board with many 4x4 colored tile blocks, two larger color-8 control-like shapes on the left, two larger color-14 control-like shapes on the right, small color-11 marker components around two top-row slots, and a far-left color-14 strip/indicator. Because this is the shared checkpoint-entry frame, repeated sibling entry refs are treated as one common observation for independent support.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A far-left/top indicator variable changes from color 14 to color 5 on many level-4 ACTION6 clicks, including top-row and broad-loop operations, but not on every visibly effective tile-moving click. It is therefore a real visible state dimension, but its functional role in completion is unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Every supplied level-4 trajectory completed on a final ACTION6 click that advanced level_after from 4 to 5 with completed_analyzed_level=True and a large next-level frame transition. The completing control and action count were route-specific.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-4 lower controls affect a broad multi-slot 4x4 block path spanning much of x=17..44,y=6..57. Lower-left and lower-right clicks visibly permute or rotate existing block colors; sampled sibling states show the lower-right control can oppose or reverse a preceding lower-left movement, and repeated lower-right clicks advance the long loop.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Observed partial level-4 target states were insufficient: in one trajectory, having only one color-11 tile in the left top marked slot A did not complete, and having only one color-11 tile in the right top marked slot E did not complete; in another, a state with sampled target colors left=11 and right=2 remained NOT_FINISHED.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-4 upper-row controls affect the five top-row 4x4 slots. From entry, clicking near the upper-left color-8 control around (10,8) shifts the top-row colors [10,9,2,15,1] to [9,2,15,1,10] and changes one far-left indicator cell; sampled upper-right clicks can reverse the top-row shift in observed sibling states.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

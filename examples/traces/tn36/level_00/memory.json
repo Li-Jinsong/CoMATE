@@ -1,0 +1,233 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tn36",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 24,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 interactions before completion repeatedly produced a top-row y=1 color9-to-color3 trail tick while the level remained unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Completing the level required all observed lower-marker parts to be color5 before pressing the bottom blob.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the winner route, bottom-blob plays before the final marker configuration produced animations and resets without completing the level, so the bottom-blob press by itself or with the tested partial configurations was insufficient in those observed states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 begins after RESET in a NOT_FINISHED 64x64 grid with ACTION6 and RESET available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower T-like marker states encode or control the movement sequence of the small color11 component during bottom-blob play.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "One successful agent's pre-play lower-marker configuration included toggled color5 vertical stems at x=26, x=36, and x=41, plus toggled color5 horizontal bars at x=26, x=36, and x=41.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The top-row color3 trail may be related to action timing, counting, or animation state, but its role in the completion predicate is unresolved because it advanced on many non-completing ACTION6 actions as well as before the final success.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In one trajectory, pressing the bottom blob at x=36,y=55 after the accumulated lower-marker configuration was sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five failed sibling trajectories provide only reset/load coverage and no visible non-RESET gameplay mechanic tests. Their ERRORED exits and lack of ACTION6 events are coverage abstentions, not evidence against the winner's mechanics.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The failed sibling routes contradict the winning agent's solution mechanics.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Those failed siblings contain no visible ACTION6 mechanic tests after reset/load; they are coverage abstentions rather than counterexamples."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the upper color11 piece at x=31,y=14 directly moves that piece or completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The visible result was only a top-row color9-to-color3 change, with no movement of the upper color11 piece and no level completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A bottom-blob press alone, or with any of the tested partial lower-marker setups before the final configuration, is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Repeated bottom-blob plays at earlier states produced animations and resets while level_after remained 0; only the later bottom-blob press after the accumulated lower-marker configuration advanced to level 1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking a color4 board block at x=15,y=14 directly changes the local board or completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The local board did not visibly change and the level did not complete; the visible final diff was only a top-row color9-to-color3 change."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role, if any, of the top-row color3 trail, given that it advanced on both non-completing and successful ACTION6 actions?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How do other lower-row marker components that were already color5 or not toggled in this route participate in the encoded movement sequence?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact target, collision, or path condition caused the small color11 component's final successful animation to advance the level?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "No sibling route independently tested an alternative ACTION6 sequence, so there is still no cross-trajectory confirmation of whether shorter or different lower-marker setups can complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was every toggled lower-marker part necessary for completion, or was the final observed all-toggled configuration only one sufficient configuration?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Non-winning ACTION6 actions repeatedly changed one top-row cell at y=1 from color9 to color3, moving from right to left, while level_after remained 0. The final successful ACTION6 was not just another isolated top-row tick because it advanced to level 1 with a large scene transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A bottom color9 blob around the lower board can be pressed with ACTION6. Pressing it starts a multi-frame animation rather than an immediate static toggle: the initial test temporarily recolored the 69-cell bottom blob from color9 to color10, later frames moved a small color11 component, and the level did not complete. After the winner's later lower-marker setup, pressing this bottom blob at x=36,y=55 completed the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The level-entry state after RESET is a 64x64 NOT_FINISHED level-0 grid with ACTION6 and RESET available. Repeated failed siblings show the same reset/load checkpoint, but that shared entry frame is treated as one common observation rather than independent mechanic evidence.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Lower-row marker horizontal bars could be toggled from color1 to color5 by ACTION6 clicks at y=42. The x=26 horizontal click changed a 3-cell segment from color1 to color5; later x=36,y=42 and x=41,y=42 clicks each moved 3 cells from colour 1 to colour 5 plus the top-row marker change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The accumulated lower-marker configuration affected the bottom-blob animation path of the small color11 component. Different accumulated marker toggles changed the component's downward and rightward movement before the animation reset; after the winner's accumulated configuration, the next bottom-blob play advanced the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Lower-row marker vertical stems at x=26, x=36, and x=41 could be toggled from color1 to color5 by ACTION6 clicks at y=45. Each such action also advanced a top-row marker and did not by itself complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "re86",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 51,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 completed on the final ACTION1, which changed the analyzed level from level 0 to level 1 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five level-0 failed sibling trajectories only reached the initialized level-0 state via RESET and did not submit ACTION1-ACTION5 gameplay actions; they provide coverage abstentions rather than evidence about mechanics or win conditions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 changes which large colored shape/sub-shape is active, with the active selection usually shown by a white center/cursor cell and the previous center restored to its underlying color/background. The white cursor can be hidden under overlap, so the claim is about selection state rather than an unconditional visible-white invariant.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row purple/off-white strip changes during play, but its trigger and role in completion or progress tracking remain unresolved and it is not a simple every-action/every-move counter.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Directional controls translate the currently selected large colored shape by 3 cells per press: ACTION1 up, ACTION2 down, ACTION3 left, and ACTION4 right where observed. Level 2 sibling evidence verifies ACTION2/down on level 2 even though the level-2 physical winner did not use ACTION2.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The exact completion predicate remains unresolved: the evidence supports same-color/red marker coverage or alignment, but does not distinguish whether the hidden rule checks full outline placement, marker-center coverage only, shape centers, overlap counts, exact assignments, or another related geometry condition.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Movable colored shapes can visually overlay marker or other colored cells without immediate GAME_OVER or completion; frame deltas show colors being overwritten/restored while the level stays NOT_FINISHED.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 completion is consistently explained by all three large colored shapes being positioned so their colored cells/arms/outline cover the same-colored marker centers: color-12 near center (18,48), color-13 at (21,12), and color-9 at (27,48).",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner's blue-final sequence is not the unique successful level-1 route: other successful trajectories completed after different ordering and with different final shapes/actions, including final color-13 ACTION1 and final color-12 ACTION2 transitions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, observed partial placement states did not complete the level: color-12 alone was insufficient in the physical winner; color-12 plus color-13 before blue was still unfinished in the physical winner; blue-only, maroon-only, and some two-color states also remained unfinished in successful sibling routes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1's physical checkpoint was produced by the second ACTION2 after the selected color-9/blue plus had been moved left seven times; an earlier action did not complete, and the second ACTION2 advanced from level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Other successful siblings show that the level-1 route order is flexible: two siblings completed on final color-13 upward ACTION1 after other colors had been placed, while another completed on final color-12 downward ACTION2 after color-13 and color-9 had been placed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful sibling trajectories independently reproduced the same level-1 route pattern as the physical winner: color-12 movement, ACTION5 to color-13, color-13 movement, ACTION5 to color-9, seven color-9 left moves, then two color-9 downward moves with completion on the second downward move.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two sibling routes and four level-2 siblings reveal an active-selection visibility edge case: after overlaps, the active shape can have no visible white center, yet later actions show selection continues and can be cycled or moved.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 completion is consistently explained by placing all three red/color-8 movable outlines onto the marker constellation: horizontal bar through the top pair, X/hourglass-like outline through the right-side three-marker cluster, and diamond/lozenge-like outline through the left/lower three-marker cluster.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 begins with a 64x64 NOT_FINISHED frame with ACTION1-ACTION5 plus RESET available, a full color-15 bottom row, eight off-black/color-4 3x3 marker boxes with red/color-8 centers, and three larger red/color-8 movable outlines: a horizontal bar, an X/hourglass-like outline, and a diamond/lozenge-like outline.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner's exact level-2 action order and final ACTION1 on the X/hourglass-like object are not the only successful route. Siblings solved with different ordering and different final objects/actions, including final diamond ACTION1, final diamond ACTION3, and final diamond ACTION2 transitions.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, observed partial placement states did not complete the level: diamond/lozenge alone was insufficient, diamond plus bar/top placement was insufficient, line and X movement phases remained unfinished, and in one trajectory even bar-top plus the wrong diagonal assignment remained unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2's physical checkpoint was produced by an ACTION1 in the final X/hourglass-like placement phase; earlier actions remained level 2 / NOT_FINISHED and that action advanced from level 2 to level 3 with completed_analyzed_level=True.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 2, the successful diagonal assignment is not interchangeable in the observed traces: the X/hourglass-like outline must be on the right-side three-target cluster and the diamond/lozenge-like outline on the left/lower three-target cluster for the tested solution family. In one trace, the opposite assignment with the bar already on the top row remained NOT_FINISHED; swapping the diagonal pieces then completed the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five successful level-2 sibling trajectories independently support the same broad red-outline target-cover relation as the physical winner: the horizontal bar covers the top pair, the X/hourglass-like outline covers the right-side cluster, and the diamond/lozenge-like outline covers the left/lower cluster.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 siblings verified ACTION2/downward movement on selected red shapes: one sibling used ACTION2 to reverse an upward test on the horizontal bar and diamond, and another used ACTION2 in the final diamond phase, with the second ACTION2 completing the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 sibling routes show route-order and final-action flexibility: two routes finished after diamond-first or mixed ordering with final ACTION1, a third finished on final diamond ACTION3, and a fourth finished on final diamond ACTION2 after a recovery from a wrong diagonal assignment.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Aligning only the blue plus with the blue marker constellation is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the level-0 winner trace, blue was aligned first and the level remained NOT_FINISHED through the blue-alignment endpoint; completion occurred only later during the yellow movement sequence."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-0 failed sibling routes show that ACTION1-ACTION5 have no effect or that specific in-level strategies failed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Those failed sibling traces did not submit non-RESET gameplay actions, so their failures are coverage abstentions and cannot support conclusions about ACTION1-ACTION5 mechanics or failed puzzle strategies."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row purple/off-white indicator is simply a counter that changes on every action or every directional move.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Across levels, some actions changed the bottom row while others did not; level 2 repeats this pattern with nearby ACTION5 and movement events where some affect row 63 and others do not."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Placing any two of the three level-1 shapes is necessarily sufficient.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Observed two-color or near-two-color states remained unfinished, including color-12 plus color-13 before blue in the physical winner and color-9 plus color-12 before the final diamond placement in another trajectory."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Aligning only one colored shape to its same-color marker centers is sufficient to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Several observed one-color aligned states remained NOT_FINISHED: color-12 alone, color-9 alone, and color-13 alone."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's exact level-1 final sequence, ending with the second blue ACTION2, is the only successful way to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Although the winning agent physically produced the checkpoint on blue ACTION2, two successful siblings completed on final color-13 ACTION1, and another completed on final color-12 ACTION2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A visible white cell is always present whenever a shape is selected.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": [
+        "Successful siblings in level 1 and level 2 show no-visible-white states after overlaps or selection cycling, followed by later ACTION5 or movement evidence that a shape was still active/selectable."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Placing only the level-2 diamond/lozenge-like outline on its inferred left/lower cluster is sufficient.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner and siblings reached diamond/lozenge placements consistent with the left/lower target cluster while the level remained NOT_FINISHED until other shapes were placed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For level 2, the X/hourglass-left and diamond/right target assignment works as a full solution when the bar is on the top pair.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One agent executed this assignment through step 105 and remained NOT_FINISHED; the later recovery completed only after moving the X/hourglass-like piece to the right-side cluster and the diamond/lozenge-like piece to the left/lower cluster."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Cycling selection with ACTION5 alone is sufficient to complete level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Multiple level-2 traces show ACTION5 changing only selection/cursor and sometimes bottom-row cells while the level stayed NOT_FINISHED; completion required later placement moves."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's exact level-2 sequence is the only successful way to complete level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical checkpoint is indeed the winner's, but successful siblings completed with different orderings and different final actions/objects, including one sibling's final ACTION3 and another's final ACTION2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Placing the level-2 horizontal bar on the top marker pair is sufficient by itself, or sufficient together with any diagonal assignment.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The horizontal bar visibly reached the top marker row in three trajectories while level 2 remained unfinished; one trajectory additionally reached bar-top plus the wrong diagonal assignment and still did not complete until the diagonal pieces were swapped."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate triggers completion: full outline placement, coverage of same-color/red marker-center cells, required shape center coordinates, exact object-to-cluster assignment, overlap counts, or another related geometric relation?",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What functional role, if any, does the bottom-row purple/off-white strip have, given that it changes in many non-completing states and not on every action?",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact rendering priority for the selected white center when shapes overlap, and can hidden selected centers affect control or only visibility?",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are all three level-1 and level-2 placements strictly necessary, or has the evidence only shown that the observed partial states were insufficient and the all-shape aligned states were sufficient?",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How permanent are marker/underlying-cell rewrites when a movable shape overlays them: are cells restored from hidden state, overwritten visually only, or modified in persistent board state?",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Would the alternate horizontal-bar center near (24,6) also satisfy level 2, or was the repeatedly successful bar placement near (27,6) required?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Directional actions translate the currently selected large colored shape in 3-cell increments. Across levels, observed mappings are ACTION1 upward, ACTION2 downward, ACTION3 leftward, and ACTION4 rightward. Level 2's physical winner exercised ACTION1/ACTION3/ACTION4; level-2 siblings additionally verified ACTION2/downward in level 2.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The bottom row is a persistent visual state variable that begins as a full row of color-15 cells and changes during play, often by turning right-end cells to color 1. Its rule is not a simple every-action or every-movement counter: some movements or selections change it, while other actions do not. Level 2 repeats this unresolved pattern across successful traces; the row changes in many non-completing states and is not by itself a demonstrated completion predicate.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level progress/status is directly visible through action outcomes: ordinary movement/selection actions leave the analyzed level NOT_FINISHED, while a completion transition advances to the next level with completed_analyzed_level=True. This is now observed for the physical winners of levels 0, 1, and 2 and for all successful level-1 and level-2 sibling trajectories.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Levels contain fixed-looking dark/off-black 3x3 marker blocks with same-colored center cells that define visible target constellations for the movable shapes. Level 2 contains eight off-black/color-4 3x3 markers with red/color-8 centers at approximately (6,6), (45,6), (51,15), (21,21), (9,27), (48,30), (33,33), and (21,39), alongside larger red/color-8 movable objects.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active movable shape is represented by a selection/active-object state, usually visible as a white center/cursor cell. ACTION5 changes the active selection, restoring the old center to its underlying color/background and making another shape's center white when not occluded. Level 2 extends this same mechanic to three red/color-8 sub-shapes: the horizontal bar, X/hourglass-like outline, and diamond/lozenge outline.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Movable shapes can pass over or overlap marker cells and other colored cells without being blocked or immediately ending the level. Frame deltas show marker/background/shape colors being overwritten or restored while the level remains NOT_FINISHED; level 2 adds repeated marker-overlap changes during red outline movements through off-black target boxes.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, the recurring completion-relevant relation is aligning all three large colored shapes with their same-colored marker-center sets. The repeatedly supported fitted centers are color-12 at or toward (18,48), color-13 at (21,12), and color-9 at (27,48). All six successful level-1 trajectories completed only after movements consistent with placing the remaining unplaced colored shape into this relation; partial one-color or two-color placements stayed on level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The active selection exists even when its white cursor/center is visually hidden or occluded by overlap. Level 1 siblings first showed no-visible-white selected states; level 2 siblings repeatedly reproduced this edge case when red outlines overlapped other red cells, while later ACTION5 or directional moves showed selection still continued.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 partial placements were directly observed to be insufficient in the tested states: diamond/lozenge placement alone did not complete, diamond plus top bar did not complete, line or X placement phases did not complete, and completion occurred only after later placement of the remaining active shape in successful routes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, the recurring completion-relevant relation is translating the three red/color-8 movable outlines so their red cells/strokes align with the red centers of the eight off-black marker boxes. The supported assignment is the horizontal bar on the two top-row markers, the X/hourglass-like outline on the right-side three-marker cluster, and the diamond/lozenge outline on the left/lower three-marker cluster. The physical winner and all five successful siblings completed only after a multi-shape placement sequence consistent with this relation.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

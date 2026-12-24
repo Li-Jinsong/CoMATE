@@ -1,0 +1,675 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "lf52",
+  "level_index": 3,
+  "after_level": 3,
+  "card_count": 70,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint for level 0 was produced specifically by the physical winner's ACTION6 at (43,44), from the immediately prior selected right-column state with a color2 target near the lower right-column landing, advancing level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint for level 1 was produced specifically by the physical winner's ACTION6 on action 45 at the highlighted lower landing around (50,52), after action 44 selected the lower carried-green/source region.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling traces showed that completing only the upper panel's ordinary peg sequence while leaving the lower singleton disconnected creates a purple restore/dead state rather than winning.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint for level 2 was produced specifically by the physical winner's ACTION6 landing click near (8,50), after the agent had selected the right member of the final adjacent lower-row pair and highlighted the left landing while level 2 was still NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 traces showed a strategy frontier: reducing the right-side board to three greens did not itself complete the level; successful routes still had to use the lower car and failed routes that probed similar three-green states remained stuck or reset.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two level-2 successful siblings independently completed on a final lower-row ACTION6 landing click after a source selection, supporting the winner's final-transition mechanic without replacing the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 retains the ACTION6 source-then-highlighted-landing interaction: legal source clicks mark a green or green-in-car with color 3 and display color-2 landing options, and clicking a highlighted landing moves the green and clears the transient colors.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 yellow/orange rail cars can serve as legal ACTION6 landing/carrying slots; after a green jumps into a car, rail movement can transport the carried green, and later ACTION6 interactions can move it out, transfer it to another car, or use it to form final adjacent pairs.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, ACTION1/ACTION2/ACTION3/ACTION4 are rail/viewport movement controls rather than direct completion actions: they can move cars or scroll the board when rail geometry permits, and can be blocked with only the top counter changing; supplied successful completions all occurred on ACTION6 landing clicks.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint for level 3 was produced specifically by the physical winner: after the agent selected the left member of an adjacent bottom-row color-14 pair and highlighted the bottom-right landing around (29,44), the ACTION6 click on that highlighted landing advanced from level 3 to level 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 completion is directly associated in the supplied successful trajectories with confirming a legal ACTION6 landing from a final adjacent two-green pair; selection of the final source alone did not complete, but the landing click advanced level 3 to level 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-3 abstract completion predicate is likely related to reducing or resolving the green puzzle through a final legal jump between the last adjacent pair, but the exact post-final level-3 board and internal predicate are not directly visible because the final landing click immediately advances to level 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-3 final successful landing need not be the physical winner's bottom-row landing around (29,44): successful siblings completed from top-row final adjacent-pair landings as well as bottom-row final landings.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All supplied successful level-3 routes used a historical route family in which greens were routed through purple/magenta relay jumps and yellow/orange car landings/rail movements, with late car repositioning or car-to-car transfer setting up an adjacent final two-green pair.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Unlike green-over-green reductions, level-3 purple/magenta components act as persistent jump relays or anchors in observed routes: greens can move over them while the purple/magenta pieces remain visible later.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-3 top-row counter alone is not sufficient to explain completion: many invalid or blocked actions advanced it without solving, whereas all successful level-3 completions occurred on highlighted ACTION6 landing clicks.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct level-3 ACTION6 clicks on visible greens, cars, purple/magenta assemblies, or occupied/non-highlighted cells are not equivalent to clicking a legal highlighted landing; in tested states such clicks cleared selection or changed only the counter and did not complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 successful siblings reproduced the purple-anchor and car-carrier route family: greens were moved through persistent purple/magenta relays, loaded into cars that caused viewport transitions, transferred or repositioned through later car states, and then reduced to a final adjacent pair.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 successful siblings showed that final source side and jump direction can vary by local pair geometry: some completions selected a top-row right member and landed left, while others selected a left member and landed right.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 successful siblings independently reproduced top-row final completions: four siblings completed from final adjacent top-row green pairs, showing that the physical winner's bottom-row final landing is not the only visible row pattern for completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 sibling traces showed that unaligned direct ACTION6 clicks on visible greens/cars were often insufficient; the useful test was whether the click produced a color-3 selected region and color-2 legal landings.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any off-white slot, path tile, or unhighlighted coordinate can be used as an ACTION6 landing.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Level-0 through level-3 tests showed ordinary or unhighlighted ACTION6 clicks either changed only the top-row trace, cleared selection, or entered a non-winning restore state; durable progress occurred on highlighted landing previews after legal source selection."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 1 can be completed by exhausting only the upper-board peg jumps while the lower singleton remains disconnected.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Upper-only terminal sequences in multiple level-1 trajectories did not transition to level 2; they produced gray remnants/no green and a purple restore marker instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 is uniformly an undo action.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": [
+        "Level 1 showed mixed state-dependent ACTION7 behavior, while level-2 ACTION7 tests changed only the top-row counter without undoing or solving; level 3 supplied no confirmed new uniform undo rule."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-2 physical checkpoint route should be recorded from one of two successful siblings instead of the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The deterministic physical winner metadata marks only one agent as is_physical_winner=true, and the winner report verifies the physical level-2 completion transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A three-green lower/right state is already a level-2 win.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Successful routes passed through three-green states without immediate completion and needed lower-car/further ACTION6 reductions; failed routes that probed similar states remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any visible green, car, purple/magenta component, or off-white window can be clicked with ACTION6 to make progress or complete level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Multiple winner and sibling tests on unaligned greens, cars, purple/magenta assemblies, and non-highlighted cells produced no persistent selection/landing or only cleared selection/counter changes; durable progress used legal color-3/color-2 selection/landing states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 physical checkpoint route should be recorded from one of five successful siblings instead of the physical winner.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The deterministic physical-winner metadata marks only one agent as is_physical_winner=true, and the winner report verifies the physical level-3 completion transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 top-row counter is the direct completion condition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Invalid clicks and blocked moves advanced the counter without completion, while all supplied successful level-3 completions occurred on highlighted ACTION6 landing clicks."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 3 requires eliminating every railcar or every purple/magenta anchor before completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The final transition in one successful trajectory occurred from an endgame context that still displayed cars and anchors, and the winner/sibling routes used cars and purple anchors as transport/relay mechanisms rather than consuming all of them as a prerequisite."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 3 completion requires the exact physical winner's bottom-row final landing around (29,44).",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The physical winner completed there, but successful siblings also completed from top-row adjacent-pair final landings and other final coordinates."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 3 can be completed by directional rail movement alone or by driving a car to a fixed coordinate.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Repeated ACTION1/ACTION2/ACTION3/ACTION4 rail and viewport movements changed car/board positions but did not complete the level; supplied successful completions occurred on ACTION6 highlighted landing clicks."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 final source selection itself completed the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The winner selected the final bottom-row source and highlighted the landing while the level remained unfinished; the follow-up landing click completed the level, and successful siblings show the same selection-then-landing structure."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-3 purple/magenta anchors are consumed like green pegs during ordinary relay jumps.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Across the winner and siblings, greens moved over purple/magenta components while later frames and component listings continued to show the purple/magenta components; green-over-green reductions, not purple relay jumps, supplied the observed green-removal behavior."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Across levels 0 through 3, is the true completion predicate always a one-surviving-green or final-jump predicate, or do different levels add target-position and vehicle/rail preconditions that only look similar in the final transitions?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full state-dependent rule for ACTION7, given that level 1 showed mixed ACTION7 effects and level-2 tests were counter-only, with no level-3 evidence establishing a new uniform behavior?",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the top-row counter have any hidden gating role across levels, or is it only an action-history/progress display independent of puzzle completion?",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule creates the level-2 purple/no-green restore state, and is it always a penalty/reset rather than a recoverable alternate puzzle phase?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, are car landings required by the win predicate itself, or are cars only transport mechanisms that enabled the observed routes to assemble a final legal adjacent pair?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, what exact alignment rule determines when a visible green or green-in-car produces legal color-2 landings versus an inert counter-only click?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, what exact abstract predicate caused the transition after the final ACTION6 landing: one green remaining, no further legal jumps, a specific final local pattern, or another internal condition?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, why do some final adjacent pairs allow selecting the left member and landing right while other successful top-row routes select the right member and land left; what exact local slot/anchor geometry controls source side and landing direction?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, which earlier route components are structurally necessary versus one route family to reach the final adjacent-pair state? In particular, can any solution avoid the observed car/viewport route family or late car-to-car/lower-car routing?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, what would the complete board look like immediately after the final winning jump if the transition did not advance to level 4?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 0, ACTION6 first selects a legal green/color-14 source and shows a highlighted landing; a second ACTION6 on that landing performs a peg-jump-like move, clears transient selection/landing colors, and reduces visible green occupancy on non-final moves.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful level-0 routes completed by clicking a highlighted ACTION6 landing from a late two-green state; the post-final level-0 board is not separately visible because the transition immediately advances to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Sibling level-0 routes exposed a non-winning modal/purple state: certain non-solving ACTION6 outcomes removed or recolored green components and produced a purple object; ACTION6 on that purple object restored the editable green board without completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 retains the ACTION6 peg-jump interaction: source selection turns a legal green dark gray and highlights a landing light gray; a second ACTION6 on that landing moves the selected green and removes the jumped-over green.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful level-1 routes completed after the carried green was positioned adjacent to the lower-right panel's original green: ACTION6 selected the lower carried source, showed a lower landing, and a subsequent ACTION6 landing click advanced to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Upper-board-only peg exhaustion while the isolated lower peg remains does not complete level 1; it can create a purple restore/dead state, and ACTION6 on the purple marker restores an initial-like setup rather than winning.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When positioned at a board edge, the level-1 yellow/orange vehicle can be a legal ACTION6 landing for a green; after loading, subsequent rail movement transports the green-bearing vehicle state.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, ACTION1/ACTION2/ACTION3/ACTION4 move the yellow/orange vehicle along rail-like tracks when an allowed step exists; blocked directional inputs leave the vehicle in place while the top-row counter advances.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 retains the ACTION6 source-then-landing jump mechanic: a legal source click selects a green or carried-green source and highlights an aligned landing; a second ACTION6 on that landing moves the green while removing the jumped-over occupancy or changing the visible green arrangement.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 yellow/orange rail cars can act as ACTION6 landing/carrying slots when aligned beyond an intervening occupied component: clicking the highlighted car landing places or carries a green in or over the car, and later rail movement can transport it.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION1/ACTION2/ACTION3/ACTION4 move yellow/orange rail cars by coarse rail steps when rail geometry permits; at endpoints or blocked relations, the same directional actions can leave cars and greens unchanged while only the counter advances.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "All successful level-2 trajectories supplied completed on an ACTION6 click on a highlighted landing from a final adjacent lower-row pair; the preceding selection alone did not complete, and the landing click advanced level 2 to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Some wrong level-2 branches remove or gray all visible greens and reveal a purple structure; ACTION6 on the purple structure or nearby purple-phase targets causes a blackout/rewind-like restoration to the initial-like level-2 green layout rather than completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Reaching a three-green lower/right configuration is not itself completion: traces show a far-left/lower green plus a lower-right adjacent pair or related three-green state remaining NOT_FINISHED, and progress required later car positioning or otherwise remained stuck.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Clicking a highlighted level-3 ACTION6 landing moves the selected green to that landing or car slot, clears/restores selection and landing overlays, and leaves the level unfinished unless it is the final successful transition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on a legal level-3 green or carried-green source selects it by changing the source or car-held region to color 3 and highlights one or more legal landings in color 2; the selection action alone leaves level 3 NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In late level-3 states, aligning a lower car beneath an upper car/green can make the lower car a highlighted landing; the selected upper car-held green then transfers into the lower car without completing the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Yellow/orange level-3 car slots can be legal ACTION6 landings for selected greens when aligned; clicking the highlighted car landing loads or moves the green into the car, and some such landings trigger large viewport or board-region transitions without immediately completing the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 3, ACTION1/ACTION2/ACTION3/ACTION4 move yellow/orange cars and/or scroll the visible board along rail-constrained routes when geometry permits; blocked or endpoint directional actions change only the top counter.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 begins from a shared checkpoint-visible rail/window layout with color-14 green pieces, purple/magenta color-15/7 anchor or marker blocks, yellow/orange color-11/12 rail-car objects, black/blue rails/building outlines, and off-white window slots; it is NOT_FINISHED at entry.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "All supplied successful level-3 trajectories completed on an ACTION6 click on a highlighted landing from a final adjacent two-green pair; the preceding source selection did not complete, and final pairs could be on the top or bottom row.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When the jumped-over object is another green/color-14 in a legal level-3 relation, the ACTION6 landing can reduce the visible green configuration by removing or converting the intervening green, unlike purple-anchor relay moves.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Direct ACTION6 clicks on visible greens, cars, purple/magenta assemblies, occupied/non-highlighted cells, or misaligned car-held greens often produced no persistent selection/highlight, no puzzle-object movement, and no completion; they only advanced the top counter or cleared an existing selection.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Loaded cars can be repositioned along level-3 rails, and their positions change which ACTION6 landings are legal for the carried green; route progress often required moving cars before a formerly inert click became a legal selection/landing relation.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 purple/magenta color-15/7 components can act as non-consuming jump anchors or relay pieces: greens move over them through window slots while the purple/magenta components remain visible later.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "On level 3, non-reset actions advance visible top-row counter/marker cells, including inert clicks and blocked directional moves; this counter change alone is not puzzle-object movement and did not by itself complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    }
+  ]
+}

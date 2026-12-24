@@ -1,0 +1,276 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "s5i5",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 29,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row y=63 color-3-to-color-4 progression may be a progress gate, an action counter, or a side effect of ACTION6; the winner trace shows it repeatedly, but does not establish whether it is required for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "A plausible but unconfirmed completion explanation is that level 0 required the top color-14 bar and left color-11 bar to be extended toward corresponding color-13 target/mark clusters before the final down-extension click triggered completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Solving level 0 advanced the analyzed level to level 1, but did not finish the overall game; after the transition, the state was NOT_FINISHED with ACTION6 and RESET still available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The earlier exploratory clicks at x31,y10, x39,y21, x45,y21, x24,y38, and earlier x24,y44 caused visible state changes, but the trace does not prove which, if any, were individually necessary for the final completion transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 starts from a NOT_FINISHED entry state with ACTION6 and RESET available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical completion condition was satisfied on the final observed x24,y44 ACTION6 click, not on the earlier observed x24,y44 clicks in the final batch.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Extending the top horizontal color-14 bar rightward alone was insufficient to complete level 0 in one trajectory: after six repeated x45,y21 clicks, the level was still level 0 and NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The winner's ACTION6 click at x24,y38 changed the left vertical color-11 bar upward/shorter, shifted its color-13 marker upward, advanced a bottom-row cell, and left level 0 NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The winner's ACTION6 clicks at x24,y44 restored or extended the left vertical color-11 bar downward, shifted its color-13 marker downward, and advanced bottom-row cells in non-final observations.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The winner's ACTION6 click at x31,y10 did not complete level 0 but did change a bottom-row y=63 cell from color 3 to color 4.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The winner's ACTION6 click at x39,y21 affected the separate top horizontal color-14 bar/marker state and left level 0 NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The winner's ACTION6 clicks at x45,y21 restored or extended the top horizontal color-14 bar rightward, shifted the color-13 marker rightward, and did not immediately complete level 0 in the observed non-final states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The five failed sibling trajectories supply no ACTION6 before/after mechanic evidence: each visible segment stopped after RESET/initial inspection or an errored delegated exploration, so they are coverage abstentions for click effects and win-condition inference.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling initial-frame inspections agree on the shared starting frame's exact color counts and separated visual structures, including color-14 upper structures, color-11 lower/left structures, color-13 marks, and the bottom color-3 row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The failed sibling routes demonstrate that ACTION6 has no useful level-0 effect or that the winner mechanic is false.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The failed siblings did not execute benchmark-visible ACTION6 interactions after their initial RESET/inspection, so their failures are coverage gaps rather than counterexamples to the winner's visible ACTION6 mechanics."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any ACTION6 click at x24,y44 completes level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Earlier x24,y44 clicks, including the first four clicks of the final batch, visibly continued the downward left-bar behavior while level 0 remained NOT_FINISHED; only the fifth final-batch x24,y44 click completed the analyzed level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Extending the top horizontal color-14 bar rightward is by itself sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the physical winner trajectory, six repeated x45,y21 clicks extended the top bar rightward, but the trace was still level 0 and NOT_FINISHED afterward. This rejects the simple top-bar-only sufficiency model while leaving open whether the top bar is part of a combined condition."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do the separate color-13 clusters near the top-right and bottom-left act as target marks for the extending bars, or are they only visual landmarks correlated with the successful route?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were both the top/right color-14 extension and the left/down color-11 extension required, or was one of them incidental to a different completion gate?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "No sibling trajectory produced an alternate successful route or controlled ACTION6 tests; independent confirmation of the completion predicate beyond the winning trajectory remains unavailable.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the bottom-row y=63 color-3-to-color-4 progression a required counter/progress variable for completion, or merely an accompanying visual update for ACTION6 clicks?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visible alignment or threshold distinguished the pre-click state from the post-click state, given that the first four final x24,y44 clicks did not complete level 0 but the fifth did?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which earlier non-final actions changed necessary state versus reversible or incidental state, especially the x31,y10 mark click and the opposite-direction x39,y21 / x24,y38 clicks?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 clicks in the winner route repeatedly changed cells on bottom row y=63 from color 3 to color 4. This visible bottom-row progression did not itself imply immediate completion before the final transition, and its necessity remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The analyzed level/completion status stayed at level 0 and NOT_FINISHED through the observed non-final winner actions, then changed on the final action from level 0 to level 1 with completed_analyzed_level=true.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "At the shared level-0 entry/checkpoint frame after RESET, the analyzed level was NOT_FINISHED and the visible available actions were ACTION6 and RESET. The repeated sibling entry frames are treated as the same checkpoint-entry observation rather than independent mechanical tests.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The starting level-0 frame was a 64x64 grid dominated by color 5 with separated colored structures: an upper/top color-14/13 mark cluster, an upper-right framed panel with color-14 glyphs, a left vertical color-11 cluster with a color-13 mark, a lower framed panel with color-11 glyphs, sparse color-13 marks, and a full bottom row of color 3. Sibling reports also recorded color counts {2:72, 3:80, 4:72, 5:3797, 11:37, 13:10, 14:28}.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The left vertical color-11 bar and its color-13 marker changed under ACTION6 clicks at x24,y38 and x24,y44. Repeated x24,y44 clicks extended/restored the bar downward; the first four final-batch x24,y44 clicks did not complete the level, while the fifth final x24,y44 click did.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The top horizontal color-14 bar and its color-13 marker changed under ACTION6 clicks at x39,y21 and x45,y21. Repeated x45,y21 clicks extended the bar rightward while the level remained unfinished, so top-bar extension alone was insufficient in the observed winner route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+You are reconciling six separately sampled failed ARC trajectories from the same
+level-entry checkpoint into ONE current-level FAILURE DELTA. The delta is a compact,
+source-blind supplement to the full prior-level canonical lineage, which is injected
+separately and stays authoritative. The delta must NOT restate or replace the lineage;
+it captures only what the current level's failed attempts add: current observations and
+contradictions, the problems those attempts encountered, failed approaches, progress
+signals, coverage gaps, open questions, do-not-repeat directions, and a few bounded next
+tests. Build it for six fresh retry agents from the same entry checkpoint.
+Do not assign roles or generate per-agent tasks. Do not turn repeated statements
+from the same model into certainty. Preserve contradictions, state dependence,
+coverage gaps, and abstentions. Query original trace evidence when necessary.
+You have at most two evidence-query rounds.
+
+The input includes deterministic `trajectory_outcomes` metadata and can contain
+multiple context-sized reports for one trajectory. Count independent trajectory_ids,
+never batch reports. Evidence items from batches with the same trajectory_id belong to
+one attempt. Use status, failure_kind, phase, and action_count to understand what
+problems each route encountered, but never treat an error type or runtime duration as
+evidence for a game mechanic.
+
+The input can include `working_note_candidates` from the six failed routes. These are
+informal, potentially wrong hypotheses and plans. Use them to identify questions or
+trace evidence to examine, but never treat a note itself as support. A claim derived
+only from Working Notes may appear only as an open question.
+
+The final report must contain:
+{{
+  "schema_version": "arc3.all_fail_shared_brief.v2",
+  "game": "...",
+  "level_index": 0,
+  "inherited_core_rules": [
+    {{
+      "rule_id": "copy an id from prior_rule_candidates",
+      "rule_type": "mechanic|win_predicate|invariant",
+      "statement": "...",
+      "scope": "...",
+      "prior_status": "supported",
+      "origin_levels": [0],
+      "independent_trajectories": 2,
+      "winner_exercised": true,
+      "prior_evidence_refs": ["prior-level ref"],
+      "current_status": "reaffirmed|untested_here|contradicted",
+      "current_evidence_refs": ["optional current failed-level ref"],
+      "contradiction_refs": ["required when contradicted"],
+      "actionable": true
+    }}
+  ],
+  "shared_brief": {{
+    "situation": {{"summary": "...", "evidence_refs": ["..."]}},
+    "supported": [],
+    "contradictions": [],
+    "encountered_problems": [],
+    "failed_approaches": [],
+    "progress_signals": [],
+    "coverage_gaps": [],
+    "open_questions": [],
+    "do_not_repeat": [],
+    "next_tests": []
+  }},
+  "abstentions": [],
+  "recommended_retry": true
+}}
+
+`prior_rule_candidates` are source-blind rules extracted only from benchmark-visible
+prior-level traces. Select at most 16 inherited rules and copy
+their rule_id. Include every id in `required_inherited_rule_ids`, even when current
+evidence contradicts it. `inherited_core_rules` are targeted per-rule assessments of
+prior-level rules against the current attempts; the full canonical lineage remains the
+authoritative long-term prior context and is injected separately, so do NOT try to
+re-summarize it here. Prior-only evidence is allowed for inherited_core_rules:
+an inherited rule remains actionable by default when it was supported on earlier
+successful levels and is merely untested here. If current failed-level evidence
+contradicts it, retain the rule with current_status=contradicted, actionable=false,
+and explicit contradiction_refs. Prefer compact completion predicates, state
+variables, and control effects over route-specific coordinate recipes.
+
+The `shared_brief` is the current-level delta and has a different contract: every
+situation, current finding, encountered problem, failure diagnosis, and next test in it
+must cite at least one evidence ref from the six current failed trajectories.
+`encountered_problems` records concrete problems the current attempts ran into -- stuck
+states, blocked transitions, resource/step exhaustion, ambiguous or unreadable frames,
+repeated dead-ends -- each grounded in current failed-level evidence. Do not move
+unsupported prior beliefs into inherited_core_rules. When a supported prior state
+variable is exercised in current failed-level evidence, describe it using only the
+supplied trace evidence rather than an expected game mechanic.
+Keep the final JSON below 32 KB.
+
+
+Return JSON only in one of these forms.
+
+Request evidence:
+{
+  "status": "request_evidence",
+  "working_summary": "short explanation of what still needs verification",
+  "requests": [
+    {
+      "request_id": "q1",
+      "tool": "get_frame|compare_frames|get_event_window|get_call_slice|search_trace",
+      "args": {}
+    }
+  ]
+}
+
+Finish:
+{
+  "status": "final",
+  "report": {}
+}
+
+At most four requests may be made in one turn. Evidence tools are read-only.
+Do not request game source, arbitrary files, hidden state, future outcomes, or
+new gameplay actions. Every factual claim must cite supplied evidence refs.

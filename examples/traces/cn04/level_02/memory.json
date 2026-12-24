@@ -1,0 +1,454 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "cn04",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 45,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner transition for level 0 is the winner's own, not any sibling route; the final ACTION2 advanced level_after from 0 to 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 sibling successes demonstrated alternative terminal directions: one sibling completed on ACTION4 and another completed on ACTION3, showing that the physical winner's final ACTION2 is not the only possible level-0 completing input.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 rotates or rearranges the active object and its connector pads; repeated ACTION5 frames changed geometry but did not by themselves immediately solve the observed levels.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1/ACTION2/ACTION3/ACTION4 are directional movement controls for the currently active component in observed movable states, with movement applying to whichever component ACTION6 has made active.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The top color-4/black strip is a recurring visible state variable across levels, but repeated strip changes during non-completing frames show that a single strip conversion, or the strip change alone, is not established as the win condition.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After lower-right-object selection, rotation, four left moves, and a final ACTION1, the physical winner advanced level_after from 1 to 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling successes completed through different non-physical routes involving different connector assemblies and, in one case, a final ACTION3 instead of ACTION1. These do not replace the physical lineage.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 is not just a single visible green piece plus fixed black sockets: the black middle and lower structures can be selectable hidden pieces. ACTION6 can reveal the middle as color-11/yellow and the lower as color-15/purple, hiding the previously visible piece.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The supplied level-2 successes support a broad multi-component connector-assembly objective: completion occurred only after selecting/revealing multiple components, moving and/or rotating them, and building connector relations before a final movement action. The exact final hidden predicate remains unresolved.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final completing input for level 2 is not universally the physical winner's ACTION4. The physical winner completed on ACTION4, while successful siblings completed on ACTION1 in one route and on ACTION2 in two others.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 gray/color-3 contact blocks are real connector-overlap feedback, but one gray contact, two gray contacts on a selected active piece, or a heavily overlapped all-gray stack did not by itself complete level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 2, when the visible component has been toggled to all black and no colored component is active, movement or rotation inputs do not translate a puzzle piece; they produce no visible main-board change or only top-strip changes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner's level-2 route, the left/middle object had been selected; the first ACTION4 did not complete, and the second consecutive ACTION4 advanced level_after from 2 to 3 with completed_analyzed_level=True.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 siblings independently exposed the hidden-piece mechanic: the upper/middle black structure can be selected as yellow/color-11 and the lower maze-like structure can be selected as purple/color-15, with only one colored active piece visible at a time.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 successful siblings found multiple non-physical completion suffixes: one sibling completed on ACTION1 after rotating and shifting the lower/purple component, while two others completed on ACTION2 after selecting/moving a yellow/color-11 component. These strengthen route-state dependence but do not replace the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The top-row strip conversion is sufficient by itself, or any single top-strip decrement solves the level.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Top-strip cells changed during many non-completing frames across levels 0-2, including states where no puzzle component moved; completion occurred later after spatial movement and connector assembly."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 alone completes a level.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "ACTION5 repeatedly rotated or rearranged active objects while leaving levels NOT_FINISHED; successful completions occurred only after additional movement/assembly actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single gray/contact block is sufficient to complete a level.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Single gray contact states appeared while the level remained NOT_FINISHED in levels 0, 1, and 2. In level 2, multiple trajectories reached one-gray states before later movement, rotation, selection, or failure."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All visible red pads on the currently active level-2 component becoming gray is sufficient to complete level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "In one trajectory, the active green piece reached a state with zero red cells and two gray connector groups, but level 2 remained NOT_FINISHED; selecting another piece revealed an unmatched red pad. Another trajectory also reached a heavily overlapped stack with gray connectors visible and did not complete."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-2 black structures are only fixed sockets and cannot be selected as pieces.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Multiple trajectories showed ACTION6 revealing the middle black structure as a yellow/color-11 piece and the lower maze-like structure as a purple/color-15 piece, hiding the previously active piece."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "In level 2, simply placing the initial green component's two pads over visible black cells or sockets is sufficient.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Failed and successful-sibling exploratory routes moved the initial green component over many black/socket-like positions and produced at most partial or non-winning contacts. Completion required additional hidden-piece selection/assembly in the successful routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Failed routes prove every mechanic they attempted was wrong.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Failed level-2 routes still showed real mechanics including directional movement, ACTION5 rotation, ACTION6 selection/toggle behavior, top-strip changes, and gray connector contact creation; their failure only shows those observed states were insufficient for completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A heavily overlapped three-piece/all-gray connector stack is sufficient for level-2 completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One agent formed an overlapped stack where selecting different pieces showed gray connectors, but level 2 remained NOT_FINISHED; the route later reset and used a different final assembly before completing."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's final ACTION4, or specifically a second consecutive ACTION4, is a universal level-2 final action.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner completed on the second consecutive ACTION4, but sibling successes completed level 2 on ACTION1 and ACTION2 after different prepared states."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact spatial relation caused the winning action to complete, given that preceding target-area gray/contact frames remained NOT_FINISHED?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What causal role, if any, does the top-row strip have across levels 0-2: action counter, progress display, cost/status indicator, or part of a hidden predicate?",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact hidden condition was checked: a specific final geometry, a graph of matched connectors, all-red-pad satisfaction, or another state predicate?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact coordinate/state preconditions determine ACTION6 selection in level 2, including body selection, same-piece toggle, missed clicks, top-strip-only effects, and switching among hidden components?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what connector topology is actually required: a non-overlapping cycle among green/yellow/purple, a particular set of simultaneous gray contacts, body interlock geometry, or another hidden predicate?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact winning-frame geometry existed immediately before or at the level-2 transitions in four trajectories, given that several reports note transition/full-redraw evidence but not a fully isolated pre-transition predicate?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial relation caused the physical winner transition, given that the first ACTION4 after final left/middle selection changed cells but did not complete?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which level-2 contacts are required simultaneously, and which gray contacts are only local feedback for a non-winning overlap?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION5 changes the active component's orientation or internal footprint/pad arrangement rather than acting as a simple translation. It repeatedly produced local reconfiguration without immediate completion by itself.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Color-8/red connector pads can render as color-3/gray contact blocks when they overlap or align with compatible hidden or inactive connector sites. These contacts are real visible state changes, can be reversible, and are not sufficient as isolated contacts for immediate completion.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across supplied levels, ACTION1/ACTION2/ACTION3/ACTION4 translate the currently active visible component on a coarse 3-cell lattice when movement is available: ACTION1 up, ACTION2 down, ACTION3 left, and ACTION4 right.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A top-row color-4/black strip changes during play, often by converting isolated cells to color 0/white. This visible state changes during movements, rotations, selections, and some no-main-object actions, but it is not established as a completion predicate by itself.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION5 rotates or rearranges the active level-2 component and relocates its red/color-8 pads. It can remove existing gray contacts and restore red pads; repeated ACTION5 changes orientation but does not by itself complete the level in the observed immediate frames.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In level 2, ACTION6 is a state- and coordinate-dependent selection/toggle action. Clicking the visible color-14/color-8 component can hide it as color 4 or restore it; clicking selectable black components can reveal upper color-11/yellow or lower color-15/purple components with red pads while hiding the previously visible component. Misses or top-strip clicks can have no object-selection effect.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 remained NOT_FINISHED through many selections, movements, rotations, and partial or even multiple gray-contact states. Four successful trajectories then advanced from level 2 to level 3 on a terminal movement action; two failed trajectories remained level 2 NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 2 has persistent connector-contact state: red/color-8 pads become gray/color-3 when aligned with compatible hidden or inactive connector endpoints. Contact states can be partial, reversible, preserved through selection, or reassigned when another piece is selected.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 directional actions translate whichever component is currently visible/active by 3-pixel lattice steps. The initially visible color-14 component, the upper color-11 component, and the lower color-15 component were all observed moving under directional actions.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 2 checkpoint entry shows a color-12/orange background, an initially visible color-14/green component with two 3x3 color-8/red pads, three separate color-4/black structures including a top strip, an upper/middle bar-like component, and a larger lower maze-like component.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "When the initially visible component has been toggled to all color 4/black and no colored component is visibly active, direction or rotation inputs do not move a puzzle component. Observed effects were no visible grid change or only top-strip changes, and the level remained NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A successful sibling showed that RESET restores the clean level-2 layout with the original green/red piece visible and the middle/lower pieces black while staying on level 2. The final successful suffix in that route began after such a reset.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Only one major component is visibly active/colored at a time in level 2. Selecting a new hidden component reveals it in its own body color and red pads while the previously active component returns to color 4/black, although gray contact blocks associated with connector overlaps can persist or be reassigned.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

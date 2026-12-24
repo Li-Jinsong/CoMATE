@@ -1,0 +1,871 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ar25",
+  "level_index": 5,
+  "after_level": 5,
+  "card_count": 91,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 0 was an ACTION2 that advanced from level_before=0 to level_after=1 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 sibling-only ACTION1 tests shifted both central objects upward by 3 rows, advanced the right-edge trace, and did not immediately complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 1 was an ACTION2 that advanced from level_before=1 to level_after=2 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Object-mode horizontal movement on level 1 was established by successful sibling routes: with markers inside the right color-5 object, ACTION3 and ACTION4 move the color-4 and color5/0 objects in opposite horizontal directions. The physical winner did not exercise this object-mode horizontal variable.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 2 was an ACTION1 that advanced from level_before=2 to level_after=3 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two level-2 sibling routes used RESET to restore the initial layout before later success; RESET removed accumulated projection/progress state and returned the level-2 frame to the original layout while keeping the level unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "On level 2, ACTION6 can directly transfer selection holes to a clicked black/color-5 shape in some successful sibling contexts, but other ACTION6 clicks produced no visible change or only removed markers. Its effect is context- and target-dependent, and it was not used by the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 3 was an ACTION2 that advanced from level_before=3 to level_after=4 and set completed_analyzed_level=True while the overall state remained NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two level-3 sibling routes completed after moving the lower vertical piece upward into the upper compound area, then selecting the road and applying ACTION2 repeatedly. This is a sibling-only successful pattern and not the physical winner lineage.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final successful action on level 4 is not unique across recorded successes: the physical winner completed on ACTION2, while successful siblings completed on ACTION4, ACTION3, or ACTION1 depending on their prepared road/axis state.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Across successful level-4 trajectories, the most supported model is that the black source polyomino and both light-blue road/axis positions jointly determine completion, likely through generated or reflected copy/coverage states. The exact final geometric threshold remains unresolved because successful final actions and recovery paths differed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 4 was an ACTION2 that advanced from level_before=4 to level_after=5 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-4 sibling evidence supports a generated color-4 reflection/copy state: road-axis and black-piece movements created or shifted off-black color-4 regions, and sibling analyses linked those regions to remaining yellow target coverage. The physical winner report did not independently isolate this variable.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Some level-4 direction inputs are blocked or no-op depending on selection and position: one agent showed ACTION4 on the selected horizontal band at a central position produced no frame change, and another agent showed repeated ACTION1 attempts on a selected vertical road at x=31 produced no visible state effect.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 sibling routes completed on several non-winner final actions after road/axis recovery: two siblings completed on final ACTION4, two completed on final ACTION3, and one completed on final ACTION1. These are successful sibling patterns but not the physical lineage, because the physical winner completed on ACTION2.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, ACTION5 changes which object or axis is visibly marked by white/color-0 selection holes or dashes, and the marked object/axis is the one affected by later direction actions in observed contexts.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 directional controls are selection-dependent: the same action can move a horizontal road, vertical road, black component, or nothing depending on the active selection and position. Non-completing movement can have large visible effects, and no-op attempts do not imply the direction is globally irrelevant.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final successful action on level 5 is not unique across recorded successes: the physical winner completed on ACTION2, and several siblings also completed on ACTION2, but one successful sibling completed on ACTION3 after a near-miss and small-piece correction.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, apparent source-piece placement, symmetric axis/cross construction, or lower-target coverage alone was not sufficient by itself. Completed trajectories contain intermediate states with those visible properties while level 5 remained NOT_FINISHED and required later source or road/axis correction.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-5 right-edge color-11/color-12/color-15 trace is not sufficient by itself to complete the level, because it advanced during many selection and movement actions while the level remained NOT_FINISHED.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Across the six successful level-5 trajectories, the most supported model is that completion depends on a relational arrangement of black source pieces, off-black reflected/copy footprints, the vertical and horizontal cyan axes/roads, and yellow target-pattern cells. The exact necessary-and-sufficient predicate remains mixed because successful final actions and intermediate recoveries differ.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The recorded physical winner route was sufficient for level 5: it cycled selection, moved the long lower/right compound left and down, moved the upper/crooked compound left, moved the horizontal road down, moved the vertical road left, reached blocked vertical-road down attempts, then recovered without RESET by moving the vertical road right once, cycling selection, moving the upper/crooked compound down twelve times, reselecting the horizontal road, and completing on the fourth later ACTION2. This proves a historical route, not that every prior step was necessary.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 5 was an ACTION2 that advanced from level_before=5 to level_after=6 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single basic exploratory action from reset immediately solves level 0 or level 1.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": [
+        "Earlier sibling tests of basic controls left the analyzed level NOT_FINISHED even when actions had visible effects."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The right-edge trace alone triggers completion on levels 0 through 5.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "The right-edge trace advanced during many non-completing actions across levels; on level 4 one sibling reached a full color-12 column while still NOT_FINISHED, and on level 5 the right-edge color-11/12/15 marker changed during many non-winning selection and movement actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every successful level-2 trajectory must end with ACTION1 or must end with ACTION2 specifically.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Both final-action classes are observed on level 2: three agents ended with ACTION1, while three others ended with ACTION2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly placing black/color-5 bodies on target-like silhouettes is sufficient by itself on levels 2, 3, 4, or 5.",
+      "observed_levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Levels 2, 3, 4, and 5 all contain contrasts where apparent direct body/template placement remained NOT_FINISHED and completion required later strip, road, projection, axis, or reflection-dependent movement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, placing the upper and lower color-5 pieces onto their apparent right-side templates is sufficient by itself.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The physical winner and sibling routes reached such piece placements while level 3 remained NOT_FINISHED; a failed agent also placed both pieces onto apparent templates and ended still NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The first road-selected ACTION2 on level 3 immediately completes the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "In the physical winner and sibling successes, the first several road-selected ACTION2 presses had visible effects but left level 3 NOT_FINISHED; completion occurred only on a later ACTION2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, moving the selected horizontal road down to the lower yellow band or sweeping it down/up is sufficient by itself.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Several siblings moved the selected horizontal road down to lower or central positions after black placement while level 4 stayed NOT_FINISHED; completion occurred only after further vertical-road or road-axis correction."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every successful level-4 trajectory must end with one particular final action.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The final action varied across completed level-4 routes: one route ended on ACTION2, one on ACTION1, two on ACTION3, and two on ACTION4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, placing the black polyomino on its exact or apparent matching yellow subset is sufficient by itself.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The physical winner and five successful siblings placed or computed the black polyomino on a matching upper-left yellow subset, but the level remained NOT_FINISHED until later road/axis adjustments."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Non-completing actions on levels 4 or 5 are no-ops.",
+      "observed_levels": [
+        4,
+        5
+      ],
+      "limits": [
+        "Many non-completing actions visibly changed selection markers, moved objects and roads/axes, generated or shifted color-4/off-black/copy-like cells, and advanced the right-edge marker."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, moving the two source pieces onto apparent target-like areas is sufficient without road/axis correction.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The physical winner and multiple siblings reached apparent source-piece or compound placements while level 5 remained NOT_FINISHED; later vertical-axis, horizontal-road, upper-piece, or small-piece correction was needed before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every successful level-5 trajectory must end with ACTION2.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The physical winner and several siblings ended on ACTION2, but one successful sibling ended on ACTION3 after a near-miss and small-piece correction."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, covering only the lower target copies is sufficient.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "One sibling reached a lower-half configuration where black and off-black covered lower target copies while upper target cells remained exposed and the level was still NOT_FINISHED; completion occurred only after restoring the lower state and moving the horizontal bar downward."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, a symmetric cross of the vertical and horizontal axes/roads is sufficient by itself.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "One sibling reached a restored cross-like state that remained NOT_FINISHED, and another sibling had axes at the apparent x=6/y=11 center while source pieces still needed further placement and later correction before completion."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial/color-contact condition made the final ACTION2 complete level 0, rather than preceding late ACTION2 steps that already interacted with the lower-right color-11 region?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the persistent right-edge trace required for completion on any level, or is it only an incidental visible action-history marker?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final level-1 configuration triggers completion, and is it only color-4 covering the lower-left color-11 target or also a coupled condition involving the right color5/color0 piece, divider/axis, or selection mode?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact post-action alignment or threshold caused the final ACTION1, rather than earlier ACTION1 steps, to complete level 2?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact prior states were required for the completion transition: upper component placement, lower component placement, restored road holes/road selection, the number of ACTION2 presses, the road's final location, or some combination?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact internal selection identity or order is controlled by ACTION5 on level 4, especially in no-visible-white-marker states?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact role of level-4 color-4 cells: reflected copies, overlap residue, target-fill state, or another derived relation from moving roads/axes and the black source?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-4 geometry or predicate was satisfied by the physical winner: black piece position, vertical-road position, horizontal-road position, generated color-4/copy state, right-edge trace, or a combination?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which level-4 axis positions are actually necessary or sufficient? Sibling analyses suggest symmetry or mirror-axis positions, but the successful routes reach completion through different final actions and recovery paths.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact board predicate caused the ACTION2 transition to advance to level 6: full target coverage, a specific road/object alignment, a threshold count of uncovered target cells, or another condition?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which level-5 axis positions are actually necessary or sufficient? Routes show centered axes, vertical-axis correction, horizontal-road lowering, and source-piece correction in different successful paths.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact role of ACTION6 on level 5? In one trajectory it cleared marker cells without moving a macro object and did not complete; no successful completion predicate has been isolated for it.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why were the physical winner's selected vertical-road ACTION2 attempts at steps 179-182 blocked: collision, boundary, invalid target area, selection mode, or another movement constraint?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which earlier placements in the physical winner were necessary rather than incidental, especially the long compound placement, vertical-road correction, upper/crooked compound down movement, and final horizontal-road position?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-5 relation governs off-black/color-4 copies: reflection across the current horizontal and vertical axes, overlap residue, target-fill state, or another transformation of source pieces and roads?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 successes consistently involved positioning the color-4 object near the lower-right target-like region and then using ACTION2 descent until completion; the exact contact/overlap predicate remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 horizontal controls move the two central objects in opposed horizontal directions around the divider; ACTION3 separates them, ACTION4 moves them back toward center in tested contexts, and ACTION7 can also alter horizontal placement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 has paired vertical translation: ACTION1 can shift the two central shaped objects upward and ACTION2 shifts them downward. Repeated ACTION2 descent preceded every recorded successful level-0 transition, including the physical winner.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 has a persistent right-edge trace/counter that advanced during many non-click controls and persisted across movement reversals; its necessity for completion remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has mode-dependent controls. With markers on the divider/axis, ACTION3/ACTION4 shift the divider and color-4 piece horizontally while tested ACTION1/ACTION2 are no-ops; ACTION5 transfers the marker pattern to the right color-5 object, enabling object-mode movement.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-left color-11 stepped component is the supported target-like completion structure for level 1. Successful routes routed the color-4 stepped piece toward that component, sometimes completing by ACTION2 and sometimes by a later horizontal ACTION3.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "With markers inside the right color-5 object on level 1, ACTION2 moves the color-4 piece and right color5/color0 motif downward; siblings also show object-mode ACTION3/ACTION4 moving the two motifs horizontally in opposite directions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 again has a persistent right-edge trace that advances on many state-changing or selection-toggle actions, while no-change actions and observed ACTION7 reversals do not advance it. It is not sufficient by itself.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Color-4 cells are absent in the level-2 entry/reset layout but appear after moving the strip and selected color-5 pieces relative to silhouettes. Their exact formal role is not isolated, but successful routes strongly implicate them in the target relation.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When the horizontal strip is selected on level 2, ACTION1 and ACTION2 move it vertically in 3-cell steps. Successful routes commonly used a raised or midline strip before the final transition, but the exact threshold is unresolved.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 2 has a far-right vertical progress/action strip: many state-changing actions convert color-11 cells to color-12 from the top downward. It is not sufficient by itself.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Color-0 holes/dots mark the active object on level 2. ACTION5 cycles selection among the horizontal strip, the left color-5 shape, and the right color-5 shape in observed routes; ACTION6 can also transfer selection to a clicked shape in some contexts.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When a color-5 shape is selected on level 2, direction actions translate that selected shape in 3-cell steps when not blocked.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The strongest level-2 objective model is relational rather than single-object placement: successful routes arranged both color-5 shapes and the horizontal strip so that lower silhouettes and upper projection-like regions were jointly satisfied. Direct lower-body or single-object placement often remained NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Color-0 holes/dashes mark the current controllable region on level 3. ACTION5 cycles visible selection from the road to the upper color-5 component, then lower vertical component, and later back to the road. ACTION5 changes visible state but did not itself complete level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 3 has a visible right-edge action/progress marker: many non-reset actions convert additional right-edge cells to color-12. It advanced during non-winning actions and is not sufficient by itself.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "All supplied successful level-3 routes completed on ACTION2 during a road-selected final phase after prior piece placement or recovery work. The exact required prior arrangement remains mixed because routes show more than one viable-looking pre-road arrangement.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the road/band is selected again, ACTION2 moves or transforms the road state downward and produces large multi-region frame changes. In the physical winner and several successful siblings, five road-selected ACTION2 presses remained on level 3 and the sixth completed the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "When a color-5 component is selected on level 3, direction actions translate that component in 3-cell increments; siblings also show ACTION1 moving the selected lower vertical component upward.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 has a recurring relation between two movable color-5 components and right-side color-11 compound structures. Successful routes placed or moved both components into right-side structures before the final road phase, but those placements alone did not complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 changes visible white/color-0 marker states on level 4 among the horizontal road, vertical road, black polyomino holes, and no-visible-marker states; no-marker states can still represent a selectable object in some sibling contexts.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The main black polyomino can be placed onto an apparent matching upper-left subset of the yellow target by moving it left and up after selection. This placement was used in all supplied successes but repeatedly left level 4 NOT_FINISHED, so it is a subcondition or route component rather than a complete predicate by itself.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 begins with a large yellow target-like component, light-blue road/axis structures, a main black polyomino, a separate black bottom row, and initial white markers on the upper horizontal row.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Sibling reports repeatedly observed off-black color-4 cells appearing or moving when the black polyomino and light-blue road/axis structures moved. The evidence supports a visible generated/reflection/copy-like state, but its exact formal role remains unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "When the horizontal light-blue road or row is selected, ACTION2 moves it downward and ACTION1 moves it upward in 3-cell increments. Intermediate positions often changed the grid but did not complete the level; the physical winner completed on the fourth ACTION2 after late horizontal-row selection.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The strongest level-4 objective model is relational: successful routes placed the main black source piece on the matching upper-left yellow subset and then adjusted horizontal and vertical light-blue road/axis positions before completion. The final action and exact final axis geometry differed, so the necessary-and-sufficient predicate remains mixed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 has a right-edge action/progress marker: ordinary non-reset actions often convert successive right-edge cells to color-12. It advanced during many non-winning actions, and one sibling state had a full color-12 column while still NOT_FINISHED, so it is not sufficient by itself.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "When the main black/color-5 polyomino is selected on level 4, direction actions translate it in 3-cell increments; the physical winner moved it left ten times and up seven times to an apparent target-offset placement while still NOT_FINISHED.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "When the vertical light-blue road or strip is selected, ACTION4 moves it right in 3-cell increments and ACTION3 can move it left. The physical winner shifted it right five times without completing; several siblings later completed after additional axis corrections.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 changes the active selection/phase on level 5 rather than directly translating a macro object. White selection holes or dashes move among the horizontal road, vertical road/axis, long or lower/right black component, upper/right black component, and in some routes a no-white-hole or clicked-selection state.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Some level-5 direction inputs are blocked or no-ops depending on active selection and position. The physical winner exercised blocked vertical-road ACTION2 attempts with no visible change, and siblings showed no-op ACTION1/ACTION2/ACTION4 cases for particular initial or guide selections.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Color-4/off-black cells behave like reflected or copied counterparts of black source pieces across the light-blue axes in sibling analyses, and moving source pieces or axes updates both black and off-black footprints. The physical winner exercised black/off-black/road footprint changes, but the exact formal reflection rule remains mixed rather than fully isolated.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 5 begins NOT_FINISHED on a 3x3 macro-tile layout with light-blue/cyan axis or road structures, yellow target-like components, right-side black source pieces or compounds, an off-black color-4 component/copy at the left edge, and white selection holes initially associated with the top horizontal light-blue band/road.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The selected horizontal light-blue road/bar/axis can move vertically. In the physical winner it moved down seven macro steps without completion, then after recovery was moved down four more times with the fourth later down move completing level 5; several siblings also completed after repeated ACTION2 downward movement of a selected horizontal road/bar.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 5 has a narrow right-edge action/progress marker. Many non-reset actions convert one far-right cell from color 11 to 12 and later from 12 to 15. The marker changed during selection and movement actions that did not complete the level, so it is not sufficient by itself.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Directional controls translate the currently selected level-5 object/axis in one 3-cell macro step when valid: ACTION3 moves selected entities left, ACTION4 moves selected axes/structures right in tested contexts, ACTION2 moves selected objects or horizontal roads downward, and ACTION1 moves selected items upward in sibling contexts.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 5 has at least two movable black/source compounds or piece groups whose positions can be changed substantially in 3-cell steps. The physical winner moved a long lower/right compound left and down, then moved an upper/crooked compound left and later down; siblings likewise moved small and large source pieces into target-like lower or central areas.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The strongest level-5 objective model is relational: movable black/source pieces, their off-black reflected/copy footprints, and horizontal/vertical light-blue axes or roads jointly cover or align with yellow target-pattern cells. Multiple routes show partial coverage, symmetric crosses, or lower-only coverage remaining NOT_FINISHED, while final completion occurs only after additional piece or axis/road correction.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The selected vertical light-blue road/axis can move horizontally. The physical winner moved it left twice, saw downward attempts blocked, then moved it right once during recovery before the later completion; siblings also moved the vertical axis left or right to centered/cross-like positions that affected off-black/reflection placement.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    }
+  ]
+}

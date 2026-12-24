@@ -1,0 +1,611 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sp80",
+  "level_index": 5,
+  "after_level": 4,
+  "card_count": 63,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A concrete sufficient observed physical-winner condition for level 0 is ACTION5 with the color-9 rectangle at x24-44 y12-16, immediately after ACTION4 moved it right from x20-40 y12-16.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-0 trajectory completed the analyzed level on ACTION5; preceding movement actions were setup and stayed on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, transient visual evidence that all three cup boxes became maroon, or that yellow pixels temporarily disappeared, is not sufficient for completion in all layouts.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-1 trajectory completed on ACTION5; prior movement or ACTION6 selection changed setup state but did not advance from level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Sibling and failed level-1 traces established that ACTION5 can persistently change active/control colors in particular baffle-contact configurations, not merely pour and roll back.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, transiently filling or recoloring all three cup structures maroon/color-13 is not sufficient for completion; multiple such animations remained on level 2 while later different layouts completed on ACTION5.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-2 trajectory completed on ACTION5; prior ACTION6 selections and movement actions were setup and did not advance from level 2 to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful level-2 siblings independently completed from a reset/initial-like layout using a compact repeated sequence pattern; this is historical sufficiency evidence, not a replacement for the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, transiently turning all four cups maroon/color-13 is not sufficient for completion; several all-cup or all-yellow-gone ACTION5 animations left the level at 3 with extra spill streams.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-3 trajectory completed on ACTION5; prior ACTION6 selections and directional movements changed setup state but did not advance from level 3 to level 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 sibling traces established vertical movement controls that the physical winner did not need to exercise: ACTION1 moves selected platforms upward by 3 cells and ACTION2 moves selected platforms downward by 3 cells when unblocked.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 siblings showed that touching upper 15-wide platforms can behave as a longer fluid splitter during ACTION5 while still being selectable/movable as separate objects.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 completion is not caused by merely pressing ACTION5 from any layout: immediate ACTION5, top-cup-only setups, side-cup-only or near-side setups, all-cups-with-spill layouts, and late hazardous layouts repeatedly failed before successful final setups.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, transiently turning all four cups maroon is not sufficient for completion in all layouts: several all-four-cups animations failed, often with ceiling, wall, or non-mouth spill appearing before or after all cups filled.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The best-supported explanation for level-4 placement sensitivity is that ACTION5 must route fluid into the four cup mouths while avoiding extra ceiling/wall/non-mouth spill. This remains mixed because exact final winning animation details for the physical winner and successful sibling were not printed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A concrete sufficient observed physical-winner condition for level 4 is the winner's final ACTION5 after its post-reset setup: short bar up once and right seven times, long lower bar left six times, L right three/up two, upper bar left once, then ACTION5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, fluid adjacent to the left side-facing cup is not sufficient to fill that cup. Multiple traces show vertical or horizontal streams beside the side-cup mouth while the cup remains yellow; successful side-cup filling requires a relation that routes fluid through the right-facing mouth.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every distinct level-4 trajectory marked completed_level=true in the supplied deterministic metadata completed the analyzed level on ACTION5; preceding ACTION6 selections and movement actions changed setup state but did not advance from level 4 to level 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supplied completed level-4 trajectories show historically sufficient multi-object layout families before ACTION5, including the physical winner's raised-short-bar/left-long-bar/raised-L/upper-left setup and another agent's different full-route candidate from reset. These are sufficiency observations, not proof of a unique necessary geometry.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4 sibling traces established that the 12-wide bar cannot always be used as a low side-cup splitter: in several tested lanes it stopped around y29 or at horizontal bounds while further ACTION2/ACTION3 inputs consumed timer or made no object movement.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level 4 failed siblings found a repeatable side-cup-filling family using the purple L with a low/short side relation, but that family often still failed when extra ceiling/wall/top spill occurred after or before all cups turned maroon.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4 sibling traces showed that a vertical stream adjacent to the left side cup, including x11-13-style outside lanes, can leave the side cup yellow; a true mouth-entry relation is needed for side-cup filling.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The top or bottom green/color-14 timer depletion itself is the level-completion objective.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected: timer/resource depletion appears on many unfinished movement, selection, and ACTION5 actions; over-depletion or hazardous states can produce GAME_OVER/reset rather than completion, including on level 4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pressing ACTION5 at any movable-object position completes the current level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected across levels: every analyzed level has repeated ACTION5 failures from initial, partial, long-bar-only, all-cup-maroon, or near-solve layouts before successful final ACTION5 transitions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 merely advances time or has no effect.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected across levels 0-4: ACTION5 produces visible fluid/animation, cup recoloring, rollback, control/selection aftereffects in some states, GAME_OVER in some states, and level transitions in winning states. Failed final static frames that roll back do not imply no transient or persistent effect occurred."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Transiently turning all cup structures maroon is sufficient for completion.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected for levels 1-4: each of these levels has failed ACTION5 animations where all cups, or all reported target cup regions for that level, turned maroon or reached all-cup/yellow-zero summaries but the analyzed level did not advance. For level 4, all-four-cups-maroon failures repeatedly coincided with extra ceiling, wall, or non-mouth spill."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical checkpoints for levels 2, 3, or 4 should be represented by a sibling's later or cleaner route instead of the deterministic physical winner.",
+      "observed_levels": [
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Rejected by deterministic winner metadata and winner reports. Physical lineage consists of one trajectory each for level 2, level 3, and level 4. Sibling successes are knowledge evidence only."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the 12-wide bar can simply be lowered anywhere needed to serve as the side-cup splitter.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Rejected for tested lanes: several trajectories show the 12-wide bar blocked around high/left or y29 lanes, with repeated ACTION2/ACTION3 attempts causing no object movement or only timer changes. Other low-side routes therefore cannot assume arbitrary 12-wide descent."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, a stream merely adjacent to the side C-cup mouth is enough to fill the side cup.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Rejected: multiple traces show magenta lanes beside or near the side cup while the side cup remained yellow/unfilled. Side-cup filling required a relation that routed fluid through the cup's right-facing interior mouth."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "One agent's route should be counted as an independent successful level-4 sibling based only on its failed-batch narrative.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Rejected for current cumulative counts: deterministic trajectory_outcomes marks one agent completed_level=false and failure/quota_exhausted, even though the failed-batch report contains an apparent transition. That transition lead is preserved as mixed/quarantined but not counted as successful support."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 4 initial/reset layout plus immediate ACTION5 solves the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Rejected: immediate or unarranged level-4 ACTION5 attempts in the physical winner, successful sibling, and failed siblings produced upward pour animations, partial cup filling, spill, rollback, or no level transition, and stayed on level 4."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact geometric predicate distinguishes successful right-shifted ACTION5 placements from failed x20-40-style placements?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact fluid/cup geometry distinguishes successful ACTION5 transitions from failed all-cup-maroon or yellow-zero animations?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, which exact geometric relation among sources, platforms, cup mouths, and top/bottom bands is required for ACTION5 completion, and which adjustments in the physical winner were necessary versus merely historical?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, is the actual completion predicate four clean 3-wide streams entering the four cup mouths with no extra spill, or is that only a correlated visible pattern of successful arrangements?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, were both right-side 12-wide platform relocations required in the physical winner, or were they one historically sufficient way to avoid spill?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should one agent's apparent level-4 transition be interpreted given deterministic trajectory_outcomes marks that trajectory completed_level=false? It is preserved as a mixed/quarantined trace lead, not counted as a successful sibling in this report.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact timer/action threshold causes level-4 high-action ACTION5 attempts to produce GAME_OVER/no-pour, and how independent is that GAME_OVER branch from the tested geometry?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule governs level-4 active-selection state after failed ACTION5 pours? Several traces show selected pieces changing after rollback, but the full preconditions are not isolated.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact transient fluid pattern occurred during one successful sibling's final ACTION5, and how did it avoid the top/left spill seen in nearby failed all-cup layouts?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is absence of ceiling/off-white-barrier or wall spill a formal level-4 completion requirement, or only a correlated visible feature of successful geometries?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the raised 9-wide short-bar/right-side splitter used by the physical winner specifically required, or could other geometries produce the same middle/right top-cup routing without outside spill?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact transient fluid pattern occurred during the physical winner's final ACTION5 animation? The transition is verified, but the supplied trace summary did not include detailed winning animation frames.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 on level 0 produces visible flow/animation and has a placement-sensitive result: non-winning positions animate and roll back while consuming timer, whereas right-shifted rectangle placements completed the level in successful trajectories.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 has a visible layout/timer state: reset/entry frames show the top color-14 row, source/cap objects, a movable color-9 horizontal rectangle, lower color-11 U-like structures, and a bottom band. Accepted non-reset actions shorten the color-14 row; over-depletion can produce GAME_OVER, and RESET restores the initial layout.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-0 movable color-9 rectangle has grid-aligned position state. ACTION1/ACTION2 move it vertically by 4 cells when unblocked, and ACTION3/ACTION4 move it horizontally by 4 cells when unblocked. The winner exercised both axes and completed after a final rightward placement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, ACTION5 initiates upward magenta pour animations. Successful supplied trajectories completed on ACTION5 after suitable baffle placement, but long-bar-only attempts and transient all-cup/yellow-zero animations were insufficient in several layouts. Some non-winning ACTION5 states also caused persistent active-color/control swaps.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has red/blue movable baffles/platforms, yellow cup-like targets, a lower magenta source, and a bottom green/color-14 strip. ACTION6 selects red baffles by turning them blue and reverting the previous active object; directional actions move the selected object by visible grid steps; the bottom strip changes during non-reset actions and reset restores it.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Every supplied successful level-2 trajectory completed on ACTION5 after a suitable multi-platform layout. Immediate ACTION5 and many partially adjusted layouts failed, and transiently making all three cup regions maroon/color-13 was not sufficient for completion in several layouts.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 reset/entry frames show three top yellow cup-like structures, three lower magenta source stacks, multiple horizontal platforms with one active blue platform and inactive red platforms, plus a bottom color-14 row. ACTION6 selects red platforms, directional actions move the selected platform by grid steps, the bottom row behaves as a timer/resource, and ACTION5 creates upward multi-source fluid animations with rollback or GAME_OVER in failed states.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 on level 3 creates downward magenta pour animations from the top source. Horizontal platforms act as splitters; cups can turn maroon; non-winning pours roll back or sometimes produce GAME_OVER. Every supplied successful level-3 trajectory completed on ACTION5 after a suitable multi-platform layout, while initial, one-platform, all-cup-maroon, and other near-solve layouts failed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 has a top color-14/green progress row, a top magenta source, four bottom cups, two upper 15-wide platforms, a red/black/red compound middle platform, and two lower-right 12-wide platforms. ACTION6 selects red platforms or the compound object, directional actions move selected objects by 3-cell steps, and the compound object moves as a single group with its dark divider.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 right-side 12-wide platform positions and all-cup maroon/spill states are meaningful routing frontiers. Several sibling pours show those platforms intercepting intended lanes or all four cups becoming maroon with extra spill while the level remained 3; successful routes treated the right-side platforms differently, so one unique placement is not proven necessary.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Every metadata-successful level-4 route supplied here completed on ACTION5 after a multi-object placement, while immediate ACTION5 and many partially adjusted or near-solve layouts failed through rollback or GAME_OVER. Completion is therefore tied to ACTION5 from a suitable configuration, not ACTION5 alone, movement alone, selection alone, or timer depletion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 on level 4 starts upward magenta-fluid animations from the two bottom sources. During failed pours, cups may transiently turn maroon and streams may spill, but the main board often returns to a NOT_FINISHED static layout; failed pours can still change timer/progress and sometimes active-selection color state. Some hazardous or late ACTION5 attempts produce immediate GAME_OVER/no-pour.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "On level 4, transiently turning all four cups maroon is not by itself sufficient for completion. The winner and siblings show all-cups-maroon or near all-fill failed pours that still remained on level 4, usually with extra ceiling, wall, or non-mouth streams. Absence of extra spill is strongly correlated with success but remains a mixed/unproven formal predicate because exact winning animation frames were incomplete.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 has a visible bottom-row green/color-14 progress or timer state. Non-reset actions commonly change green cells to black/empty; high-action or hazardous ACTION5 attempts can produce GAME_OVER/no-pour; RESET or auto-reset restores the initial object layout and full bottom row while remaining on level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 entry/reset layout repeatedly shows four yellow receptacles: three downward-opening top cups and one left side-facing C-cup; two bottom magenta sources on black bases; three horizontal movable bars of different lengths; a long initially blue/selected lower-right bar; and a purple L-shaped movable piece.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 horizontal bars and placed pieces act as fluid splitters: an upward 3-wide source stream striking a horizontal bar can spread and create 3-wide vertical output streams near the bar's outside edges. Moving bars among the source lanes changes which top cups, side cup, or spill lanes receive fluid.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Selected level-4 movable pieces have visible 3-cell-grid position state. ACTION3 moves left, ACTION4 moves right, ACTION1 moves up, and ACTION2 moves down when the destination is allowed; blocked moves can leave object positions unchanged while consuming timer/progress.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 uses movable-object color as active/control state. ACTION6 on a selectable bar or the purple L changes the clicked movable to active blue while the previously active object reverts to inactive color; selection itself does not complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The left side-facing cup is not filled by fluid merely running beside its outside wall. Repeated traces show adjacent vertical streams at the side-cup lane leaving the cup yellow, while particular L-shaped/low-splitter relations can turn the side cup maroon by routing fluid through its right-facing mouth. The winner exercised L selection and repositioning; exact necessity of the winner's side-route placement remains unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two distinct metadata-successful level-4 trajectories supply historical sufficiency evidence for multi-piece layouts before ACTION5. The physical winner completed after a reset-like final route using a raised/right-shifted short bar, left-shifted long lower bar, raised/right-shifted L, and slightly left-shifted upper bar. A sibling completed after a fresh/reset full-route candidate moving the 12-wide, 15-wide, 9-wide, and L into a different reported arrangement. These are sufficiency observations, not a proof of a unique required geometry.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

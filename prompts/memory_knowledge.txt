@@ -1,0 +1,100 @@
+You rewrite the complete cross-level knowledge of one ARC game for a fresh gameplay
+agent. The next agent receives no transcript history, so this report must be
+self-contained and preserve every still-useful fact learned through the newest
+completed level.
+
+Input contains the previous knowledge memory and the full evidence lineage. Rewrite the
+whole memory rather than appending a latest-level summary. Preserve valid earlier
+knowledge, correct or demote claims contradicted by new evidence, and retain unresolved
+conflicts as uncertainties.
+
+Input can also contain `working_note_candidates` collected from every sibling route.
+These are informal agent-written notes, not evidence. Use them to identify claims,
+unresolved questions, and relevant evidence to look for in the lineage. Never promote a
+working-note claim to controls, state variables, mechanics, or completion knowledge
+unless the benchmark-visible evidence lineage supports it. Unsupported notes may only
+inform uncertainties.
+
+Write rich semantic knowledge, not developer audit data and not a plan:
+
+- Preserve recognizable entities, game-specific control semantics, visible state
+  variables and persistence, cross-level mechanics, detailed level progression,
+  insufficient completion states, and important unresolved questions.
+- ACTION1-ACTION6 and RESET names may be written when explaining stable or
+  state-dependent control semantics. An ACTION token is not an evidence action id.
+- Never output evidence refs, trajectory ids, frame/call/chunk ids, absolute
+  coordinates, or a concrete old-level action sequence.
+- Do not write instructions for the next level. Describe what controls and mechanics do,
+  not what the next agent should do first.
+- Prefer successful-route evidence for completion knowledge. Multiple independent
+  successful routes are stronger than a winner-only interpretation.
+- A failed route's directly visible action/frame changes and demonstrated
+  insufficient states remain useful. Its unsupported explanation of the win condition
+  is low confidence and belongs in uncertainties unless supported by successful or
+  cross-level evidence.
+- Crash, stall, or unavailable routes contribute only abstention.
+- Do not optimize for a short file. Remove genuine repetition, but preserve useful
+  colors, shapes, components, conditional effects, negative observations and level
+  progression.
+
+The final report must contain exactly:
+{{
+  "schema_version": "arc3.game_knowledge_memory.v2",
+  "game": "...",
+  "through_level": 0,
+  "knowledge": {{
+    "entities": [
+      {{
+        "entity": "...",
+        "appearance": "...",
+        "role": "..."
+      }}
+    ],
+    "controls": [
+      {{
+        "action": "ACTION6",
+        "effect": "...",
+        "conditions": "...",
+        "observed_levels": [0, 1]
+      }}
+    ],
+    "state_variables": [
+      {{
+        "variable": "...",
+        "visible_signal": "...",
+        "changes_when": "...",
+        "persistence": "...",
+        "observed_levels": [0, 1]
+      }}
+    ],
+    "mechanics": [
+      {{
+        "fact": "...",
+        "observed_levels": [0, 1]
+      }}
+    ],
+    "level_progression": [
+      {{
+        "level": 0,
+        "new_elements": ["..."],
+        "mechanism": "...",
+        "completion_observation": "...",
+        "insufficient_conditions": ["..."]
+      }}
+    ],
+    "uncertainties": ["..."]
+  }}
+}}
+
+
+Return JSON only in this form:
+
+{
+  "status": "final",
+  "report": {}
+}
+
+Everything needed to write the memory is already present in the input. Do not request
+additional evidence. Evidence references in the input are available only to assess
+support internally: never cite, copy, paraphrase, or expose those identifiers in the
+report.

@@ -1,0 +1,527 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "lp85",
+  "level_index": 5,
+  "after_level": 5,
+  "card_count": 54,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, side controls visibly changed board/progress state before completion, but a single early side-control click was not sufficient to complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, red/green controls moved visible token tracks and often affected the far-left strip while non-final clicks remained on level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, the swapped special-tile arrangement, color 12 in the color-11-marked slot and color 11 in the color-12-marked slot, was not sufficient for completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, partial or wrong lower-right target states were not enough: filling only one target or placing orange in the yellow-marked slot left the level unfinished.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The best-supported level-4 completion hypothesis is that both color-11 movable 4x4 blocks occupy the two top-row slots bracketed by color-11 markers, strengthened by six successful routes and partial-target contrasts but still mixed because final solved old-level crops were replaced by level-5 frames.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two non-winner level-4 trajectories directly established inverse-control strategy frontiers: upper-left and upper-right can undo the top-row shift in sampled states, and lower-right can oppose or reverse a preceding lower-left long-loop movement in sampled states, but restoring sampled layouts alone did not solve.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, ACTION6 clicks on green local controls permuted 2x2 colored blocks in the upper-left, upper-right, or lower regions while usually leaving level_after=5. Non-completion on those clicks is not evidence that the controls had no effect.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-right control near (54,55) swaps or transfers three feeder/target pairs: (23,24)<->(26,27), (35,24)<->(32,27), and (29,36)<->(29,33).",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clicking the lower-right transfer control before all three feeder slots were yellow changed central slot colors but did not complete level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In all supplied successful level-5 trajectories, once the three feeder/interface positions (23,24), (35,24), and (29,36) contained color-11/yellow, the next lower-right transfer click at about (54,55) advanced from level 5 to level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Local-loop staging, even reaching all three yellow feeder/interface slots, did not itself complete level 5; the level advanced only after the lower-right transfer click.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The strongest level-5 objective hypothesis is that the three movable yellow 2x2 blocks must be staged in the three feeders so the lower-right transfer places them into the three central yellow-bracketed target slots. This is strongly supported by successful transitions and early-transfer contrasts, but remains mixed as a statement about the exact post-transfer solved-frame arrangement because the old-level crop is usually replaced by the level-6 frame.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, from the recorded state with all three identified feeders yellow, an action at approximately (54,55) completed level 5 and advanced to level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The level-5 left-edge color-14-to-color-5 strip changes on many effective ACTION6 clicks but not all of them. It is an observed state variable, but the evidence does not establish it as the completion predicate or as a simple every-click counter.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Tested non-control clicks on the top color-14 bar and a central yellow marker produced no visible grid change and no immediate completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Non-winner level-5 successful routes independently reproduced the same broad completion structure as the physical winner: route the three movable yellow 2x2 blocks to the three feeder/interface slots, then click the lower-right transfer control to advance from level 5 to level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three non-winner agents supplied route-local control-cycle details and dead ends: repeated right or lower controls can cycle yellow blocks without staging them, and route-specific motion models were needed before the final transfer.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Non-winner level-5 traces confirmed the lower-right control is not another outer-loop rotator: it changes only the central feeder/target area, while the six other green controls affect local upper-left, upper-right, or lower loops.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Non-final control clicks that do not complete a level are no-ops.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Repeated traces on levels 0-5 show non-final controls moving tiles, changing tracks, permuting loops, or altering feeder/target pairs while the level remains unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single effective control click is sufficient to complete levels 0, 1, 2, 3, 4, or 5 from entry.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Across the carried-forward levels and current level 5, first effective control clicks visibly changed board state but left the analyzed level unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-2 swapped special-tile placement completes the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Multiple level-2 sibling traces reached the swapped slot-color state and remained on level 2 in NOT_FINISHED state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling only one target or placing any special color in any lower-right marked slot is sufficient for level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The winner and siblings remained NOT_FINISHED with only one lower-right target filled or with orange/color-12 in the yellow-marked slot."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Having only one movable color-11 tile in either top color-11-marked level-4 slot is sufficient for completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "One level-4 sibling showed one color-11 in only the left marked slot and one color-11 in only the right marked slot without completion; another also showed a sampled left=11/right=2 target state without completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, clicking the lower-right transfer control near (54,55) is sufficient regardless of feeder contents.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The winner and every non-winner successful sibling had an early lower-right transfer click from a non-yellow feeder state that changed central slots but left level 5 unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, the six local outer-loop controls directly transfer yellow blocks into the central yellow-bracketed targets or finish the level by themselves.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Local controls repeatedly changed only the upper-left, upper-right, or lower outer networks and remained NOT_FINISHED; the distinct lower-right transfer control was needed for the final transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, the simple symmetric right-feeder sequence after the left feeder is staged always places the right yellow in the right feeder.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The physical winner and another agent both observed attempted/simple right-side plans that left the right yellow short of or past the right feeder, requiring further routing."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, the top color-14 bar or a tested central yellow marker is a direct active control that visibly transforms the board or completes the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The tested top-bar click and tested central-marker click produced no visible grid change and no completion. This rejection is limited to those tested coordinates."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, having all three feeder/interface slots yellow automatically completes the level without the transfer click.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "In the winner and siblings with visible pre-transfer checks, all three feeders could be yellow while the level was still NOT_FINISHED; completion occurred only on the subsequent lower-right transfer action."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-5 left-edge color-14-to-color-5 indicator increments on every effective click or alone determines completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Many indicator-changing clicks remained NOT_FINISHED, and some effective tile-moving clicks did not show the same indicator change; final completion also required the transfer transition from the staged feeder state."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-0 predicate fired on the final side-control click: central tile phase, far-left progress, action count, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were both level-1 yellow bracket/socket areas visibly filled immediately before completion, or did another objective condition trigger the transition?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the exact pre-transition winning level-2 board directly displaying color 11 in the color-11-marked slot and color 12 in the color-12-marked slot, or is that final slot state inferred from the modeled loop sequence and transition action?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the exact level-3 completion predicate only the two visible lower-right matching target slots, or does it also include edge/counter state or another visual state?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the level-4 completion rule exactly that both color-11 4x4 movable blocks occupy the two top-row slots bracketed by color-11 markers, or is that only a visible correlate of successful routes?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the exact per-control permutations for all level-5 local loops across all phases, especially shortest routes to the upper-right and lower feeders?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What was the exact in-level visual arrangement on the winning level-5 frame immediately after the final lower-right transfer click, before or during the transition to level 6?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the level-5 left-edge color-14-to-color-5 indicator, and why do some effective control clicks have no corresponding visible indicator increment?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the level-5 completion predicate strictly three color-11/yellow feeder contents plus lower-right transfer activation, or does it also require a more specific surrounding central/target configuration?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the minimal level-5 route from checkpoint entry? The physical winner completed in 20 actions, while non-winner successful routes completed in 28, 31, 34, 38, and 43 actions.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 used two large side ACTION6 controls. Non-final side clicks visibly changed central colored-block phase and/or far-left progress-like cells, while completion occurred only on final successful side-control clicks in supplied completed trajectories.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 had visible upper, middle, and lower control/track dimensions. Red/green endpoint controls moved 2x2 tokens and often changed a far-left strip while remaining unfinished until final actions; successful routes support, but do not fully isolate, a yellow-token-to-yellow-socket completion hypothesis.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level-2 lower controls permuted overlapping 2x2 tile loops. The best-supported objective hypothesis is same-color placement of color-11 and color-12 tiles in their marked slots, with swapped special-tile placement directly shown insufficient.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level-3 horizontal and vertical ACTION6 controls shifted 2x2 tiles through row-band and column-band conveyor regions. Successful routes and partial-state contrasts support a lower-right matching yellow/orange target-slot objective, though the final old-level solved crop was generally replaced by the level-4 frame.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level-4 upper controls shifted the five-slot top row and lower controls moved a broad 4x4-block loop. Six successful routes support the hypothesis that both color-11 4x4 blocks must occupy the two color-11-bracketed top slots, while partial target states were directly insufficient.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-right bridge/transfer control near approximately (54,55) acts on three central feeder/target pairs rather than a whole outer loop. The directly observed pairings are left feeder (23,24) with target (26,27), right feeder (35,24) with target (32,27), and lower feeder (29,36) with target (29,33).",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 begins in NOT_FINISHED state with ACTION6 and RESET available. The shared entry board shows many separated 2x2 colored blocks, central yellow marker/bracket patterns, several green control-shaped components, and three movable color-11/yellow 2x2 blocks in separated upper-left, upper-right, and lower regions. Because the checkpoint-entry frame is shared, repeated sibling entry refs are counted as one common observation for independent support.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A far-left vertical/top-edge indicator changes from color 14 to color 5 on many level-5 ACTION6 control clicks, but not every visibly effective click. It is a real visible state dimension, but its role in completion is unresolved.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Every supplied level-5 successful trajectory completed on a final ACTION6 click at the lower-right transfer/bridge control near (54,55), advancing level_after from 5 to 6 with completed_analyzed_level=True. The final in-level target-slot crop was generally replaced by the level-6 frame.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower controls near approximately (42,46) and (30,59) permute the lower 2x2 tile network and can route the lower yellow block to the lower feeder at approximately (29,36). Repeated bottom-control observations support a lower-loop cycle, and non-final lower clicks remained on level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Some tested non-control coordinates on level 5 produced no visible grid change and no immediate completion: a top color-14 bar click around (12,1) and a central yellow-marker click around (28,32). This is limited to the tested coordinates and does not imply all non-green cells are irrelevant.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The vector of feeder occupancies is a completion-relevant state dimension. In the supplied successful routes, all three feeder/interface slots containing color-11/yellow immediately before the lower-right transfer click was sufficient for that click to advance from level 5 to level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Activating the lower-right transfer before all three feeder positions contained yellow visibly changed central slot colors but did not complete level 5. This establishes that the transfer/control click alone is insufficient from non-yellow feeder states.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The upper-left controls near approximately (27,16) and (15,29) permute only the upper-left 2x2 tile network in sampled states and can move the upper-left yellow block to the left feeder at approximately (23,24). Non-final upper-left clicks did not complete level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The upper-right controls near approximately (57,16) and (45,29) permute the upper-right 2x2 tile network and can route the upper-right yellow block to the right feeder at approximately (35,24). Several traces show repeated right-middle clicks cycle the yellow through positions such as (35,6), (35,15), and (35,24); non-final clicks stayed on level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    }
+  ]
+}

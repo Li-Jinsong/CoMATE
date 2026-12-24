@@ -1,0 +1,466 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "s5i5",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 49,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row y=63 color-3-to-color-4 progression may be a progress gate, an action counter, or a side effect of ACTION6; the winner trace shows it repeatedly, but does not establish whether it is required for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Solving level 0 advanced the analyzed level to level 1, but did not finish the overall game; after the transition, the state was NOT_FINISHED with ACTION6 and RESET still available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 starts from a NOT_FINISHED entry state with ACTION6 and RESET available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical level-0 completion condition was satisfied on the final observed x24,y44 ACTION6 click, not on the earlier observed x24,y44 clicks in the final batch.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Extending the top horizontal color-14 bar rightward alone was insufficient to complete level 0 in one trajectory: after six repeated x45,y21 clicks, the level was still level 0 and NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The five failed level-0 sibling trajectories supplied no ACTION6 before/after mechanic evidence: each visible segment stopped after RESET/initial inspection or errored delegated exploration, so they are coverage abstentions for click effects and win-condition inference.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "An ineffective control click does not mean the control has no mechanic: the same color controls can move the arm in one configuration and no-op or change only the bottom marker in another configuration because of segment bounds or collision constraints.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The four bottom color panels operate the colored articulated arm: effective right-half clicks extend or shift color-specific segments and move the distal maroon endpoint, while effective left-half clicks retract or reverse previously extended segments.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row 3\u21924 marker is visible feedback for some clicks, including some no-arm-motion clicks, but it is not established as the completion trigger because many marker changes occurred while level 1 remained NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct ACTION6 clicks on tested playfield colored pieces, the movable endpoint, or the fixed maroon cross were not sufficient to move the main arm or complete level 1 in the tested states; bottom-panel controls were required for the main transformations observed in successful routes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 successful transitions support the relational completion model that the movable maroon endpoint must be routed into the fixed maroon cross/target area: successful routes aligned the endpoint near x\u224852 above the fixed cross and then used green-right descent until the level advanced to 2. The exact cell-to-cell overlap or center test remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 starts from a NOT_FINISHED checkpoint state with ACTION6 and RESET available, a colored articulated cluster, a distinct fixed maroon cross, a large purple structure, and four bottom color controls.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Green-right clicks did not automatically complete level 1: earlier green-right clicks only moved or extended green segments and left the level NOT_FINISHED; completion occurred only after the route had aligned the endpoint above/near the target and a final green-right descent click advanced level_before=1 to level_after=2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The simple lower/direct route of moving right into or below the purple vertical wall was insufficient in non-winner successful trajectories: the endpoint/arm reached around x\u224840 near the wall, but further rightward moves no-oped or changed only a status cell and the level stayed NOT_FINISHED until the routes recovered and used an upper-gap path.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The purple structure is supported as a static collision constraint for the colored arm body, not merely for the maroon endpoint: sibling traces blocked horizontal movement when an attached green/yellow segment would intersect the purple wall, even when the endpoint itself was at a seemingly lower or adjacent position.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "RESET was not required for any observed successful level-1 completion route; after level-1 entry, the successful transitions came from ACTION6 coordinate clicks.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A supported level-1 completion route family routes the movable endpoint around the purple structure through the upper gap: compact or retract the distal assembly as needed, move the assembly right with orange/yellow controls, raise it with light-blue/cyan controls to the high passage, cross right with yellow, then descend with green to the fixed maroon cross area. The physical winner used its own exact prefix and completed on the final green-right click; sibling routes reproduced the same general top-gap relation with different exploratory prefixes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Non-winner successful level-1 trajectories independently reproduced the same broad completion relation as the physical winner: route the movable maroon endpoint through/around the purple structure using bottom color controls, align it above the fixed maroon cross area, and finish with green-right descent to level_after=2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling traces established a rejected frontier for the lower/direct route: moving the endpoint or long green/yellow arm beside or below the purple wall did not solve and often left later rightward, orange, yellow, or light-blue attempts blocked until the route was recovered and redirected through the upper gap.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling routes gave independent support for route-preparation mechanics not isolated by the winner report alone: yellow-left and green-left retracted distal segments, orange-right could move or ratchet the upstream/proximal chain after retraction, and these reversals enabled recovery from blocked wall-adjacent states without RESET.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful siblings distinguished bottom-row status changes from puzzle-arm movement: several blocked or direct-click attempts changed only the bottom row while the main arm stayed fixed and the level remained NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any ACTION6 click at x24,y44 completes level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Earlier x24,y44 clicks, including the first four clicks of the final batch, visibly continued the downward left-bar behavior while level 0 remained NOT_FINISHED; only the fifth final-batch x24,y44 click completed the analyzed level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Extending the top horizontal color-14 bar rightward is by itself sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the physical winner trajectory, six repeated x45,y21 clicks extended the top bar rightward, but the trace was still level 0 and NOT_FINISHED afterward. This rejects the simple top-bar-only sufficiency model while leaving open whether the top bar is part of a combined condition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking the colored playfield object or movable endpoint is the level-1 solution.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Direct clicks on the colored object/endpoint in tested states did not move the main arm or complete the level; some only changed a bottom-row marker. Bottom-panel control sequences were needed for all successful transitions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A green-right click anywhere in the route is sufficient to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Green-right clicks repeatedly extended or moved the green segment without completion earlier in the route and during final descents; only the context-specific final green-right after target-side alignment advanced level_before=1 to level_after=2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The lower/direct route around the purple wall is sufficient once the endpoint is below or beside the wall.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Five non-winner successful trajectories reached wall-adjacent or lower states where further yellow/right/orange/light-blue controls no-oped or changed only status cells and did not complete the level. Those routes recovered and completed only after redirecting through the upper gap."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row 3\u21924 marker alone is the level-1 completion trigger.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Many bottom-row marker changes occurred on direct clicks, no-arm-motion clicks, or non-final control clicks while level 1 remained NOT_FINISHED. Completion required the route state reached before the final green-right descent, not merely an observed marker change."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The purple obstacle blocks only the maroon endpoint, not the colored arm body.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Sibling traces showed blocked rightward movement even when the endpoint was below or adjacent to the wall, consistent with the attached green/yellow arm segment colliding with the purple structure."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking the fixed maroon cross completes level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner's direct fixed-cross click and a sibling's cross click produced no level transition in the tested states; successful completions instead came from routing the movable endpoint with bottom-panel controls."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, were both the top/right color-14 extension and the left/down color-11 extension required, or was one of them incidental to a different completion gate?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact visible alignment or threshold distinguished the pre-click state from the post-click state, given that the first four final x24,y44 clicks did not complete level 0 but the fifth did?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact cell-to-cell relation triggered completion: did the movable maroon endpoint occupy the hollow center of the fixed maroon cross, contact its arms, or satisfy another target-area predicate?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what precise rule determines which controls are blocked, at a limit, or status-only in a given configuration, especially for blue/light-blue and yellow/orange around the purple wall?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what is the exact gameplay role of the bottom-row 3\u21924 marker, which changed on some direct/no-arm-motion clicks and on several control uses but was not itself sufficient for completion?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what is the full route topology imposed by the purple structure: which apparent gaps are passable for the compact wrist, and which fail because the whole colored arm body would collide?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, which parts of each successful route prefix were necessary versus exploratory, reversible, or merely a recovery path from a blocked state?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 clicks in the level-0 winner route repeatedly changed cells on bottom row y=63 from color 3 to color 4. This visible bottom-row progression did not itself imply immediate completion before the final transition, and its necessity remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "At the shared level-0 entry/checkpoint frame after RESET, the analyzed level was NOT_FINISHED and the visible available actions were ACTION6 and RESET. Repeated sibling entry frames are treated as one shared checkpoint-entry observation rather than independent mechanic tests.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The starting level-0 frame was a 64x64 grid dominated by color 5 with separated colored structures: upper color-14/13 marks, an upper-right framed panel with color-14 glyphs, a left/lower color-11 structure with color-13 marks, sparse color-13 marks, and a full bottom row of color 3.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The left vertical color-11 bar and its color-13 marker changed under ACTION6 clicks at x24,y38 and x24,y44. Repeated x24,y44 clicks extended/restored the bar downward; the first four final-batch x24,y44 clicks did not complete the level, while the fifth final x24,y44 click did.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The top horizontal color-14 bar and its color-13 marker changed under ACTION6 clicks at x39,y21 and x45,y21. Repeated x45,y21 clicks extended the bar rightward while the level remained unfinished, so top-bar extension alone was insufficient in the observed winner route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Four bottom panels exposed color-coded left/right control zones: orange near x\u22486/13, light-blue near x\u224821/28, yellow near x\u224836/43, and green near x\u224851/58 at y\u224857. ACTION6 clicks on these zones, rather than direct playfield clicks, produced the main colored-arm transformations.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Several ACTION6 clicks changed bottom-row/status cells from color 3 to color 4, sometimes alongside arm movement and sometimes without moving the main cluster. Many such changes occurred while level 1 remained NOT_FINISHED, so the marker is not established as the completion trigger.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When allowed by the current configuration, right-side color controls moved the distal colored arm and maroon endpoint by 3-cell increments: orange and yellow controls produced horizontal rightward effects in tested states, light-blue/cyan controls raised the distal assembly, and green-right lowered/extended the green distal segment. Left-side controls acted as reversals/retractions when the corresponding segment was extended.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 remained NOT_FINISHED through many non-final control movements and blocked/status-only clicks. Completion occurred after the endpoint had been routed to the target side and final green-right descent reached the target area; the physical winner transitioned level_before=1 to level_after=2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Control effects depended on configuration. Some clicks at a segment bound or blocked posture produced no main-board movement, and some changed only the bottom-row indicator. This is distinct from proving the interaction had no effect; frame deltas separate no main-arm movement from status-row changes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "At level-1 entry the state was NOT_FINISHED with ACTION6 and RESET available. The shared visible scene contained a lower-left multicolored cluster/arm, a distinct fixed maroon cross near x\u224852,y\u224831, a large purple structure spanning the upper/right field, four bottom color control panels, and a gray/status bottom row.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The movable maroon cell/head was distinct from the fixed maroon cross target. The fixed cross remained around cells such as (52,30),(51,31),(53,31),(52,32), while a separate single maroon endpoint moved with the colored arm controls.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The large purple structure stayed visually static and constrained colored-arm movement. Non-winner successful trajectories show that direct lower or wall-adjacent horizontal movement stalled when the colored arm/body would collide with the purple vertical wall, even when the endpoint itself was below or near the wall.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

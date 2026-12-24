@@ -1,0 +1,233 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "m0r0",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 24,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 produced no visible grid change and no immediate completion in the two observed winner-trajectory states where it was exercised.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "Isolated border-marker cells changed from color 5 to 0 during exploration before success, but the supplied evidence does not isolate whether these cells were required for completion or were incidental visual/action markers.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The colored 11 and 12 lobes remained visually stable during ordinary same-level movement before the final transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In one trajectory, ACTION4 from the top central corridor state after the blue blocks had reached the region (29,9)-(39,14) was sufficient to advance analyzed level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Movement actions were constrained by visible corridor geometry: blocked or partially blocked actions could produce no movement or one-block-only movement rather than moving both blocks together.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the observed level-0 corridor states, ACTION1 moved the blue blocks upward when open, ACTION2 moved them downward in the observed reversal, ACTION3 moved them horizontally away from the central divider, and ACTION4 moved them toward the central divider when movement was available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower inward pocket was not an immediate completion condition in the tested state: repeated ACTION4 there produced no visible grid change and did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed sibling reset frames reported the available action set as ACTION1 through ACTION6 plus RESET, but because these sibling routes did not exercise the non-reset actions, they do not independently confirm the action effects learned from the winner.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The failed sibling traces only add reset/initial-state coverage, not independent post-reset mechanic tests: after RESET they remained at level 0 NOT_FINISHED, and the visible failed segments submitted no ACTION1-ACTION6 gameplay actions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All movement commands always move both blue blocks together.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Winner frames show obstruction/asymmetric movement where only one block moved, creating desynchronized combined extents."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The lower central/inward pocket is itself the winning goal for level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the winner trace, repeated ACTION4 from the tested lower inward-pocket state produced no visible grid change and did not complete the level; completion occurred later from an upper central corridor state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The failed sibling routes show that ACTION1-ACTION6 are ineffective or that their action mechanics are wrong.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The failed sibling traces submitted no non-reset gameplay actions after initialization, so their failures provide coverage abstentions rather than evidence about ACTION1-ACTION6 effects."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 visibly moves the blue blocks or visibly changes the grid in the observed states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "ACTION5 was observed twice in the winner trajectory and produced no visible grid change or immediate completion in those frames."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the completion condition tied only to the top central blue-block relation plus ACTION4, or also to the particular desynchronized path used to reach that relation?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact same-level arrangement would have been shown after the final ACTION4 if the frame had not immediately advanced to the next level?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were accumulated isolated border 0 cells required for completion, or were they merely visual/action markers unrelated to the objective?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the immediately preceding ACTION5 necessary through a hidden effect, or was it irrelevant because it produced no visible change and no immediate completion?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What additional independent mechanic evidence would sibling routes have supplied if they had executed post-reset actions? The provided failed siblings abstain from ACTION1-ACTION6 mechanics because they contain no such actions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION5 was exercised in at least two states and produced no visible grid change or immediate completion in those observed frames.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Two movable color-10 objects behave as 5x5 blocks. Their visible positions changed in 5-cell steps during ordinary movement while the color-10 count stayed constant.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Isolated border cells changed from color 5 to color 0 during exploration and persisted as a stateful visual feature before final success.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "During ordinary pre-completion movement, the color-11 and color-12 lobes did not visibly change; observed same-level changes were limited to blue/black 5-cell patches plus occasional isolated border 5-to-0 pixels.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Movement can become asymmetric under obstruction: some actions moved only one of the two blue blocks, producing desynchronized combined extents.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The winning route moved the blue blocks from the lower area into an upper central corridor relation; immediately before the final completion action, the visible blue block was at (29,9)-(39,14) and the level was still NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

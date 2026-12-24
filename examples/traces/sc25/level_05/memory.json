@@ -1,0 +1,725 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sc25",
+  "level_index": 5,
+  "after_level": 4,
+  "card_count": 76,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the verified physical-winner completion transition, ACTION3 from the step-19 NOT_FINISHED state with the small post-panel-transformation pawn near/adjacent to the fixed upper block advanced level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Both completed level-0 trajectories resolved the lower-right board into the transformed/small-pawn state and then completed only after additional ACTION3 movement of the upper pawn.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All six completed level-1 trajectories selected the three corresponding lower-right panel targets with ACTION6, reached the panel-cleared/relocated-block state, then applied two ACTION1 actions; the first ACTION1 was nonfinal and the second completed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the verified physical-winner completion transition for level 1, after three ACTION6 clicks on lower-right panel targets and one nonfinal ACTION1, the second consecutive ACTION1 advanced level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All six completed level-2 trajectories ultimately used the vertical middle-column answer-panel mechanic in a successful staged relation, opened the lower obstruction route, navigated the active mover toward the lower-left blue/cyan receiver/structure, and completed on a final ACTION3 from that lower-area approach state.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-2 vertical answer-panel completion effect is position- or relation-dependent: initial or some lower-stopper completions left obstructions unchanged, while successful staged relations cleared the lower/right obstruction state.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the verified physical-winner completion transition for level 2, after RESET restored the board, the winner moved right twice, completed the vertical answer-panel sequence, moved left four times, moved down four times into the lower area, and then ACTION3 advanced level 2 to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In nonwinner level-2 routes, ACTION6 on the lower-left magenta clue panel can rearm the already-cleared right answer panel by restoring the vertical middle-column 3x3 groups from light-gray/color-2 to white/color-0, enabling repeated answer-panel cycles.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct ACTION6 clicks on candidate level-2 obstacles or endpoints\u2014the lower maroon barrier, right magenta/maroon socket, dark gate, fixed lower blue/cyan receiver, or active mover\u2014were inert in observed sibling tests and did not replace the staged answer-panel mechanic.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Both completed level-3 trajectories used the purple edge-center bottom-panel pattern to shrink the mover, used the magenta vertical code from an effective left-receiver/receiver-facing context to clear the left receiver and target-side maroon gate, then routed the 2x2 pawn through the lower-right passage and completed on a final ACTION4 into or onto the fixed blue/cyan target area.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported level-3 completion predicate in the supplied traces is a final rightward ACTION4 of the shrunken pawn into or onto the fixed right-side blue/cyan target area after the maroon gate has been cleared.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The magenta vertical bottom-panel code is contextual on level 3: it clears both the left magenta/maroon receiver and the target-side maroon gate when entered from an effective receiver-side or receiver-facing corridor context, but the same code does not globally open those structures from reset, target/room side, or lower-right-gate-adjacent contexts.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the verified physical-winner completion transition for level 3, the final ACTION4 from a late NOT_FINISHED level-3 state advanced the analyzed level from level_before=3 to level_after=4 with completed_analyzed_level=True, while the overall game remained NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Both completed level-4 trajectories used the same broad route family: purple plus shrank the starting 4x4 block into a 2x2 pawn, yellow L moved the active pawn into the lower/central route, contextual magenta vertical code cleared both the maroon and orange right-shaft lock segments via their matching receivers, purple plus at the upper shaft/gray gate expanded the active piece to a 4x4 block, yellow L transferred that 4x4 block into the right vertical shaft, and upward ACTION1 movement through the shaft completed the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clearing both the maroon and orange right-shaft lock segments is progress but is not itself the level-4 completion transition; successful routes and failed sibling tests remained NOT_FINISHED until the movable object was transferred into the shaft and moved upward.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-4 magenta vertical bottom-panel code is contextual, not global: in the lower magenta/orange receiver context it clears the lower receiver and the orange right-shaft segment; in the upper magenta/maroon receiver context it clears the upper receiver and the maroon right-shaft segment; from nonreceiver or already-cleared pad contexts it only changes panel/status and does not complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the verified physical-winner completion transition for level 4, after the active blue/cyan 4x4 block had been transferred into the right vertical track and moved upward through that track, a final ACTION1 advanced the analyzed level from 4 to 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "On level 4, the purple plus code is a size/marker transformation whose effect depends on active piece context: it shrinks the starting 4x4 block to a 2x2 pawn from the initial state, can later expand a pawn to a 4x4 block at the upper shaft/gray gate area, and did not trigger the final transfer when repeated from the central lower pad in tested states.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported level-4 completion predicate in completed trajectories is upward ACTION1 movement after the 4x4 block is already in the right vertical target shaft; intermediate upward moves did not immediately finish, and the final upward ACTION1 advanced to level 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-4 green status meter is not shown as a direct win predicate, but it constrains route execution: many movements/code actions deplete it, green pickup contact refills it, and RESET restores it after exploratory low-status states.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported level-4 final-transfer contrast is that yellow L from ordinary 2x2 lower/central/upper-receiver contexts did not transfer the pawn into the right shaft, whereas yellow L after the successful upper shaft/gray-gate expansion transferred the active 4x4 block into the right vertical target shaft.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct ACTION6 clicks on level-4 non-panel objects such as the right yellow-marked shaft/cradle, right corridor floor/portal markers, fixed blue/cyan target, movable pawn, or central socket cells did not produce the final transfer or completion in sibling tests.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Several non-clue or guessed level-4 bottom-panel patterns\u2014four corners, corners plus center/X, side-pair or side-column outlines, full ring/all-9, open-bottom U/target outline, and simple rotated yellow-L variants\u2014did not produce the final transfer in sibling tests; they only selected/toggled panel cells and consumed status.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings extensively tested central/lower-pad final transfer hypotheses after both right-shaft colored segments were cleared: yellow L from the lower/central pad, facing changes, repeated right movement, portal re-entry, purple plus from the pad, and magenta vertical from the pad did not transfer the 2x2 pawn into the right shaft.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling the lower-right board targets is by itself the level-0 win transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Both successful traces remained NOT_FINISHED after the panel resolution and required later ACTION3 movement before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION4 from the initial/top-right state directly completes level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the physical winner and failed sibling traces, ACTION4 from the initial/right-end context did not complete or advance level 0."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The third ACTION6 panel click is the level-1 completion transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Across all six successful level-1 trajectories, the third matching ACTION6 click caused panel clearing and relocation but left level 1 incomplete; completion occurred only after ACTION1 actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single ACTION1 after the level-1 panel transformation is sufficient to complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "In every successful level-1 route, the first ACTION1 after panel transformation changed state but did not complete; the second consecutive ACTION1 was the completion transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-2 answer-panel completion always clears the lower maroon barrier regardless of mover position.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Contrasting tests showed that some panel completions left the barrier unchanged, while successful staged relations cleared it."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Completing the three level-2 middle-column answer-panel clicks from the initial active-mover position solves the level or permanently opens the main obstructions.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Initial-position panel completions cleared the panel but left level 2 NOT_FINISHED with obstructions still present."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 purple edge-center/cross code is itself the win transition or gate opener.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Multiple trajectories show the purple code shrank the mover and cleared the panel while level 3 remained NOT_FINISHED and the maroon receiver/gate were not cleared."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 magenta vertical code globally opens the maroon receiver and gate no matter where the pawn is.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The same vertical code failed from reset/non-adjacent, target/room-side, and lower-right-gate-adjacent contexts, while it opened locks only from receiver-side or receiver-facing contexts."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clearing the level-3 left receiver and target-side gate is by itself sufficient to complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Successful traces cleared those structures and remained NOT_FINISHED until later target approach; one failed agent also observed clearing without a winning frame."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-4 purple plus/edge-cross code alone completes the level or opens the right-shaft path.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The purple code visibly changed piece size/markers but left level 4 NOT_FINISHED in completed and failed traces; final completion occurred only later after receiver clears, yellow transfer, and ACTION1 ascent."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Yellow L from the lower/central 2x2 pawn socket after both right-shaft lock segments are clear is sufficient to transfer the pawn into the right shaft.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Repeated tests from the central/lower pad, with several orientations and nearby positions, left the 2x2 pawn at or returned it to the central/lower socket; the successful transfer used a later expanded 4x4 block context instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Direct ACTION6 clicks on the level-4 right shaft, fixed target, central socket, or pawn are the final transfer interaction.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Direct clicks on those non-panel objects produced no useful visible board change and did not complete the level in sibling tests."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-4 magenta vertical code globally clears the right-shaft locks regardless of active piece position.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The magenta vertical code cleared matching right-shaft lock segments only from receiver-context positions; from central/nonreceiver or already-cleared pad contexts it only affected panel/status and did not clear new locks or complete."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Direct movement right/up/down from the level-4 central/lower purple-yellow socket passes into the right target shaft or triggers a portal transfer.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Directional tests from the central/lower socket were blocked or only changed orientation/status, and they did not move the pawn into the right shaft."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Four-corner, corners-plus-center/X, full-ring/all-9, open-bottom-U/target-outline, or simple rotated-yellow-L keypad guesses perform the level-4 final transfer.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "These patterns were tried after right-shaft lock clearing in sibling traces; they only selected/toggled input panel cells or consumed status, with no transfer or completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clearing both level-4 maroon and orange right-shaft segments is by itself sufficient to complete level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Both successful and failed traces show post-clear states that remained NOT_FINISHED; the completed traces required later transfer of a 4x4 block into the shaft and upward ACTION1 movement."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the exact level-0 completion trigger contact/merge with the fixed upper color-9/color-10 block, entry into a particular coordinate, or another condition reached by the final ACTION3?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, was the exact order of the three lower-right panel target clicks necessary, or would alternate orders of the same three cells also trigger the same panel-clearing relocation?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact geometric or color-contact predicate caused the final level-2 ACTION3 to complete: docking/merging with the lower blue/cyan receiver, entering a particular coordinate, an orientation-specific bump, or another relation?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial predicate enables the level-3 magenta vertical code to clear the receiver and gate: direct adjacency, facing direction, line-of-sight/range to the receiver, a mid-corridor threshold, orientation, or another relation?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact contact condition caused level-3 completion at the fixed blue/cyan target: first overlap, full docking/alignment, entering a particular target cell, or proximity after the final ACTION4?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact positional/form predicate makes the level-4 purple plus code expand a 2x2 pawn into a 4x4 block? The winner and successful sibling expanded at the upper shaft/gray gate area, while central/lower-pad purple tests did not produce the final transformation.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the minimum prerequisites for the level-4 yellow L transfer into the right vertical shaft: both lock segments cleared, active object size 4x4, exact upper shaft/gray-gate position, marker state, or a combination?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact function of the level-4 right-edge status meter beyond being a visible consumable route budget? The traces show depletion, pickup refill, RESET restoration, and GAME_OVER on exhaustion, but not the full per-action cost model.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact endpoint or overlap condition in the level-4 right vertical track triggers completion on ACTION1? The winner and one sibling each verify completion, but neither isolates the hidden threshold beyond visible upward movement.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was RESET intrinsically required for the level-4 physical winner's successful suffix, or was it only used to recover from earlier exploratory low-meter/state conditions?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is clearing both maroon and orange right-shaft lock segments strictly required before the successful level-4 yellow L transfer, or were other contextual differences between failed yellow attempts and the successful transfer also decisive?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Can the sibling-only yellow-first route that places the mover in the right-side corridor before purple shrink be converted into a valid solution with a different ordering, or is it only a dead-end route because the orange lock blocks upward progress and magenta from that side does not clear it?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial relation enables the level-4 magenta vertical code at each receiver: direct adjacency, last-move facing, line-of-sight through off-black constrictions, receiver-side corridor position, active piece size, or another condition?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Observed level-0 completions occurred after lower-board resolution and additional upper-pawn ACTION3 movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on lower-right board targets matching the lower-left clue fills selected 3x3 squares; after the fourth observed matching click, the board resolved/cleared and the upper movable object became a smaller 2x2 pawn. This transformation did not itself finish level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-0 upper color-9/color-10 movable object has visible position and internal-arrangement state; ACTION3/ACTION4 can move or rewrite it along passable upper path cells, and ACTION1/ACTION2 can change its internal arrangement without immediately completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 has lower-left clue groups and corresponding lower-right target blocks. In all successful traces, three matching ACTION6 selections marked targets; the third matching click cleared/resolved the panel area, cleared the lower central block region, and placed or enabled a blue/cyan block in the upper/mid central track without immediately completing the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the level-1 panel transformation, the first ACTION1 changed the upper/mid track block state and did not complete; a second consecutive ACTION1 completed level 1 in all six successful trajectories.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Completing the same level-2 vertical answer panel has context-dependent persistent effects. From some states it only cleared the panel, but in successful staged relations it changed the right endpoint/obstruction and lower maroon barrier regions to light-gray path, opening the lower route.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 directional actions move the active 4x4 blue/cyan mover by 4-cell grid steps when passable and can leave it blocked against uncleared lower or right obstructions; movement also changes its visible internal color arrangement.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After obstruction clearing, successful level-2 routes moved the active mover through the opened lower route toward the lower-left blue/cyan structure. The approach and descent did not themselves finish; the observed completion was a final ACTION3 from the lower receiver/approach state.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, ACTION6 on the three bottom-right answer cells corresponding to the bottom-left vertical middle-column clue marked selected 3x3 blocks green/color-14 and then cleared the column back to light gray. This sequence alone was not the final level transition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 uses a bottom 3x3 input panel. ACTION6 selects panel cells, and entering the purple edge-center/cross pattern clears selected cells and changes the movable blue/cyan object from a 4x4 block into a 2x2 pawn; the shrink does not itself clear maroon locks or complete level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-3 magenta vertical bottom-panel code is contextual. Completing it while the shrunken pawn is in the left-receiver vicinity or an effective receiver-facing corridor position clears both the left magenta/maroon receiver and the target-side maroon gate to light-gray floor/path; the clear is progress but not immediate completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The fixed right-side blue/cyan target remains distinct until the successful target approach. After the maroon gate has been cleared and the pawn is routed through the lower-right passage, level 3 completes on a final rightward ACTION4 into or onto the fixed target area.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "After shrink on level 3, directional actions move the 2x2 pawn by about two cells when passable; blocked/contact actions can change orientation and drain the right-edge green status meter. The compact green object is consumed by movement contact and refills/restores right-edge status cells.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on the bottom 3x3 input panel stores selected cells as green/status-colored highlights; recognized code completions clear selected cells back to light gray while applying their contextual effect, and unrecognized patterns can remain only as selection/status changes.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-4 directional actions move the active blue/cyan 2x2 pawn or later 4x4 block along passable corridors/shafts. Blocked directional inputs can leave the piece in place while changing orientation/internal color arrangement and consuming status.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 entry is NOT_FINISHED with actions ACTION1, ACTION2, ACTION3, ACTION4, ACTION6, and RESET. The visible layout includes three left clue panels, a bottom 3x3 input panel, a large blue/cyan movable block, magenta/orange and magenta/maroon receiver structures, a right-side vertical target shaft with colored lock bands, a small green refill, and a right-edge green status column.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The magenta vertical code is receiver-contextual on level 4. Entering it while the active piece is aligned/facing the lower magenta/orange receiver clears that receiver and the orange segment in the right target shaft; entering it in the upper magenta/maroon receiver context clears that receiver and the maroon segment in the right target shaft. The same code from nonreceiver or already-cleared central/pad contexts only affects panel/status and does not complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The purple plus/edge-cross code is context-dependent on level 4. From the initial/reset layout it shrinks the upper 4x4 blue/cyan block into a 2x2 pawn and changes yellow/purple marker cells without completing the level; later, when the lower pawn is positioned at the upper shaft/gray gate area, the same code can expand a 2x2 pawn into a 4x4 block and toggle nearby marker cells. Purple plus from the central lower pad in tested sibling states did not produce the final transfer.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "RESET restores the visible level-4 layout/status to the entry-like state, undoing accumulated panel selections, transformation state, lock clears, and status depletion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-4 right-edge green/status column visibly depletes during actions and code completions, RESET restores it to the full entry-like state, and moving the pawn across the small green refill object removes the local green object and restores status cells.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The right vertical target shaft contains distinct maroon and orange lock/band segments. Successful magenta-code receiver activations clear the matching segment to floor-like cells, but having both segments cleared leaves the level NOT_FINISHED until the movable object is transferred into the shaft and moved upward.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the active object has become a 4x4 block at the upper shaft/gray gate area and yellow L transfers it into the right target shaft, ACTION1 moves the 4x4 block upward through the shaft. In the completed level-4 trajectories, the final upward ACTION1 from the right shaft is the completion transition.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The yellow L-code is contextual on level 4. After the initial purple shrink it relocates the upper active pawn into the lower central purple/yellow socket. In many later 2x2-pawn contexts, including central/lower pad and upper-receiver relations, yellow L only recalls or leaves the pawn at the central/lower socket. In the successful route, after the active object had been expanded into a 4x4 block at the upper shaft/gray gate area and the right-track colored segments had been cleared, yellow L transferred the active 4x4 block into the lower part of the right vertical target shaft.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

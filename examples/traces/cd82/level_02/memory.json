@@ -1,0 +1,772 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "cd82",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 81,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 ACTION5 is context-dependent: before final setup it can paint, overwrite, toggle, or no-op visible target/canvas cells without completing the level; in a later context the same control completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 ACTION6 on top swatch coordinates changes the active color/indicator and recolors the active tool or region; ACTION6 selection/recoloring alone was not an immediate completion event in observed routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 0, the physical winner's checkpoint-producing transition is the final ACTION5, not any sibling route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 ACTION1-ACTION4 operate as context-dependent pose/position controls for the active stencil/tool/object: they can tilt, restore, move to side/lower variants, or no-op at limits. These pose changes alone did not immediately complete level 0 in the cited transitions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-0 trajectory completed the analyzed level on an ACTION5 transition from level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 sibling traces expose lower/side stencil modes not fully isolated in the physical winner report: ACTION2 from upper tilted states can enter lower-left or lower-right modes, and ACTION1 can return from lower modes toward upper tilted states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-0 sibling routes strongly support a target relation of making the main canvas/block match the visible color-0/white-over-color-15/purple reference. The exact predicate remains scoped to level 0 and does not replace the physical winner.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION5 stamps the selected active color onto the work canvas according to the current stamp pose/footprint; it can overwrite existing canvas colors, and repeated stamping from an unchanged state can be visually idempotent on the canvas.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION6 on top swatches selects/recolors the active stamp and moves palette/selector indicators without painting the work canvas; ACTION6 selection alone was not an immediate completion event.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 1, the physical winner's checkpoint-producing transition is ACTION5; sibling successful routes do not replace this physical lineage.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 ACTION1-ACTION4 are context-dependent pose/position controls for the active stamp: some early/bound states no-op or affect only the bottom marker, while later tilted states move horizontally or vertically around the canvas. These movement actions alone did not complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "RESET is a supported level-1 recovery mechanic: after exploratory overpainting, it restores the entry-like clean frame and enables clean solve routes, but it is not itself a completion action and is not proven necessary for every successful route.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-1 trajectory completed the analyzed level on an ACTION5 transition from level 1 to level 2. Final setup movement and palette-selection actions stayed on level 1 before the final ACTION5.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 evidence strongly supports a visible target-copy objective: use swatch selection, stamp positioning, and ACTION5 painting so the lower 10x10 canvas matches the top-left 10x10 reference pattern using colors 15, 12, and 0. This is scoped to level 1; exact hidden/action-history dependencies are not ruled out.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling tests on non-swatch ACTION6 targets distinguish palette selection from arbitrary clicking: ACTION6 on the lower canvas or lowered stamp body did not repaint the canvas, did not reposition the stamp, and did not complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 siblings established that ACTION2 is not globally inert: it may no-op from a centered/top-horizontal start, but from a tilted/right pose it lowers the stamp through distinct right-side/lower-right positions used by successful final stamps.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 siblings independently reproduced the visible three-color target-copy interpretation: the top-left preview pattern uses purple/color 15, orange/color 12, and white/color 0, and successful routes completed after constructing the corresponding lower-canvas regions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, ACTION5 stamps the selected active color onto the workpiece according to the current stamp pose/footprint and can overwrite prior paint. Observed useful broad-layer footprints include top-half, right/lower-right green, left-side red, and upper-left purple masks, but these ACTION5 stamps did not themselves complete the level in the supplied successful routes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, ACTION6 has distinct effects by click target: top-palette swatch clicks select/recolor the active stamp and move the palette indicator without painting the workpiece or completing the level; non-palette clicks require separate interpretation.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-2 winning ACTION6 is best supported as a non-palette top-cap/stamp-component interaction under specific preconditions: active color orange, active stamp at the top/default pose, and a canvas already rebuilt near the target. It is not yet proven whether any click within the small component, any top/default stamp click, or an exact coordinate is required.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-2 top/default ACTION5 footprint is a broad top-half stamp, not the isolated orange 4x3 patch. In near-solved or related states, orange ACTION5 from the top/default footprint overpainted too much and failed to complete.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 2, the physical winner's checkpoint-producing transition is ACTION6 after ACTION4 returned the orange stamp to the top/default footprint; sibling successful routes do not replace this physical lineage.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 ACTION1-ACTION4 are context-dependent pose/position controls for the active stamp: they move among top/default, diagonal, side, and lower footprints or no-op at some bounds. Movement actions alone did not complete level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied successful level-2 trajectory completed the analyzed level on a final ACTION6 transition from level 2 to level 3, not on ACTION5.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-2 evidence supports a visible target-copy objective: layer and overwrite the lower 10x10 workpiece so it matches the upper-left 10x10 preview in purple, orange, green, and red. The strongest frontier is that the workpiece was unfinished while only the 12-cell orange cap was missing and completed after the orange top-cap ACTION6. Exact hidden/action-history dependencies remain not fully ruled out because final same-level solved frames are usually obscured by the level transition.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 siblings mapped additional stamp poses and footprints beyond the winner's concise route: upper-left, upper-right, right-side/intermediate, lower-right, bottom/lower, lower-left, and left-side/intermediate poses are reachable through ACTION1-ACTION4 combinations and produce distinct ACTION5 footprints.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-2 siblings independently reproduced the four-color target-copy frontier: after green, red, and purple overwrite layers, the workpiece matched all non-orange preview regions while the 12-cell orange cap remained, and the level completed only after a non-palette ACTION6 top-cap interaction.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A bare ACTION5 or the first/centered paint stamp by itself solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple level-0 trajectories show earlier ACTION5 uses painting or toggling visible target/canvas cells while level 0 remained unfinished; completion occurred only on a later ACTION5 after additional setup."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Making the level-0 main canvas/block entirely color 15/purple is sufficient for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Level-0 sibling traces reached all- or near-all-purple canvas states without completing; later selecting color 0/white and applying an ACTION5 was needed for completion in those routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-0 ACTION6 color selection/recoloring is itself a completion action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "ACTION6 swatch uses visibly recolored the active region or changed the indicator but left level 0 unfinished in the cited trajectories."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-0 ACTION1 or ACTION2 is globally inert.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Although ACTION1/ACTION2 sometimes changed only the bottom marker or no visible playfield cells, later states show they can move or reconfigure the tool/stencil into different pose or lower/side states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Bottom-row marker advancement alone is the win trigger.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "The marker advanced on many non-winning actions across successful trajectories and levels; those actions left the analyzed level unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A simple level-1 route of purple top-half followed by orange upper-right/main-diagonal stamping is sufficient.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Sibling explorations stamped orange from the upper-right/right-tilted pose after purple top-half setup and remained NOT_FINISHED; the visible canvas was a mirrored or wrong orange footprint rather than the target lower/right footprint."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "RESET or a perfectly fresh clean canvas is required for every level-1 success.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Although the physical winner and several siblings used RESET as recovery, one agent completed after a continuation that repaired a wrong canvas state without an observed reset in that successful continuation."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The first/centered/top-half level-1 ACTION5 solves the level by itself.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Repeated successful trajectories show the first centered/top-horizontal ACTION5 painted the upper half of the 10x10 canvas purple and left level 1 NOT_FINISHED; completion required later setup and a later ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-1 ACTION6 palette selection or ACTION1-ACTION4 movement is by itself a completion trigger.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Final-route ACTION6/ACTION4/ACTION2/ACTION2 steps in multiple trajectories stayed on level 1 with NOT_FINISHED before final ACTION5 completed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "One downward ACTION2 before the final level-1 orange stamp is enough for the right-side/right-tilted route.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "A clean sibling test with only one ACTION2 before orange ACTION5 produced a right-half/rectangular orange region with remaining mismatches and no level transition; successful routes used a distinct lower-right final pose after two downward moves or an equivalent navigation."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The broad green/red/purple ACTION5 construction alone solves level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Winner and siblings reached a near-solved canvas with only the 12-cell orange cap mismatching and remained on level 2; completion occurred only after the orange top-cap ACTION6 in successful routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the orange patch in the level-2 preview target with ACTION6 is sufficient to solve or copy the missing orange patch.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner tried ACTION6 on the preview target's orange rectangle in a near-solved state; it produced no visible change, no visible mismatch reduction, and no level completion. Successful final ACTION6 targeted the active top/default stamp component instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-2 top/default ACTION5 can safely apply only the small orange 4x3 patch.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Across winner, successful siblings, and failed exploration, ACTION5 at the top/default footprint painted the whole top half of the workpiece. Orange ACTION5 at top/default overpainted many correct cells and left level 2 unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 at about (32,21) works regardless of active stamp pose or canvas state in level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Sibling and winner contrasts show preconditions matter: earlier/top or broad-orange states could produce no persistent final difference, and one agent's ACTION6 at (32,21) with orange selected while the stencil was still upper-left changed only a marker and did not complete. Final success followed after moving the orange stencil back to top/default and rebuilding the canvas."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION1-from-top or ACTION2-from-top reveals a hidden isolated small orange footprint for ACTION5 on level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Failed-route tests from the top/default stamp tried ACTION1 and ACTION2 before orange ACTION5; in both cases ACTION5 still painted the entire top five rows and the level remained unfinished."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact object/target relationship made the physical winner's final ACTION5 complete level 0, as opposed to its earlier ACTION5 uses that only toggled a lower rectangle?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should the level-0 physical winner's final context, where ACTION6 at x=43,y=4 recolored the active region before completion, be reconciled with sibling routes whose final successful ACTION5 commonly used a different color/pose context?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, is the exact win predicate simply matching the top-left sample on the lower canvas, or does it also depend on final active tool pose/color/history at the moment ACTION5 is pressed?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What does the bottom-row marker represent across levels: action history, an input log, progress toward a constraint, or another state variable?",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why did one agent's alternative route need or use a white bottom/horizontal correction, while the compact winner/t03/t08/t09 route did not visibly require a separate white stamp?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full level-1 pose-transition graph for ACTION1-ACTION4, including all clamp/no-op states, left-side/bottom states, and whether equivalent final lower-right poses can be reached by multiple paths?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, is the completion predicate exactly equality between the lower 10x10 canvas and the upper-left 10x10 preview, or can final active pose/color/history also matter at the moment ACTION5 is pressed?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What precise pre-transition canvas state existed immediately before the final level-1 ACTION5 in each route, given that several reports expose the level transition/new-level redraw rather than a final solved-canvas crop?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Coverage abstention: one agent supplied no target-level gameplay actions or usable frame transitions beyond checkpoint entry and an errored agent call, so it is intentionally excluded from independent support counts for level-2 mechanics and completion predicates.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the level-2 click location specifically inside the small orange component required, or would ACTION6 elsewhere on the active top/default stamp have produced the same cap-paint or completion transition?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, is the completion predicate exactly equality between the lower 10x10 workpiece and the upper-left 10x10 preview, or can final active pose/color/history also matter at the moment ACTION6 is pressed?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the near-solved 12-cell mismatch state necessary for final level-2 ACTION6 to complete, or would the same orange top/default component click complete or paint earlier under other canvas states?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact same-level workpiece edit, if any, occurred during the final level-2 ACTION6 before the level transition to level 3?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Did the final level-2 ACTION6 apply only the clicked 4x3 active-stamp subcomponent, select that subcomponent for an implicit operation, or trigger another completion mechanic after detecting a near-solved board?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In level 0, a top swatch/indicator selection controls the active object fill color. ACTION6 on visible color swatches moves the top indicator and recolors the active tool/stencil region between color 0 and color 15. These recolor/selection actions did not immediately complete the level in the observed traces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A level-0 bottom-row marker/action-history-like state repeatedly changes individual row-63 cells from color 4 to color 5 in a right-to-left progression. Many such changes occur without level completion, and some actions show only this marker change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-0 lower target/canvas/block retains painted color state. ACTION5 can apply or overwrite the selected active color onto pose-dependent footprints such as a band, triangular wedges, side patches, or lower-mode patches. Intermediate painted states were visibly real but often did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-0 completion state changes from level 0 to level 1 on a completing ACTION5. In all supplied successful level-0 trajectories, earlier setup actions left the analyzed level unfinished, and the recorded completing transition was an ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Several level-0 sibling traces show a static top-left reference/sample panel with color 0/white above color 15/purple, alongside top-right swatches and a lower canvas/target block. This repeated visible invariant supports the target-pattern interpretation for level 0, while remaining scoped to that level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In level 0, the movable compound object/stencil/tool has visible pose and position states. ACTION1-ACTION4 change, rotate, tilt, move, or sometimes no-op this object depending on current state; several observed moves do not by themselves complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 applies the current selected color through the current level-1 stamp footprint. Observed footprints include the centered/top-horizontal top-half stamp, upper-left and upper-right diagonal/triangular stamps, lower-left/bottom/lower-right variants, and side/vertical variants; non-final stamps often changed the canvas without completing.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 ACTION6 on visible top swatches selects the active paint color and recolors the movable stamp/preview without changing already-painted canvas contents or immediately completing the level. Observed swatches include white/color 0, purple/color 15, and orange/color 12.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A level-1 bottom-row/bottom-edge marker visibly changes on many non-reset actions, often as a single color-4 cell changing to color 5, and RESET can restore consumed cells. These changes accompany many actions but do not by themselves imply completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-1 lower/central 10x10 work area begins blank/white and persists as a paintable canvas. ACTION5 stamps visibly alter this canvas, and later stamps can overwrite prior canvas colors rather than merely adding to blank cells.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In every supplied successful level-1 trajectory, the analyzed level advanced from level 1 to level 2 on an ACTION5 transition. Prior palette-selection and movement actions in the final setup remained on level 1 and did not complete by themselves.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 exposes a paint-copy layout: a top-left 10x10 reference/preview using colors 15, 12, and 0 in a sloped pattern, three visible top swatches/boxes for white, purple, and orange, a movable gray-outlined active stamp, and a lower/central 10x10 work canvas initially all color 0.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "RESET on level 1 restores the original entry-like frame: the work canvas returns to blank/white, the active stamp returns to its initial purple top-horizontal pose, palette/selector indicators return to the entry arrangement, and bottom-border/action-trace changes are restored. RESET is a recovery mechanic but not isolated as a universally necessary completion condition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-1 active stamp has visible pose/position state. ACTION3 and ACTION4 move/rotate it among left, centered/top-horizontal, and right poses; ACTION2 can lower side/tilted poses through vertical/lower positions; ACTION1 can return some lowered states upward or no-op at bounds. These movement actions leave the canvas unchanged until ACTION5 is used and do not immediately complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 ACTION5 applies the currently selected color over the current active footprint on the workpiece and can overwrite prior canvas colors. Observed footprints include top-half, bottom-half, right-half/right-side, left-half/left-side, upper-left diagonal/staircase, upper-right diagonal, lower-right diagonal, and lower-left/bottom variants. Many stamps changed the canvas but left level 2 unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 can have a non-palette interaction with the visible small cap/component of the active top/default stamp near x31-32,y21. In successful routes, after orange was selected and the top/default stamp was active in a near-solved or reconstructed state, this ACTION6 advanced level 2 to level 3. One successful sibling also directly observed the same coordinate paint the 12-cell orange cap when other mismatches still existed, showing it can be a real canvas-editing mechanic rather than only a final transition signal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 ACTION6 on top palette swatches changes the active stamp color and selection indicator without immediately painting the workpiece or completing the level. Observed selected colors include green/14, red/8, purple/15, orange/12, and white/0 contextually in failed explorations.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A bottom/border marker in level 2 visibly changes on many movement, selection, stamp, and no-op actions, often as a single color-4 cell changing to color 5. These changes can accompany real puzzle effects or occur without stamp/canvas changes, and they do not by themselves imply completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-2 top/default broad ACTION5 footprint paints the whole top half of the 10x10 workpiece in the active color, not only the visible small 4x3 cap component. This is useful for broad construction but unsafe for the final orange patch, and broad top orange ACTION5 failed in several routes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Every supplied successful level-2 trajectory completed the analyzed level on a final ACTION6 transition, not ACTION5. The successful final ACTION6 was a non-palette click on or near the small orange component of the active top/default stamp after orange selection and near-solved/rebuilt canvas setup.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A repeated level-2 frontier is a near-solved workpiece in which the purple, green, and red regions match the preview while exactly the top-middle 4x3 orange block, 12 cells in relative rows 0..2 and columns 3..6, remains purple or otherwise unfilled. Reaching this state without the orange-cap interaction was insufficient for completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 exposes a four-color paint-copy layout: the upper-left 10x10 preview uses purple/15, orange/12, green/14, and red/8 in rows fffccccfff, fffccccffe, fffccccfee, fffffffeee, ffffffeeee, fffffeeeee, ffff8eeeee, fff88eeeee, ff888eeeee, f8888eeeee; a palette row and movable active stamp are visible, and the lower/central 10x10 workpiece begins all white/0.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A failed level-2 trajectory directly observed RESET after overpainting restore the original level-2 entry-like state: blank canvas and default purple/top stencil, without advancing the level. This is a local failed-route mechanic observation and is not evidence that RESET is necessary for success.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-2 active stamp has visible pose/position state. ACTION3 and ACTION4 move between top/default, upper-left, and upper-right diagonal poses; ACTION2 and ACTION1 move among right-side, lower-right, bottom/lower, lower-left, and left-side/intermediate poses depending on current state, with some top or side inputs no-oping except for border-marker changes. Movement changes the stencil geometry but does not by itself paint the workpiece or complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The central level-2 workpiece is a persistent paintable 10x10 canvas compared against the visible preview. Successful and failed traces repeatedly reached or described a near-solved state in which all preview regions matched except the 12-cell orange top-middle block, and completion occurred only after the orange-cap interaction in successful routes. Exact hidden/action-history requirements are not fully ruled out.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

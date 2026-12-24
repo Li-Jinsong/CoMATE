@@ -1,0 +1,566 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tr87",
+  "level_index": 3,
+  "after_level": 3,
+  "card_count": 58,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 completion is supported as an automatic predicate on the edited lower magenta answer strip: after targeted edits, the final ACTION2 locally changed the selected glyph and immediately advanced from level 0 to level 1 without any distinct submit action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "For level 0, the target lower magenta strip is plausibly derived by matching lower cyan glyphs to top cyan glyphs and using corresponding top magenta partners, possibly involving rotations/flips, but the exact transformation rule remains mixed rather than confirmed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two failed level-0 siblings independently replicated the immediate ACTION1-from-reset effect: localized lower magenta glyph cells changed and the level remained unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 completion is an automatic predicate on the edited lower yellow answer strip: completion occurred immediately on a final glyph-cycling edit once the strip was accepted, with no separate submit/confirm action observed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A simple raw/global visual target model for level 1 is incomplete: multiple successful sibling traces found raw or literal same-transform targets unreachable or non-solving in specific slots before succeeding with slot-reachable semantic/category variants.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five non-winner successful level-1 siblings independently completed after editing the seven-slot yellow output strip, strengthening the completion predicate beyond the physical winner while not replacing the physical lineage.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 siblings identified slot-dependent visual cycle families, so semantic targets cannot be reduced to one global literal glyph alphabet.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 completion is an automatic predicate on the edited lower light-blue answer strip: every successful supplied level-2 trajectory advanced to level 3 on a normal glyph-edit action, with no separate submit/confirm action observed.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-2 answer strip is broadly supported as the translated/counterpart light-blue output for the lower yellow source strip using the upper yellow-to-blue examples, but the exact abstract geometric rewrite, segmentation, and orientation/order choices remain mixed.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-2 siblings mapped slot-local seven-state glyph cycles across many target slots, including repeated observations that a candidate literal target was absent from the relevant slot's cycle.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five non-winner successful level-2 siblings independently completed after editing the seven-slot light-blue output strip; they strengthen the automatic answer-strip predicate while the physical lineage remains with the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 3, ACTION1 and ACTION2 cycle the currently selected lower yellow/color-11 output glyph; they are normal edit controls rather than standalone submit controls, although either can be the final solving edit if the full answer strip becomes accepted.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 3, ACTION4 moves the lower yellow-output cursor right; ACTION3 moves it left where tested. Cursor moves change bracket regions and sometimes bottom bookkeeping cells, but cursor-only movement did not by itself complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 completion is an automatic predicate on the edited seven-slot lower yellow answer strip: all six successful level-3 trajectories advanced to level 4 on a normal glyph-edit action after earlier partial states remained level 3 / NOT_FINISHED, with no separate submit/confirm action observed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "Level-3 bottom-edge color-1-to-color-4 changes behave like visible action/bookkeeping state separate from cursor and glyph contents. They are repeatedly observed before non-completing states, so their direct role in the win predicate remains unresolved rather than confirmed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The broad level-3 objective is supported as composing visible light-blue/color-10 to magenta/color-7 examples with magenta/color-7 to yellow/color-11 examples to choose the lower yellow outputs for the lower light-blue inputs.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact level-3 transform/orientation rule is mixed: several successful sibling routes first computed literal or propagated-transform targets that were unreachable or non-solving in particular slots, then completed after using slot-local reachable variants or abstract cycle identities.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 is a two-leg color-chain glyph editor: upper examples visibly include color-10/light-blue to color-7/magenta pairs and color-7/magenta to color-11/yellow pairs, while the lower challenge has seven light-blue inputs above seven editable yellow outputs.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All supplied successful level-3 routes completed without using RESET after level entry; observed progress and completion came from ACTION1/ACTION2 glyph cycling plus ACTION3/ACTION4 cursor movement.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final successful correction window varied across level-3 sibling routes: non-winner routes completed on final ACTION1 or ACTION2 edits after different exploratory states, so no sibling route should replace the physical winner's shorter transition lineage.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-3 sibling traces preserved failed-frontier evidence: propagated-transform, reflected-target, primary-static, and raw target attempts produced visible state changes but left level 3 NOT_FINISHED before later corrected variants completed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-3 siblings mapped or exploited slot-local seven-state glyph cycles and found that some literal/transformed candidate targets were unreachable in a slot's current cycle before corrected reachable variants succeeded.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five non-winner successful level-3 siblings independently completed after editing the seven-slot yellow output strip; they strengthen the automatic answer-strip predicate while the physical lineage remains with the physical winner.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Cursor navigation alone completes the level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Rejected for observed early navigation sequences: ACTION3/ACTION4 moved cursors in levels 0 through 3, but cursor-only transitions did not complete their levels."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION1 has no observable effect.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Rejected: winner and sibling traces across levels show ACTION1 causes localized selected-glyph changes, and in levels 1, 2, and 3 ACTION1 can also be the final solving edit when the answer strip reaches an accepted configuration."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION2 is a standalone submit/confirm control.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Rejected: ACTION2 visibly edits/reverses selected glyph cycles and often does not complete; it completes only when used as the final edit into an accepted answer-strip configuration."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Cycling only the first editable slot to some visible pattern is sufficient for completion.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Rejected for observed levels 1, 2, and 3: first-slot or single-slot probes produced visible glyph changes and sometimes full cycles, but the levels remained NOT_FINISHED until later multi-slot configurations were accepted."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-edge color changes are themselves sufficient as the completion condition.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Rejected as a sufficiency claim: bottom-edge changes occurred on many non-completing actions across levels 1, 2, and 3. Their role remains unresolved or counter-like, not confirmed as the win condition by themselves."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A literal raw/global visual target sequence is a confirmed general solution for levels 1, 2, or 3.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Rejected as too strong: successful sibling traces on levels 1, 2, and 3 found raw, literal, same-transform, primary, or propagated target choices unreachable or non-solving in specific slot cycles, then later succeeded using reachable slot-local semantic/variant choices."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 2 can be solved by a literal one-to-one substitution from each lower yellow glyph to one lower light-blue glyph.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Rejected for the observed level-2 layout and winner-supported completion context: the lower yellow source has eight glyphs while the editable light-blue answer row has seven slots, and the upper examples visibly include variable group arities."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The winner's final ACTION2 on level 3 proves ACTION2 is a global confirm action.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Rejected: in the same winning trace earlier ACTION2 presses edited selected lower yellow glyphs without completing, and siblings also observed non-final ACTION2 glyph edits. The final ACTION2 completed because it was the solving edit, not because ACTION2 is always submit."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-3 lower work area should be parsed as nine overlapping or six-column output slots.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Rejected by one successful sibling's visual parsing test: the seven-slot parsing at x origins 7,14,21,28,35,42,49 made every lower color-10 input match a transformed top color-10 glyph, while the 6-column/9-slot parsing only made slots 0 and 7 match transformed top patterns."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact transformation rule maps lower cyan glyphs through the top cyan/magenta legend to the target lower magenta glyphs, especially given possible rotations/flips and symmetric glyph ambiguity?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What semantic role, if any, do bottom-edge color-1-to-color-4 changes play across levels 0 through 3 beyond visible action/counter bookkeeping?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What precise rotation/reflection or semantic normalization maps the level-1 lower magenta prompt glyphs to the top source entries and then to the accepted lower yellow output variants?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact abstract rewrite rule maps the level-2 lower yellow eight-glyph source strip to the seven required lower light-blue output glyphs?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact transform/orientation normalization composes the level-3 color-10/light-blue to color-7/magenta and color-7/magenta to color-11/yellow examples into the accepted seven lower yellow outputs?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact lower yellow output strip was present immediately before the physical winner's level-3 transition? The trace supports the computed target and success, but the accepted strip was replaced by the next-level frame on the transition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which level-3 slots share the same editable cycle family/orientation, and how should abstract target identities be mapped onto each slot's reachable cycle?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does ACTION3 wrap across the seven editable slots in level 3, and are all cursor movements strictly one slot per action in every state?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Could shorter level-3 routes complete from the initial state by setting only necessary slots, given that several successful sibling routes included exploratory non-completing edits before final corrections?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What state changes, if any, would RESET produce on level 3? RESET was available but unused in all supplied successful level-3 trajectories.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A visible bottom-row set of off-white/progress-like cells changed during level-0 actions and persisted separately from cursor and glyph states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The multi-slot lower magenta answer-strip configuration was changed through targeted edit/navigation, and completion occurred only after the final edit into an accepted configuration.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 presents a top instruction/legend area and a lower editable magenta answer strip selected by a white bracket cursor. ACTION3/ACTION4 move the cursor among lower slots, and ACTION1/ACTION2 visibly cycle the selected magenta glyph.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 completion depends on the seven-slot lower yellow answer-strip configuration derived from the visible prompt/legend relation. Completion occurred automatically on a final glyph edit, with no separate submit action observed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Repeated level-1 edits traverse seven-state visible glyph cycles, with slot-dependent visual cycle families in successful sibling routes. Bottom-edge color-1-to-color-4 cells also changed during many non-reset actions, separate from glyph contents and cursor position.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 shows a glyph-code editor with a top magenta-to-yellow legend, a lower magenta prompt, and seven editable yellow output slots. ACTION1/ACTION2 edit the selected yellow slot, while ACTION4 and sibling-tested ACTION3 move the cursor.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 completion depends on the seven-slot lower light-blue answer-strip configuration, broadly derived from the visible yellow-to-blue examples but with exact segmentation/orientation unresolved. Completion auto-triggered on a final normal glyph edit.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 is a yellow-to-light-blue glyph editor with upper example panels, a lower yellow source strip, and seven editable light-blue target slots. ACTION1/ACTION2 edit the selected light-blue slot, ACTION4 moves right, and ACTION3 moves left where tested.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Repeated level-2 edits traverse finite slot-local glyph cycles, repeatedly observed as seven-state loops in sibling cycle maps; bottom-edge pale/off-white cells also changed to color 4 during ordinary non-reset actions and remain unresolved as a completion factor.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Some non-reset level-3 actions changed bottom-edge/bookkeeping cells, often a color-1 cell becoming color 4, separate from the selected glyph and cursor changes. These changes were observed on many non-completing actions and their semantic role remains unresolved.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The broad level-3 answer objective is supported as a composed color-chain relation: lower color-10/light-blue inputs match transformed top color-10 examples, those map through color-7/magenta intermediates, and corresponding color-11/yellow outputs determine the lower answer strip. Exact orientation/slot-cycle normalization remains mixed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The white bracket cursor selects one of the seven lower yellow output slots. ACTION4 moves the cursor right without changing glyph identities in cursor-only transitions; ACTION3 moves the cursor left where tested by a successful sibling.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 begins as a 64x64 glyph editor with a light upper example area and a dark lower work area. The visible top examples form two linked color legs, color-10/light-blue to color-7/magenta and color-7/magenta to color-11/yellow; the lower area has seven color-10/light-blue input glyphs above seven editable color-11/yellow output glyphs, initially selected at the first output slot.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 completion depends on the seven-slot lower yellow output-strip configuration. Across the physical winner and five successful siblings, completion occurred automatically on a final normal glyph edit after prior edits/navigation states remained on level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION1 and ACTION2 edit/cycle the currently selected lower color-11/yellow output glyph. Earlier ACTION1/ACTION2 presses caused localized selected-slot glyph changes and left level 3 unfinished; final solving edits only completed when the full accepted output strip was reached.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Repeated level-3 edits traverse finite visible slot-local glyph cycles. Several successful siblings mapped seven-state loops and found different reachable cycle families/orientations by slot, so literal static target masks sometimes had to be replaced by reachable slot-local variants.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    }
+  ]
+}

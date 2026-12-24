@@ -1,0 +1,246 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "vc33",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 25,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The observed success pattern is consistent with a candidate win relation in which repeated lower-color-9 clicks move the lower color-4/color-11 cluster left toward alignment with the fixed color-11 insert in the bar, but the exact predicate is not proven because the final old-level solved frame is replaced by the level-1 frame at completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across all six available successful level-0 trajectories, the final level-0-to-level-1 transition was an ACTION6 on the lower far-right color-9 block region, following earlier lower-color-9 interactions that had not yet completed the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct ACTION6 clicks on the fixed color-11 insert, lower color-4/color-11 object, color-5 bar, plain/background cells, or nearby junction/edge regions were insufficient to complete level 0 in the states where they were tested. These clicks still often changed the top row, so they were not evidence of absolutely no state effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Lower color-9 clicks are a real board-control mechanic: before the final transition they can visibly move/redraw upper and lower regions and still leave level 0 unfinished; repeated lower-color-9 clicks can then continue the progression until a later lower-color-9 click advances to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The top row is strongly supported as a visible ACTION6 accumulator, but its completion role is unresolved. It is unlikely to be a simple standalone objective because many non-solving clicks consumed or marked top-row cells, and at least one successful sibling trace remained on level 0 after twelve non-reset ACTION6 clicks with a substantial color-4 run on the top row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "An upper color-9 click from the initial or similar unshifted arrangement causes a broad non-winning layout shift: an upper 4-column strip changes from color 3 to color 0, the lower/right region and lower cluster are redrawn or shifted rightward, and level 0 remains unfinished after that action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, level 0 completed specifically on ACTION6 at (61,33), after three prior consecutive ACTION6 clicks at the same coordinate had left level 0 unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling exploration broadened the set of directly tested non-blue dead ends: clicks on blank/white space, plain color-3 terrain, bar endpoints or T-junctions, right-end bar areas, lower-object cap/body, and nearby boundary/slot cells did not immediately solve and usually changed only the top row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful sibling traces, beyond the physical winner, show repeated upper-color-9 activation is not just a single two-state toggle: additional upper-pad clicks can advance the upper boundary farther left and the lower object farther right through multiple positions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner route should be replaced by a sibling's shorter or more explanatory route.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Only one trajectory is marked is_physical_winner=true, and its completion transition is explicitly verified. Sibling successes strengthen mechanics and predicates but do not alter the physical checkpoint lineage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking the fixed color-11 insert, lower color-4/color-11 object, or nearby bar/background targets is sufficient to solve level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Those direct clicks were repeatedly visible non-completions in the tested states; they generally changed only the top row while level 0 remained unfinished. The observed successful transitions instead occurred on lower color-9 clicks."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Reaching the fully extended/rightmost upper-blue state completes the level, or completion then comes from clicking the extended lower protrusion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "One sibling trace reached a rightmost/saturated state, an extra upper color-9 click did not complete or move the board below the top row, and clicks on the protrusion cap/body/edge did not complete. Success later came from lower-color-9 retraction/leftward progression, not from the max-extension click tests."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any ACTION6 click, or top-row color-4 accumulation by itself, is enough to complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Many ACTION6 clicks changed the top row while remaining on level 0, and one trajectory remained NOT_FINISHED after twelve non-reset ACTION6 clicks with a substantial top-row color-4 segment. Completion in all successful traces occurred only on later lower color-9 clicks."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A non-completing interaction had no observable effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Non-final color-9 clicks visibly rewrote upper/lower board regions, and many non-blue clicks visibly changed the top-row accumulator. Lack of immediate completion cannot be equated with lack of effect."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The blue controls are merely a simple two-state toggle.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple traces show repeated upper clicks advancing through several positions and lower clicks reversing or continuing through multiple leftward positions. The winner also shows progressive repeated lower-click changes before completion."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were the winner's earlier clicks at (38,29), (61,25), and (54,46), or the sibling exploratory non-blue clicks, necessary setup, or would a more direct lower-color-9-only progression from the clean initial state complete level 0?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are any non-blue targets relevant in untested alignments, or are all necessary main-board changes controlled exclusively by the color-9 pads? Existing evidence only establishes that many tested non-blue clicks were insufficient.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "The final success transitions redraw directly to level 1. Can any trace expose the immediately pre-transition level-0 geometry well enough to confirm the proposed alignment predicate?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact old-level condition triggers the lower-color-9 completion click: horizontal alignment of the lower color-4/color-11 cluster with the fixed color-11 insert, a particular lower-click count, a total ACTION6/top-row state, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the top-row color-7 to color-4 accumulator a move counter, a required completion precondition, a progress/status display, or only a visible correlate of accepted ACTION6 clicks?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The far-right color-9 blocks control a discrete horizontal board state. Upper color-9 clicks shift an upper color-3/color-0 boundary left and move/redraw the lower color-4/color-11 cluster/right-side region to the right. Lower color-9 clicks reverse that direction and can continue the state leftward beyond the original-looking pose. The affected strips and lower object move in repeated 4-cell-scale steps, while non-final clicks leave level 0 unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 consistently begins after RESET as a 64x64 coordinate-click scene with available actions ACTION6 and RESET. The repeated initial layout includes a full top row of color 7, a horizontal color-5 bar around y=28..31 with a color-11 insert at x=38..39, paired far-right color-9 blocks above and below the bar, large color-3/color-0 regions, and a lower color-4/color-11 cluster near x=46..51,y=44..49.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The movable lower color-4/color-11 cluster changes horizontal position relative to the fixed color-11 insert in the color-5 bar. Several traces report the lower cluster or its color-11/yellow face at positions such as x=54..55, x=50..51, x=46..47, and near x=38..43 as lower-pad clicks move the state left. Completion often occurs immediately after a final lower-pad click from a near-left/alignment state, but the exact old-level winning arrangement is not directly visible because the completion transition redraws to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "In the tested states, many ACTION6 clicks on non-blue or non-control-looking targets did not immediately complete level 0 and did not move the main board below the top row; their visible effect was only the top-row color-7 to color-4 update. Tested targets include the fixed color-11 insert in the bar, the lower color-4/color-11 object, color-5 bar areas, plain/background cells, and several junction or edge points.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 clicks visibly consume or mark the top row by changing right-side cells from color 7 to color 4. The number of cells changed is sometimes one and sometimes two. This can be the only visible change for many non-board-moving clicks, while board-moving color-9 clicks also change the top row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

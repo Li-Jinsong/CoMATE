@@ -1,0 +1,338 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sp80",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 35,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 is not a pure persistent no-op: failed ACTION5 uses can animate a color-6 flow/source expansion, temporarily recolor or hide the rectangle, and temporarily affect lower color-11 structures before reverting in the final non-winning frame.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 completion is not caused by merely pressing ACTION5 at any rectangle position: ACTION5 at the initial/left placement and at x20-40-style placements repeatedly failed, while later right-shifted placements completed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 was not sufficient for completion in any observed tested coordinate/state; all observed completions instead occurred on ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every distinct successful level-0 trajectory supplied here completed the analyzed level on an ACTION5 transition; the preceding movement actions were setup and remained on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, ACTION1/ACTION2/ACTION3/ACTION4 are directional controls for the movable color-9 rectangle, moving it by 4-cell steps when the target space is not blocked.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A concrete sufficient observed physical-winner transition is ACTION5 with the color-9 rectangle at x24-44 y12-16, immediately after ACTION4 moved it right from x20-40 y12-16.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The completion predicate is placement-sensitive and strongly associated with a right-shifted rectangle relation before ACTION5; however the exact geometric condition is unresolved because successful siblings include different vertical bands and several final winning animations or pre-win frames were not fully printed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The top-row color-14 depletion/action counter is not itself the completion condition: many actions depleted it while level 0 remained unfinished, and over-depletion could cause GAME_OVER instead of level completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The commonly tested x20-40 horizontal relation was insufficient by itself: ACTION5 at x20-40-like placements failed at upper, middle, and/or low vertical bands in multiple trajectories.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct lower/yellow-structure approaches were insufficient in tested sibling alignments: the rectangle was blocked above the color-11 structures, ACTION5 at some low/above-yellow placements did not complete, and ACTION6 on a yellow pocket did not complete.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed ACTION5 animations can temporarily reach or recolor the lower yellow/color-11 structures without completing the level; visible yellow interaction alone was therefore insufficient in those tested placements.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Two other sibling routes completed with high/right ACTION5 variants after additional right-shift setup, but their reports note that some exact pre-win frame details or winning animation details were not printed before the call ended.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two sibling successes completed from a reset/default route by moving right three times and then pressing ACTION5, without an upward move in the final solve attempt. This shows the physical winner's y12-16 high placement was not uniquely required by all observed successful routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling ACTION6 tests on non-rectangle targets, including a hanging/source target and a yellow-cup/pocket target, also produced no completion or persistent object movement in the observed final frames.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The rectangle must uniquely be at the highest y12-16 band to win level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected as a unique requirement: the physical winner succeeded at y12-16, but siblings also reported successes without an upward move from reset/default and one low y44-48 success after the same one-step-right correction from x20-40 to x24-44."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pressing ACTION5 at any rectangle position completes level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected: ACTION5 at initial/left placements and x20-40-style placements repeatedly left level 0 unfinished or led toward GAME_OVER; only particular later placements completed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The x20-40 under-source/under-marker relation is sufficient for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected as a sufficient rule: the x20-40 relation failed in the physical winner and in multiple siblings, including high, middle, and low variants."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 is required or sufficient for the observed level-0 completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected for supplied traces: observed ACTION6 tests did not complete, while every supplied successful route completed on ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 merely advances time or has no effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected for factual output: multiple step-frame traces show ACTION5 producing transient color-6 flow/source expansion, rectangle recoloring/disappearance, and sometimes temporary lower-structure recoloring before reversion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The top color-14 row depletion itself is the level-completion objective.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected: top-row depletion occurred on many unfinished actions, and over-depletion caused GAME_OVER/reset rather than completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Simple contact, capping, or vertical approach to the lower yellow/color-11 structures is sufficient.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected for tested alignments: sibling routes reached a lower band above the yellow structures where downward movement was blocked; ACTION5 and ACTION6 in those low/yellow-adjacent tests did not complete unless the separate right-shifted ACTION5 relation was later used."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should the low sibling success at x24-44 y44-48 be reconciled with the physical winner's high success at x24-44 y12-16 and mid-height sibling successes? This shows vertical height is not a simple unique requirement, but the shared spatial relation remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does ACTION6 have any untested coordinate-specific purpose on level 0, or is it only a timer-consuming click in this level? Observed coordinates did not complete or persistently alter objects, but not every possible coordinate/state was exhaustively tested.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact top-row depletion cost and GAME_OVER threshold? Reports consistently show right-side shortening and loss after exhaustion/near exhaustion, but some trajectories note variable decrement sizes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact winning ACTION5 animation or final within-level grid state occurs at completion? Several reports record the level transition and large grid change, but some successful routes ended before printing detailed winning step_frames or returned frames.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact geometric predicate distinguishes successful right-shifted ACTION5 placements from failed x20-40 placements? The evidence strongly contrasts x20-40 failures with x24-44/right-shift successes, but does not fully resolve whether the predicate is rectangle edge alignment, flow path into U interiors, source overlap, vertical band, or a combination.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 has visible transient animation/effect states. In non-winning uses, the color-9 rectangle can appear as color-8, color-6 expands or flows from the upper source, lower yellow/color-11 areas can be temporarily recolored in some tests, and the final frame may revert to the prior object layout with only the top row shortened.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 outcome depends on the rectangle placement: many ACTION5 uses at initial, x20-40, low x20-40, or under-marker relations did not complete, while later right-shifted placements completed the level in each successful trajectory.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 was tested at several coordinates, including on/near the movable rectangle and in some sibling traces on source/yellow targets. In observed final frames it produced no persistent object change beyond top-row shortening and did not complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The color-9 rectangle has a visible grid-aligned position. ACTION1/ACTION2 move it vertically by 4 cells when unblocked, and ACTION3/ACTION4 move it horizontally by 4 cells when unblocked. The physical winner exercised both vertical and horizontal movement, including the final pre-completion right move from x20-40 to x24-44.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Over-depleting the top-row resource can produce GAME_OVER at level 0 rather than completion; after GAME_OVER, RESET or auto-reset restores the initial level-0 frame and available actions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 repeatedly reset/started with a full color-14 top row, upper color-4/color-6 source object near x36-40, a movable color-9 horizontal rectangle at about x12-32 y16-20, lower color-11 U-like structures near y52-60, and a color-1 bottom band.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Sibling traces show a lower reachable band around y44-48 above/near the color-11 structures. Additional ACTION2 attempts at that band left the rectangle in place while draining the top row; direct downward contact/entry into the yellow structures was not observed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The color-14 top row is a visible per-action depletion/countdown variable: accepted non-RESET actions shorten it from the right while the level can remain unfinished. RESET restores the full row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The rectangle can reach an upper band around y12-16, but repeated ACTION1 attempts from that band did not move it farther upward; they still consumed the top-row resource and left level 0 unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

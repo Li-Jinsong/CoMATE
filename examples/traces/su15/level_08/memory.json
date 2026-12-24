@@ -1,0 +1,663 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "su15",
+  "level_index": 8,
+  "after_level": 7,
+  "card_count": 69,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported level-0 completion pattern is stateful: advance the lower color15 marker along the diagonal route toward the upper-right target area, then perform a final ACTION6 near or at the endpoint region. Direct upper-right/target clicks before sufficient progression did not solve.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Levels 1 through 4 repeatedly used a historical staged construction family: smaller objects were built into color6, color15, and color11/yellow-like payloads, then later ACTION6 interactions with color9/blue blob regions completed. Intermediate color15/color11 creation was repeatedly nonterminal, and exact final spatial predicates remained level-specific and unresolved.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-2 siblings supplied clearer final-stage contrast than the physical winner summary: yellow/color11 in or near one lower blue/color9 blob alone was not enough, and completion followed only after remaining purple/color15 material was also moved toward or into the other blob and a final ACTION6 was made.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-3 siblings clarified the final-stage route more explicitly than the physical winner summary: after forming a color11 4x4, moving it to the top/edge of the lower-left color9 blob and then clicking in/near the blob completed level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 and level-5 siblings independently preserved strategy frontiers: broad midpoint/header/direct confirmation clicks often failed or were inert, ACTION7/RESET acted as recovery, and exact visual target imitation was not by itself enough for completion.",
+      "observed_levels": [
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The four successful level-5 trajectories support a broad historical completion pattern: construct or move an active payload, position it into/attached to/below/adjacent to the upper-left color9 blob region, then make a final ACTION6. The exact payload color and click geometry were not isolated.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three successful level-5 siblings found a yellow/color11 route different from the physical winner: create or recreate a yellow block with marker/crown relation, move the yellow payload upward/left into or beside the upper-left color9 blob, and then complete with a final ACTION6 in/near that upper-left relation.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 sibling routes established important frontiers: two playfield color11/yellow 4x4 payloads matching the header are not sufficient by themselves, direct header target clicks are not submit buttons, many direct yellow/blue/marker/inter-yellow clicks from two-yellow states produce gray failure, and ACTION7/RESET are recovery controls rather than solvers.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The three successful level-6 trajectories support a broad historical completion pattern: ACTION6 construction/movement produces two color11/yellow-like payloads or color11 content from the initial color6 pairs and right color8/color12 payload, then late ACTION6 interactions place or align payloads with the two color9/blue blobs before a final ACTION6 advances to level 7. The exact acceptable geometry differs across the three trajectories.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed level-6 siblings established that several appealing two-yellow final triggers were unsafe or inert under tested preconditions: direct yellow-body clicks, blue-center clicks, marker-tip/handle clicks, inter-yellow gap clicks, and header yellow target clicks did not complete and usually produced gray failure except for inert header clicks.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 7 has a real ACTION6-driven construction/movement system: the two yellow 4x4 blocks can merge into an orange 5x5; orange blocks can be moved by nearby relation clicks; the red 7x7 can move and can be transformed into a second orange; ACTION6 also advances light-magenta markers and bottom-strip/counter state. These are visible state changes, not no-ops, but intermediate states are not automatically terminal.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 7, ACTION7 and RESET are recovery controls rather than demonstrated solvers: ACTION7 restores recent object or gray/demotion changes while the level remains NOT_FINISHED, and RESET restores an initial-like layout after bad branches or GAME_OVER. The successful level-7 transition was ACTION6, not ACTION7 or RESET.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 7 has a recurrent gray/demotion frontier: premature or wrong direct clicks on blue blobs, receptor interiors, orange/green interfaces, marker centers, red/blue contacts, or lower-orange routing positions often gray the blue blobs and header targets, demote or remove payloads, and remain NOT_FINISHED; ACTION7 often restores these states. This establishes those tested activations as unsafe under their tested preconditions, not that every blue/orange/marker relation is irrelevant.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct ACTION6 clicks on tested level-7 header/target orange or green shapes were not submit buttons: they produced no visible grid change or no level transition in failed sibling states.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The winner supports, but does not prove as a general rule, that two orange 5x5 blocks seated/contacting the upper-left and bottom-left blue blobs were relevant level-7 preconditions. Failed siblings show many similar-looking left-side or two-orange-plus-green states that did not complete, so the exact lower-orange position, marker timing, and final click relation remain unresolved.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Having two playfield orange 5x5 blocks, even with a header display showing two orange targets, is not sufficient by itself to complete level 7. The physical winner had nonterminal two-orange states before the final action, and failed siblings repeatedly reached two-orange or two-orange-plus-green arrangements that stayed NOT_FINISHED or led to gray/demotion when direct commits were tried.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical level-7 checkpoint transition, ACTION6(7,55) from a non-gray state with two left-side orange 5x5 blocks seated/contacting the upper-left and bottom-left blue blobs, the lower orange shifted right, advanced level_before=7 to level_after=8 with a broad 509-cell transition.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-7 failed siblings showed that playfield green/color14 markers can be created or shifted next to an orange by marker/orange relation clicks, but those two-orange-plus-green states did not solve by themselves; green-center, green/orange interface, blue-commit, and lower-orange follow-up tests generally failed by gray/demotion.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-7 failed siblings independently showed that diagonal or right-side two-orange setups are real but non-winning frontiers: routes with one orange near upper-right blue and one near lower-left blue, or upper/lower left two-orange arrangements plus green markers, repeatedly stayed NOT_FINISHED or grayed on direct blue/receptor commits.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A fresh direct click on the level-0 upper-right blue/color9-color3 target/core is sufficient to solve level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Direct upper-right/core clicks before route progression repeatedly failed, while later completions occurred only after lower-marker route progression."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 1 is solved by simply converting all four visible cyan pairs into magenta markers or by binary endpoint selection patterns.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and successful sibling remained unfinished after all cyan pairs were converted to magenta, failed siblings repeatedly observed the same insufficiency, and endpoint-only layouts failed before later staged construction solved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Creating a level-2 or level-3 intermediate color15 block, multiple color15 blocks, or the color11 4x4 is by itself terminal.",
+      "observed_levels": [
+        2,
+        3
+      ],
+      "limits": [
+        "These milestones were observed while levels 2 and 3 stayed NOT_FINISHED; successful routes required additional movement/blob positioning and a later final ACTION6."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 4 can be solved by clicking the top/header color11 or yellow block directly, by a single color15 touching the central blob, or by merely creating the color11 4x4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Header clicks were inert, single color15-in-blob contact stayed nonterminal, and in the physical winner color11 creation remained unadvanced until the subsequent ACTION6."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 5 is solved by merely constructing the top-preview-looking yellow/color11 block with a right-side light-magenta/color7 marker or crown, or by direct top/header/yellow/marker confirmation clicks.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Multiple sibling routes constructed the yellow+right-marker/crown relation while level 5 stayed NOT_FINISHED; top/header clicks were inert and direct playfield yellow/marker clicks shifted or degraded the relation rather than solving."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 6 top/header yellow target-like blocks are direct submit buttons, or ACTION7/RESET is a level-6 solve action.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Direct ACTION6 clicks on tested header target positions produced no visible grid change or no transition, while ACTION7/RESET were observed as recovery/restoration. All successful level-6 transitions were ACTION6."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 6 is solved by simply creating two playfield color11/yellow 4x4 blocks matching the two header yellow targets.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "The physical winner, successful siblings, and failed siblings all show two color11/yellow products as nonterminal intermediate states; completion required later geometry/final ACTION6, and many two-yellow states led to gray failures or inert tests."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-7 bottom strip/counter advancing is by itself the completion signal.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "Bottom-strip/counter cells changed on many non-winning ACTION6 actions in the winner and failed siblings, including inert/counter-only clicks; the strip's causal role remains unresolved and cannot be equated with completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "From level-7 two-orange states, direct clicks on empty or remote blue receptors are generally winning commit actions.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "The physical winner's right-side receptor tests after two left-side oranges produced gray failure and were undone, and failed siblings repeatedly found upper-left, upper-right, lower-right, and lower-left blue/receptor clicks from underprepared states caused gray/demotion or no transition rather than completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 7 top/header orange or green target-like shapes are direct submit buttons.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "Direct header/target clicks in tested failed sibling states produced no visible grid change or no level transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 or RESET is a level-7 solve/commit action.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "ACTION7 was observed as undo/recovery and RESET as restoration to an initial-like layout; the only successful level-7 transition was ACTION6 in the physical winner."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Creating a playfield green marker next to an upper orange, or directly clicking the green/upper-orange interface, is by itself the level-7 solve.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "Failed siblings created two-orange-plus-green states, but those states stayed NOT_FINISHED; direct green center, green/orange interface, or follow-up blue/lower-orange tests caused gray/demotion or other non-winning changes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pushing the level-7 red 7x7 into a blue blob, or merging two oranges into a red 7x7, is a confirmed winning route by itself.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "Failed routes moved red into upper-right or upper-left blue regions and one route merged two oranges into red, but these states remained NOT_FINISHED and later blue/green/red tests failed or grayed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 7 is solved by merely having two playfield orange 5x5 blocks matching the two header orange targets.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "The physical winner had earlier two-orange states that remained nonterminal before the final click, and failed siblings repeatedly reached two-orange or two-orange-plus-green states without level transition."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact final predicate distinguishes the physical winner's completing ACTION6 near (44,19) from sibling completions near (48,15): marker adjacency, overlap with the upper-right color3 block, a particular endpoint cell, or a broader target-region condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact yellow/blue spatial condition caused the physical winner to complete level 1, given that yellow creation and the prior yellow move into/against blue were nonterminal?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which part of the final level-2 ACTION6 transition is causal: the color11/yellow relation to one lower color9 blob, the remaining color15/purple relation to the other blob, a final validation click, bottom-strip state, or another visible feature?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact color11-to-lower-left-color9 spatial/click predicate completes level 3, given that color11 creation and earlier near-blob moves were nonterminal?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-4 spatial relation between color11 and the color9 blob satisfies the completion prerequisite: overlap, edge contact, covering specific cells, proximity, or a later validation click at a specific contact area?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact level-5 predicate unifies the four successful final stages, and why did the physical winner complete from a color12/orange upper-left setup followed by a lower-right click while siblings completed with yellow/color11-plus-marker/crown near the upper-left blob and final upper-left/adjacent clicks?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial relation between the two level-6 color11/yellow payloads and the two color9/blue blobs was required before the physical winner's ACTION6 at (23,21), and how should three agents' different final clicks be reconciled?",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What, if anything, is the completion relevance of sibling-observed two-orange-plus-green states, given that the physical winner report did not require a documented green marker state but failed siblings repeatedly treated green relations as plausible and nonterminal?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why did clicks on empty right-side blue receptors after the winner had seated the two left-side oranges produce gray failure rather than contributing to completion?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were both left-side orange/blue relations strictly necessary for the level-7 winner, or were they only the state reached by the winner before the successful final ACTION6?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact role did the light-magenta/green marker timing play in level 7: action timer, hazard, required green component, movable handle, or some combination?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the level-7 bottom strip/counter have any causal role in completion, or is it only visible action/progress bookkeeping? It advances on many non-winning ACTION6 actions and is not fully restored by ACTION7 in sibling observations.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the final click location ACTION6(7,55) itself essential, or did it merely select/validate the occupied lower-left orange/blue relation in the final pre-state?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the lower orange's right-shifted position in/along the bottom-left blue relation necessary for completion, or would another occupied lower-left orange/blue position also complete?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are level-7 gray/color2 demotion states pure failure frontiers, recoverable substages, or indicators of a violated predicate? Most shown gray states remained NOT_FINISHED and undoable, one branch reached GAME_OVER/reset, and no supplied trace completed through gray follow-ups.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 used a persistent lower 3x3 color15 marker; ACTION6 route clicks moved it along a lower-left to upper-right diagonal progression, and completion occurred only after sufficient progression and a later endpoint-region ACTION6.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 supported a staged ladder from color10 pairs to color6, color15, color11, then yellow creation and yellow/blue interaction; the physical winner's prior yellow/blue move was nonterminal and the following yellow-stage ACTION6 completed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 supported staged construction from color10/cyan endpoints to color6, color15, and color11; successful routes converged on a final stage involving color11 and remaining color15 material interacting with lower color9 blobs before final ACTION6, with exact spatial predicate unresolved.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 supported the construction ladder with an added moving color7 constraint; successful routes created color6, color15, and color11, moved color11 toward the lower-left color9 blob, and completed only after a later ACTION6 in or near the blob.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 had persistent bottom-strip changes, state-dependent ACTION7 undo/recovery, RESET restoration, moving color7 chevron hazards, inert top/header clicks, and nonterminal gray/color2 or color14 branches.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 started from side color6 pairs, moving color7 chevrons, a central color9 blob, and recovery controls. Valid side-pair ACTION6 clicks created color15 blocks; close/high color15 movement near the central blob could lead to color14 and then color11. In the physical winner, color11 creation in/touching the central blob was nonterminal and the next ACTION6 completed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 combined a moving color7 marker/crown, an active block ladder beginning color8/red to color12/orange and often onward to color11/yellow, persistent bottom-strip effects, ACTION7/RESET recovery, inert top/header clicks, and a supported final stage where successful routes positioned an active payload into/attached to/below/adjacent to the upper-left color9 blob before final ACTION6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 had a real ACTION6 construction ladder: color6/magenta pairs could become color15/purple blocks, color15 blocks could move and merge into color11/yellow blocks, and the lower-right color8/red payload could move or convert through color12/orange toward color11/yellow. Intermediate states were not automatically terminal.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Successful level-6 routes reached a late stage involving two color11/yellow payloads or color11 content and two color9/blue blobs before a final ACTION6. The physical winner completed after right color11 was around/against the right blob and left color11 moved upward, while siblings completed with different final click geometry; exact predicate remains mixed.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 6 also had persistent bottom-strip/counter changes, moving color7/light-magenta marker state, ACTION7/RESET recovery, recurrent gray/color2 failure states from unsafe clicks, and inert direct top/header target clicks.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 functioned as a state-dependent undo/recovery control for recent demotion/gray or even some non-gray state changes, restoring useful prior object arrangements without advancing the level. RESET restored the initial level-7 layout after bad branches or GAME_OVER in failed routes. ACTION7 and RESET were not demonstrated as level-7 solvers.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Unsafe ACTION6 clicks from partial one-orange, two-orange, green-marker, red, or blue-relation states often converted blue blobs and header target motifs to gray/color2 and demoted, split, or removed orange/red/yellow payloads. These gray/demotion states generally stayed NOT_FINISHED and were often recoverable by ACTION7, though one lower-left-blue branch reached GAME_OVER/reset.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The level-7 header/target display with orange and green shapes was visible state, but direct ACTION6 clicks on tested header green/orange target positions produced no visible grid change or no level transition.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 7 entry/reset layout visibly contained four large blue blobs, one playfield red 7x7 block, two lower-left yellow 4x4 blocks, multiple light-magenta marker shapes, and a header/target display with two orange 5x5 targets and green marker-like shapes. Available controls included ACTION6, ACTION7, and RESET.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION6 ticks often advanced the light-magenta marker shapes and bottom-strip/counter cells, including clicks that did not move a main object or did not complete the level. The causal role of marker timing or bottom-strip state remains unresolved.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Orange 5x5 playfield blocks can be moved by nearby relational ACTION6 clicks relative to blue blobs. In the physical winner, the lower orange was moved into and within/along the bottom-left blue blob and later shifted right before the final successful click; siblings also moved orange blocks into upper/lower blue relations, but many such states remained nonterminal or unsafe.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "One failed trajectory repeatedly showed that clicking the gap between two orange 5x5 blocks could merge them into a red 7x7 at different positions; those red-merge actions and subsequent red/blue or red/green tests did not complete level 7. This is a local mechanic/frontier, not a confirmed completion route.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Failed siblings showed that orange/marker interactions can create or reposition a playfield green/color14 marker near an upper orange while preserving two orange blocks, producing stable two-orange-plus-green frontiers. Those frontiers did not complete by themselves, and many green-center, green/orange interface, blue-commit, or lower-orange follow-up clicks caused gray/demotion.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The playfield red 7x7 block was active state. ACTION6 could move it, and in multiple routes it was transformed/converted/demoted into a second orange 5x5. In the physical winner, ACTION6(3,55) from the relevant lower-orange state shifted the lower orange and transformed the central red 7x7 into a second orange 5x5 near the upper-left blue blob.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The physical winner reached a non-gray late stage with two orange 5x5 playfield blocks on the left side, one seated in/near the upper-left blue blob and one in/near the bottom-left blue blob shifted right; the final ACTION6(7,55) from this state completed level 7. Failed siblings reached many related two-orange, two-orange-plus-green, or diagonal two-orange states that did not complete, so the exact spatial/click predicate is mixed.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 at or near the gap between the two lower-left yellow 4x4 playfield blocks removes both yellow blocks and creates one orange 5x5 block at their midpoint. This was nonterminal by itself but was part of the physical winner's route and was reproduced by failed siblings.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    }
+  ]
+}

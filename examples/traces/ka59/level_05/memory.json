@@ -1,0 +1,745 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ka59",
+  "level_index": 5,
+  "after_level": 5,
+  "card_count": 76,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 0, the physical winner's actual completion action was ACTION3, advancing level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across successful level-0 traces, completion is supported as a two-token/two-frame predicate; single-frame placement or bottom-row strip conversion alone was insufficient.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-0 siblings tested the simple pressure-plate idea: putting a token in the accessible left frame, selecting/deselecting it, or swapping which token occupied that frame did not open/remove the purple barrier or complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across successful level-1 traces, completion is supported as a four-piece/four-pad predicate involving the small 3x3, horizontal 6x3, vertical 3x6, and large 6x6 pieces in matching outline/pad regions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 1, the physical winner's actual completion action was ACTION1, the second consecutive ACTION1 after ACTION6 selected the final relevant component; the preceding action did not complete, while the second ACTION1 advanced level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 successful siblings independently strengthened the four-piece/four-pad completion model and showed the final completing piece/order can vary.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 2, the physical winner's actual completion was the second consecutive ACTION4 into/through the small square after both yellow pluses were seated; a prior ACTION6 on the square and the first ACTION4 contact did not complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across successful level-2 traces, completion is supported as requiring or at least occurring only after both yellow pluses occupy the two large plus outlines and the green ring is moved into/on the small square outline.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 successful siblings independently strengthened the three-socket completion model and showed the physical winner's final second ACTION4 from the left approach was not the only final-entry direction.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 3, the physical winner's actual checkpoint-producing transition was ACTION2 after the yellow plus was in the top plus outline, the lower green ring was in the lower square socket, and the active upper green ring had been moved into/near the upper-right square socket; earlier actions did not complete while that ACTION2 did.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across level-3 traces, completion is supported as requiring or at least occurring only after a three-target arrangement: yellow plus in the top plus outline, one green ring in the upper-right square socket, and the other green ring in the lower-right square socket.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 successful siblings independently strengthened the three-target completion model and showed the physical winner's final upper-ring ACTION2 was not the only completion route.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 4, the physical winner's actual checkpoint-producing transition was ACTION3 from a pre-final state in which the active ring had already been moved into/onto the right outline area at the region (51,27)-(54,30), after the right small fill had been displaced; that action advanced level 4 to level 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across level-4 successes, completion is supported as occurring only after a compound right-socket state: the large lower 12/13 block had been moved upward enough to route the ring, the small right 12/13 fill had been displaced, and the active ring had already reached a partial right-outline placement around the region (51,27)-(54,30); the following ACTION3 completed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 successful siblings independently strengthened the right-socket completion model: they replicated large-block relocation/route clearing, small right-block displacement, non-completing partial right-outline placement, and one more ACTION3 completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In observed level-5 states, ACTION6 on the yellow plus, top-right hollow square/socket, occupied socket/green, lower maroon block, or upper maroon block did not visibly move/select those objects and did not complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-5 completion trigger likely involved a specific physical movement or overlap relation near the top-right hollow square after yellow placement and right-side transfer, but the exact condition is unresolved because one agent did not complete while another did, and a failed sibling observed yellow plus seated plus green socket occupancy without completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Simple physical occupation of the top-right hollow square was not sufficient in tested level-5 states, including a failed route where yellow was already seated and the green was physically inside the top-right socket.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, the lower maroon/orange block acts as a horizontal shuttle that controls upper access: left/left-stopped relations enabled upper-left/yellow access, while right/right-stopped relations enabled upper-right access; moving the block itself did not complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 5, the physical winner's actual checkpoint-producing transition was ACTION4, advancing level 5 to level 6; the prior ACTION4 did not complete.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Manipulating or probing the upper maroon/orange blocks was not observed to be a completion condition in the supplied level-5 traces; tested contacts/clicks produced no visible upper-block translation, drop/transfer behavior, color-band changes, or no completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Yellow plus placement in the top-left black plus outline was not by itself sufficient to complete level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 failed siblings independently strengthened the lower-block endpoint-transfer model: left endpoint or left-shifted relations led to upper-left/yellow access, while right endpoint or right-restored relations led to upper-right access; central/right upward tests without the appropriate relation were blocked.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 failed siblings showed that ACTION6 was not a substitute for physical movement in tested states: clicking yellow, the top-right socket, an occupied socket/green, or maroon blocks did not solve or visibly move/select those objects.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 failed siblings independently confirmed that yellow-plus seating alone was insufficient; several reached a seated top-left yellow plus and remained on level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 failed siblings exposed dead-end and hazard boundaries: lower-right or far-right movement/pad/downward tests could be blocked or cause GAME_OVER/reset, and resets restored near-entry state rather than preserving yellow/socket progress.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Putting either one level-0 token in the accessible left socket/frame passively opens the purple barrier.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple sibling traces placed or swapped a token in the left frame, selected/deselected it, and still observed level 0 unfinished with the purple barrier present."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A selected token/piece on levels 0 or 1 can simply drive itself through separator barriers by direct directional movement.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": [
+        "Direct movement into the color-15 or divider barriers was blocked in multiple traces; successful separator crossing used inactive-piece push/teleport mechanics instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Bottom-row strip conversion is itself the objective on levels 0 through 5.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Bottom-row cells changed repeatedly on actions that left the relevant level unfinished, including movement, selection/click, blocked-looking, no-local-object-change actions, and setup actions before final completions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's exact final sequence on levels 1, 2, 3, or 4 is the only way those levels can complete.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "The physical winners did complete with their exact preserved transitions, but successful siblings completed the same levels with different final pieces, directions, action counts, or detours. The preserved physical lineage is historical, not universal advice."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the level-2 small square with ACTION6 is sufficient to complete the level, or ACTION6 selects yellow plus pieces on level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "In the physical winner, ACTION6 on the small square after both yellow pluses were placed caused no completion, and observed ACTION6 clicks on yellow pluses did not visibly select or move them."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The green ring occupying the small level-2 square outline is sufficient by itself, one-yellow-plus-plus-green-square is sufficient, or both level-2 yellow pluses are sufficient without the green square.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Traces reached those partial states and remained unfinished until the full three-socket arrangement was achieved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single level-3 green ring in the upper-right square socket, both green rings in the two square sockets while the yellow remains low, pushing yellow into the lower-right square area, or putting a green ring into the top plus outline is sufficient for level-3 completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Those partial/wrong-target states remained unfinished; successful routes instead required the yellow plus in the top plus outline plus both green socket conditions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, a selected active green ring can simply walk through or click/open the purple divider.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Direct ACTION2/ACTION1 into the divider left local positions unchanged in sibling/failed tests, and ACTION6 on the divider did not visibly transform it; successful crossing used inactive-ring push instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clearing or raising the large level-4 color-12/color-13 block, moving the ring to the upper-right, first pushing the small right fill, or the first partial right-outline ring placement is sufficient for level-4 completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The physical winner and successful siblings reached each of those partial states and remained NOT_FINISHED until the later right-socket ACTION3 transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Moving the level-5 lower maroon/orange block to a left endpoint, right endpoint, or into/against a lower gray pad is itself a completion condition.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Lower-block translations and endpoint states repeatedly changed access/transfer possibilities but left level 5 unfinished until other actions; direct pad/downward tests were blocked or dangerous in failed routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-5 upper maroon/orange blocks were visibly pushed open or moved as a confirmed completion mechanism in the supplied traces.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Tested contacts/clicks around the upper maroon/orange blocks produced no visible upper-block translation or completion; they caused drop/transfer behavior, color-band/counter changes, or no local object change. Untested upper-block roles remain open."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Simply moving the level-5 green ring into the top-right hollow square is sufficient for completion, even after yellow seating.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "One failed trajectory physically put the green inside the top-right hollow square while yellow remained seated and the level still did not complete; other failed traces also showed pre-yellow socket occupancy was insufficient. The physical winner completed only after a later, more specific top-right movement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Yellow plus placement in the level-5 top-left outline is sufficient to complete level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The physical winner and every failed sibling that reached yellow seating remained on level 5 after the yellow plus was moved into/aligned with the top-left outline."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Remote ACTION6 clicks on the level-5 yellow plus, top-right socket, occupied socket/green, or maroon/orange blocks solve the level or visibly select/move those objects in the tested states.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "ACTION6 tests across the physical winner and failed siblings produced no level completion and no local object move/selection in the tested states; visible effects, when reported, were bottom-row/counter changes."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact pixel-level centering or overlap is required for the level-0 two-token/two-frame completion predicate?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the bottom-row strip across levels: action/history indicator, move counter, constraint, or unrelated visual state?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule determines collision-push/teleport distance, stopping position, and destination across separator-like regions on levels 0, 1, and 3?",
+      "observed_levels": [
+        0,
+        1,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact pixel-level occupancy or centering is required for each of the four matching outline pads, given that post-completion frames are already level 2?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what exact green-ring relation to the small square triggers completion: full centering, crossing a border, a particular overlap from any side, or a hidden transition after two tile steps?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact contact geometry and stopping rule controls yellow-plus pushes, including wall-side pushes, vertical transfers across dividers, and whether a plus stops at an outline, edge, or lane?",
+      "observed_levels": [
+        2,
+        3,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, what exact socket occupancy criterion is checked for the green rings: center location, full 3x3 ring overlap, active/inactive status, or some other visible alignment?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact local arrangement of the active ring and right outline exists at the instant of level-4 completion, and what right-socket overlap distinguishes the non-completing partial placement from the following completing ACTION3?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact color-12/color-13 phase rule controls level-4 and level-5 maroon/orange block behavior, including when changes are only visual phase versus spatial transfer/launch conditions?",
+      "observed_levels": [
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact lower-block endpoint and actor-relation rule controls level-5 transfers to the upper-left and upper-right chambers, and why did some central/right attempts remain blocked while endpoint-aligned actions launched the ring?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was level-5 yellow plus placement formally required for completion, or incidental to the physical winner's route? The winner completed after yellow placement, and yellow-alone states did not complete, but necessity is not isolated by a successful sibling contrast.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 5, what exact spatial condition was satisfied by the final ACTION4? The prior ACTION4 changed visible elements without completing, while the final ACTION4 advanced to level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What distinguishes the physical winner's successful top-right sequence from a failed sibling's state where yellow was seated and the green was physically inside the top-right hollow square without completion: exact overlap, action direction, lower-block position, maroon/orange phase, or another state variable?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do the level-5 upper maroon/orange blocks have any untested formal role in the win predicate, or were the observed phase/drop/no-translation effects incidental route mechanics?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does ACTION6 ever have a local gameplay effect on level 5 under untested coordinates or phases, or are the supplied non-ring target clicks representative of a broader non-effect?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 used two movable green ring-like tokens. ACTION6 selected token centers; ACTION1/2/3/4 moved the selected token by 3-cell steps when allowed; direct selected-token movement through the purple separator was blocked; and active-token contact could relocate an inactive token across the separator while the pusher stayed on its side.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 completion is supported as a two-token/two-frame arrangement. Single frame occupancy, right-frame placement alone, left-frame pressure-plate tests, and bottom-row strip changes remained unfinished until the final two-token/frame relation was achieved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Across levels 0 through 5, a bottom-row dark/outline strip visibly changed cells to white/color-0 during many non-reset actions, including movement, selection/click, blocked-looking actions, no-local-object-change actions, and actions that did not complete the current level. Its gameplay role remains unresolved and should be separated from local object placement.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 completion is supported as a four-piece/four-pad arrangement: all four differently shaped green pieces had to be established in matching outline/pad regions. Partial one-, two-, and near-four-piece placements remained unfinished until the remaining displaced piece was restored or seated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 exposed four green pieces of distinct shapes with matching outline pads. ACTION6 selected piece centers, ACTION1/2/3/4 moved the selected piece in 3-cell steps when allowed, pad cells were occupiable/restoring regions, and selected pieces could not simply drive themselves through separators; inactive-piece push/teleport across separators was observed instead.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 used a single active green ring that moved by 3-cell steps; black/color-4 outline cells were traversable or occupiable/restoring; directional contact moved whole yellow pluses while preserving their plus shape; and observed ACTION6 clicks on yellow pluses, target centers, or outline centers did not select/move those objects or complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 completion is supported as a three-socket arrangement: both yellow pluses seated in the two large plus outlines and the green ring placed into/on the small square outline. States with only the green square, one yellow plus, one-yellow-plus-plus-green, or both yellow pluses without the green square remained unfinished.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 used two green rings, with ACTION6 on green centers changing which ring was active. Direct active-ring movement through the purple divider was blocked in tested states, but pushing an inactive green ring could send it across the divider. The yellow plus moved as a whole macro-piece under valid contact, and target outlines were occupiable/restoring regions.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 completion is supported as a three-target arrangement: the yellow plus seated in the top plus outline, one green ring in the upper-right square socket, and the other green ring in the lower-right square socket. Upper-square-only states, both-green-socket states with yellow low, green-in-top-plus alternatives, and wrong-shaped occupancy remained unfinished.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 completion is supported as occurring when the active ring continued leftward into the right hollow-square/socket area after the large lower block had been routed upward and the small right block had been displaced. In the physical winner and successful siblings, the partial ring state around the region (51,27)-(54,30) was still NOT_FINISHED and the following ACTION3 completed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 had a single active color-14/color-0 ring moving by 3-cell steps in open spaces, plus visible color-12/color-13 block/phase states. Repeated routing/contact moved the large lower 12/13 block upward into the top area and later displaced the small right 12/13 fill leftward, clearing/restoring the right hollow-square region; these setup changes did not immediately complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Observed ACTION6 clicks on level-5 non-ring/local target areas, including the top-right hollow square/socket, yellow plus, lower maroon block, upper-right maroon block, or occupied socket/green, did not visibly solve, select, teleport, or move those local objects in the tested states; when visible, effects were bottom-row/counter changes.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 5, the active green/white ring moves in 3-cell tile steps under directional actions when unobstructed. Ordinary movement, by itself, left the level unfinished, and special transfer relations were distinguishable from ordinary tile steps.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 5 has nonlocal visual state changes: maroon/orange block cells often cycle between colors 12 and 13, and bottom-row counter-like cells change from dark/off-black to white. These changes occurred during movement, blocked tests, and ACTION6 tests that did not complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The lower maroon block's horizontal endpoint relation controls non-ordinary transfer access. Left-shifted or left-endpoint states enabled transfers into the upper-left/yellow chamber; right-restored or right-stopped states enabled transfers into the upper-right chamber. Central or right-side attempts without the right endpoint relation were often blocked or remained lower-side.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 entry contains a lower-right active green/white 3x3 ring, a yellow plus in the upper-left area, a top-left black plus outline, a top-right black hollow square, two upper maroon/orange blocks, one lower maroon/orange block, gray walls/pads, and purple horizontal divider bands. Repeated sibling entry frames are treated as the same shared checkpoint observation.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower maroon/orange 6x6 block is horizontally pushable by side contact with the active ring. Pushing from the right side moves it left through large stops; pushing from the left side moves it back right, including toward a right-side gray stop. These translations did not immediately complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Several failed level-5 routes observed GAME_OVER or RESET restoring a near-entry layout, undoing yellow/socket progress. This is a local failed-route coverage/dead-end fact, not evidence for a win predicate.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Attempts near or under the upper maroon/orange blocks produced transfer/drop behavior, phase/color-band changes, or no local object translation in the tested states, rather than visible upper-block displacement or level completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The top-right hollow square/socket can be physically approached or occupied by the green ring, but simple socket occupancy was not sufficient in failed-route tests, including a state with the yellow plus seated. The physical winner completed only on a later ACTION4 after upper-right access and additional local movement near the square; the exact trigger relation remains mixed/unresolved.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The yellow plus is moved by active-ring contact: ACTION1 from below raises it into the top-left outline area, and ACTION3 from the right can shift it left so it visually seats in the black plus outline. Yellow placement alone left level 5 unfinished.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "g50t",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 46,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, changing the bottom-row strip is not by itself the immediate completion condition, because strip changes occur during ordinary movement, blocked actions, and ACTION5 transitions without advancing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In observed successful level-0 routes, ACTION5/replay timing let a gray or recorded top-route state hold/reconfigure the upper red control while the active avatar traversed the opened lower route and completed on a rightward move near the lower-right blue socket-like object.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner's verified level-0 completion event was its final ACTION4: level_before=0, level_after=1, completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION5 is a slot/timeline action rather than a final confirmation: it commits or switches a route, changes the top UI slots, resets the active block to the right-start/start-like position, and enables gray route replays during later actions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, blocked directional inputs can leave the main block position unchanged and still affect other visible state such as the bottom strip; failure to complete immediately does not imply the action had no observable effect.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, bottom-strip/meter changes are not the immediate completion condition: they occur during non-completing movement, blocked/no-op transitions, and setup actions, while completion occurs only on the final ACTION4 transition in the observed successes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION1, ACTION2, ACTION3, and ACTION4 act as up, down, left, and right movement inputs for the active hollow blue block when the destination lattice position is usable; the same inputs can be blocked in invalid directions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across all successful level-1 trajectories, the observed completion action was a final ACTION4/right input after the final active block had reached the upper-left gate/socket approach; earlier ACTION4 inputs in the same region could be setup movements and did not necessarily complete immediately.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The successful level-1 traces establish sufficient completion routes, but they do not prove that both ACTION5 recordings, every delay/hold, or the exact sibling action sequences are necessary or minimal.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 red structures are dynamic gates/triggers rather than fixed walls: active or replay overlap can deform, shorten, clear, restore, or reopen red regions, while other approaches remain blocked until the relevant timing state is present.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A three-stage level-1 cascade is sufficient in all observed successful routes: record or hold the right red cap/pad, use the opened lower route to alter or hold the left red/lower-left trigger region and record it, then route the final active block through the upper-left approach and finish with rightward ACTION4 movement in the socket/gate region.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 1 on the final ACTION4, after two preceding ACTION4 moves in the final left/socket approach did not complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Lower-left/left-red timing matters: premature final-gate ACTION4 attempts can remain blocked or even produce GAME_OVER, while sibling successes used waits, holds, or synchronization so the lower-left trigger replay was effective during the upper-left crossing.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Replay clones advance on later successful live movement actions, but tested blocked/no-op live actions did not advance the replay or did not replay blocked attempts as future controllable moves.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Direct approaches to the static upper blue socket from the top or middle/right side were blocked in sibling tests; successful access came through the synchronized upper-left gate/socket route rather than by dropping straight down from above or pushing in from the right/middle.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A fresh lower route is blocked before a right-red holder is active, while a replay/clone on the right red cap/pad enables later active traversal through the lower-right gate toward the lower-left trigger.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 from promising trigger/gate states was repeatedly observed as slot commit, reset, or wrap behavior rather than a final win confirmation.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A simple direct one-avatar descent down the level-0 left shaft is enough to reach the goal.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple level-0 traces show the active avatar reaching a lower-left red obstruction/dead-end and being blocked without completion when the red gate is not opened or held."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Pushing or occupying the level-0 upper red endpoint permanently opens the lower-left passage.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Winner and sibling traces show red configuration restoration or closing when the active avatar moves off the control or when ACTION5 is used in some states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row strip or meter is the immediate completion condition.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": [
+        "Both levels show many bottom-strip changes during non-completing movement, blocked/no-op actions, and ACTION5 transitions; completion occurred only on final ACTION4 transitions in the observed winners."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, recording blocked right attempts at the upper-left gate lets a gray clone later cross when the gate opens.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "A sibling route recorded blocked upper-left right attempts, then later opened the left trigger with the active block; the gray upper clone did not retry or cross through the gate."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, the lower route can be recorded first from a fresh/no-clone start and still reach the lower-left trigger.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Sibling traces show the lower route stalls at or beside the lower-right red gate when no right-red holder has opened that passage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, a direct top/left-shaft approach through the upper-left red gate is sufficient without the lower-left/left-red trigger timing.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The winner and sibling traces show ACTION4 at the upper-left/left red gate being blocked or causing only bottom-meter changes before the necessary red-timing setup."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, a single gray clone holding the right red cap/lower-right actuator is sufficient to open the upper-left gate and finish.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner directly tested a single-clone right-cap state without completion, and sibling traces reproduced that the upper-left gate remained blocked with only the right-red holder present."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, pressing ACTION5 on the lower-left pad, left-gate-adjacent state, or other promising setup is a final confirmation that completes the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Multiple trajectories show ACTION5 from such states committing, cycling, resetting, or wrapping slot state without a level transition; observed completions were final ACTION4 transitions."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial relation completes level 0 on the final ACTION4: overlap with the lower-right blue socket, entering a specific socket opening, adjacency, or another condition hidden by the immediate level transition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full semantic meaning of the bottom-row strip across levels: action budget, timeline/replay tick meter, route-recording indicator, or another persistent UI variable?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact replay update rule across levels: do gray clones advance only on successful live movement, how are blocked moves omitted or retained, and when do clones hold final positions versus disappear or wrap?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the precise red-trigger timing rule on level 1: does gate openness depend on current overlap, replay tick, route end holding, active-vs-replay identity, or the number of successful live movements?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are both level-1 ACTION5 recordings and the observed holds/delays strictly necessary, or are they one sufficient timing solution among shorter or differently synchronized routes?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Why did a mistimed level-1 left-gate crossing in one trajectory produce GAME_OVER while other mistimed or blocked attempts simply remained playable and unfinished?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact geometric relation between the active level-1 5x5 hollow blue block and the fixed upper blue U/C/socket triggers completion: partial overlap, full insertion, center alignment, or a specific post-ACTION4 stop?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 ACTION5-controlled slot/timeline state. ACTION5 changes top-left UI slots, can return or switch the active avatar to a start-like state, and can enable gray replay/clone behavior from recorded routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 relation between the active blue avatar and the separate lower-right blue C/socket-like object. Successful routes moved the active avatar through the opened lower route and rightward toward this object; the exact contact/overlap/adjacency geometry remains unresolved because the completion action loads the next level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 active hollow blue 5x5/ring avatar position in the maze corridors. Directional actions move it one coarse maze step when the destination footprint is passable; invalid destinations can block movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 bottom-row strip or meter state. Many non-reset actions, including blocked movement and ACTION5 transitions, change bottom-row cells; these changes are distinct from avatar movement and do not by themselves complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 red gate/snake configuration. Occupying or pushing the upper red endpoint/control reconfigures the red network and opens or shifts the lower-left passage; moving off it or using ACTION5 in some states can restore the closed configuration.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 ACTION5 slot/timeline state. ACTION5 records or commits the current route into a slot, changes top-left slot indicators, resets or restores the active block to a right-start/start-like position, and can produce gray replay routes on later actions; ACTION5 itself was not the observed final completion action.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 active hollow blue 5x5 block/ring position. The active block moves on a coarse lattice through right-side, lower, top, left-shaft, and final socket-approach routes when the destination footprint is usable.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 relation between the active 5x5 hollow blue block and the static upper-left/upper-middle blue U/C/socket-like component. All successful routes ended with the final active block moving rightward through the opened upper-left gate/socket region toward or into this blue component, but the exact final geometry is unresolved because the completion action transitions to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 blocked/invalid motion state. Directional inputs into walls, gaps, closed red gates, or unavailable passages can leave the board position unchanged; some such inputs still consume or mark the bottom strip and none of the cited blocked transitions complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 bottom-row strip/meter state. Many moving and blocked actions change bottom-row blue cells to off-white, so it is visible persistent state, but many such changes occur without completion and it is not by itself the verified completion signal.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 left red component state. Reaching or replaying the lower-left red pad/trigger or underside route alters the left red structure and can open/shorten the upper-left gate for the final active route, but the effect is timing-dependent and not permanent.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 completion/progress state. All observed successful level-1 trajectories advanced from level 1 to level 2 on a final ACTION4; earlier setup actions, blocked gate attempts, ACTION5 commits, and earlier final-approach ACTION4 moves did not complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 reset/start-like restoration state. RESET restores the entry-like board, meter, active block, and no-clone state in trajectories that used it; ACTION5 can also wrap or cycle back to a start-like state with active block at the right start and visible clones cleared in some slot contexts.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 right-side red component state. Moving the active block or a replay into the right red cap/pad deforms or reconfigures the right/lower red region and enables lower-route traversal in successful cascades; leaving or mistiming can restore or block the lower-right passage.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

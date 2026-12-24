@@ -1,0 +1,559 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "cn04",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 58,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 reorients or rearranges the active composite rather than translating it one step. ACTION5 changed local shape layout in every completed route but did not immediately solve the level in the cited frames.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 is not required for at least the physical winner route, because the physical winner completed level 0 without exercising ACTION6.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 0, ACTION1/ACTION2/ACTION3/ACTION4 act as directional movement controls for the active color-0/color-8 composite: up, down, left, and right respectively, when movement is available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final completing input for level 0 is not fixed to the physical winner's ACTION2: sibling successes completed on ACTION4 in one route and ACTION3 in another, while four routes completed on ACTION2.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Color-3/gray contact states are visible during target-area interaction but are not sufficient by themselves for immediate completion: several gray/contact frames remained NOT_FINISHED before later completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner transition for level 0 is the winner's own, not any sibling route. It completed after the sequence ACTION1, ACTION4, ACTION3, ACTION2, ACTION5\u00d73, ACTION4\u00d74, ACTION2\u00d77, with the final ACTION2 advancing level_after from 0 to 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the observed completed level-0 routes, completion occurred only after the active composite had been reoriented and translated into or through the vicinity of the lower-right color-14/color-8 target structure. This supports a broad target-area relational objective, but the exact spatial predicate is not isolated.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The top color-4 strip changes during level-0 play, with some actions converting cells to color 0 while the level remains active. The evidence supports it as a visible state/progress variable, but not as the solved condition by itself.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling level-0 routes demonstrate alternative successful terminal directions: one sibling completed on a final ACTION4 after a down-then-right approach, and another completed on a final ACTION3 after rotating near the socket and pushing left. These routes do not replace the physical winner lineage, but they show that the winner's exact final ACTION2 is not the only possible completing input.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 rotates or reorients the selected level-1 object and its attached red pads. Repeated rotations did not complete the level by themselves, but rotations were used before successful final placements.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 is a coordinate/state-dependent selection or toggle action in level 1: valid body or connected/exposed-terminal clicks can change the active white object and recolor the previous object, while red-pad/background/top-bar or otherwise non-target clicks may have no object-selection effect.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The supplied level-1 successful routes support a broad multi-piece connector-assembly objective: completion occurred only after multiple objects had been selected/repositioned/rotated and connector contacts or pad relations had been built, then a final movement of the blue/lower-right active object advanced the level. The exact hidden final predicate is still not isolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 1, ACTION1/ACTION2/ACTION3/ACTION4 translate the currently active white object up/down/left/right by one coarse grid step when not blocked; this applies after ACTION6 changes which object is active.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final completing input for level 1 is not universally the physical winner's final ACTION1: one agent completed on ACTION1, two others also completed on ACTION1 after different rebuild/assembly routes, while another completed on ACTION3.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After the lower-right active object had been selected, rotated, moved left four times, and then moved upward by ACTION1, the physical winner advanced level_after from 1 to 2 with completed_analyzed_level=True.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 red/color-8 pads act as visible connector/contact markers: moving compatible pad regions together can render gray/color-3 contact blocks, and moving/rotating away can remove or alter those gray contacts.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A single visible two-pad contact or one partial gray connector relation is insufficient to complete level 1 by itself. White/yellow, original/yellow, green/blue, and other isolated or partial gray contacts remained at level 1 NOT_FINISHED before later actions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The level-1 top color-4/black strip changes during many actions, including movements, rotations, selections, and some non-progressing actions. It is a visible state variable, but the evidence does not establish it as the completion condition by itself.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 sibling routes completed through different non-physical routes: one sibling used purple/original-to-yellow, green-to-yellow, then blue-to-green docking and completed on ACTION3; another rebuilt after a GAME_OVER/reset and completed on ACTION1; a third completed after reset, selecting/repositioning green, yellow, and blue, then moving blue upward on ACTION1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling traces show reset and recovery behavior on level 1: RESET restored the clean level-1 layout while staying on level 1, and one agent observed an unsafe movement plan causing GAME_OVER before a reset/rebuild route later succeeded.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 successful siblings provide detailed ACTION6 coordinate contrasts: background clicks can do nothing, top-bar clicks can affect only the top strip, body clicks can select/whiten colored objects, red-pad clicks can restore/toggle selected body colors, and active-body clicks can lock/toggle the original object purple/white.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Simple horizontal adjacency or near-contact between the moving color-8 part and the lower-right target is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner route reached a near/right approach state after ACTION4\u00d74 with the level still NOT_FINISHED, and sibling routes also recorded near-target states that did not immediately complete."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Red-on-red overlap or gray/color-3 contact by itself is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "One agent produced one and then two gray 3x3 contact blocks while level 0 remained NOT_FINISHED, and other routes showed transient color-3 states on non-completing approach frames."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The top-row strip conversion is sufficient by itself, or any single top-strip decrement solves the level.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": [
+        "Many actions converted top-strip cells while the level remained NOT_FINISHED in both levels; completion occurred later after spatial movement/reconfiguration/assembly."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 alone completes a level.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": [
+        "ACTION5 repeatedly reconfigured or rotated active objects while leaving both level 0 and level 1 NOT_FINISHED in immediate frames; later movement/assembly actions were required before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A simple selection chain through white/yellow/green/blue, or selecting the blue terminal, is by itself sufficient to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "One agent chained selections through multiple objects and made a green/blue gray contact without completing; another agent repeatedly activated or toggled blue/green contact states while the level stayed NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any direct original-piece docking onto one colored glyph is the level-1 solution.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "One agent tested exact yellow-left red-pad matches in two orientations, green docking variants, and an earlier blue pose; these produced gray/contact or overlap evidence but did not advance level 1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 physical winner's final ACTION1 is a universal final action for level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner completed on ACTION1, and other siblings also completed on ACTION1, but one sibling completed level 1 on ACTION3 after a different assembled state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Failed routes prove every mechanic they attempted was wrong.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "One failed route directly showed real local mechanics such as directional movement, rotation, gray contact creation, and ACTION6 transfer/activation, even though it never reached the correct final completion predicate."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The original/color-11 or color-11/color-14 partial contacts in the physical level-1 winner were individually sufficient for completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "In one trajectory, the original/color-11 contact appeared while the level stayed NOT_FINISHED, and the additional color-11/color-14 alignment also left the level on level 1 before the later lower-right rotation/translation/final ACTION1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 while a gray contact is present confirms, locks, or solves that contact.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "One agent applied ACTION5 while a white/yellow gray contact was present; it rotated the active object, removed the gray pads, and left the level NOT_FINISHED. Other rotations similarly changed orientation without immediate completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Two simultaneous but disjoint gray connector pairs are sufficient to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "One agent built simultaneous purple-yellow plus green-blue gray connector pairs and still did not complete; the remaining relation appeared unjoined before later reset/rebuild and a more elaborate successful route."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single white/original-to-yellow two-pad gray contact is sufficient to complete level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Multiple trajectories created a white/original-to-yellow or equivalent two-pad gray contact while the level remained level 1 NOT_FINISHED; some later movement/rotation removed or altered the contact."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial relation, orientation, or overlap state caused the last ACTION2 to complete level 0, given that the preceding final ACTION2 moves remained NOT_FINISHED?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exactly does the transient color-3/gray state represent, and when does it become relevant versus merely indicating a non-winning contact or overlap?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the causal role of the top-row color-4 strip across levels: action counter, progress meter, cost display, undo/status indicator, or part of some completion predicate?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What was the exact final winning frame immediately before or at the level-1 transition, including the final lower-right/blue object contact geometry?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the early lower-right-object selection and upward move in the physical winner necessary for the successful final state, or was it exploratory state change that remained compatible with success?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact hidden condition was checked: a specific final geometry, a count/location of gray contacts, a graph of matched connectors, all-red-pad satisfaction, or another state predicate?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact coordinate/state preconditions determine ACTION6 behavior in level 1, including direct body selection, contact transfer, red-pad no-op/restoration, top-bar-only changes, and active-body purple locking?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which level-1 contacts are required simultaneously for completion, and which are incidental positional feedback? In particular, how should the purple/original-yellow, yellow-green, and green-blue/blue-final relations be reconciled across four trajectories?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What minimal reset-to-completion route exists for level 1, given that supplied successes include exploratory tests, reset/rebuild phases, alternate final directions, and non-solution actions before their successful suffixes?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 is a non-directional/coordinate action with state-dependent visible effects in sibling routes. In several tested states it changed only a top-strip cell or no main object cells; in one route it toggled the active color-0 body to color 12 and a later ACTION6 toggled it back, while level 0 still did not complete immediately.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Completion is observed as a level transition from level 0 to level 1 with completed_analyzed_level=True and a full-board redraw into the next level. This occurred in all six completed level-0 trajectories, although the final action direction differed across routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active color-0/color-8 composite has a position state controlled by directional actions: ACTION1 moves it upward, ACTION2 downward, ACTION3 leftward, and ACTION4 rightward in block-like steps when movement is available.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The lower-right color-14 structure and nearby fixed color-8/red-pad regions remained visually stable through pre-completion movement/reorientation phases until the level-transition frame replaced the board.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A transient color-3/gray contact-like state can appear when movable color-8/red contact blocks interact with the lower-right pad/socket area. It appeared during non-completing approach frames and was reversed or changed before later completion, so gray contact alone is not a proven completion predicate.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 checkpoint-entry layout shows a mostly color-10 background, a top-row color-4 strip, a left movable-looking color-0/color-8 composite, and a separate lower-right color-14 structure with nearby color-8 pads/blocks.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION5 changes the active composite's internal arrangement/orientation without acting as a simple one-step translation. In observed states it rearranged or rotated the color-0/color-8 shape and did not immediately complete the level by itself.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The top-row color-4 strip is a visible changing state: on some actions, single strip cells convert from color 4 to color 0, generally progressing along the strip. These conversions repeatedly occurred while level 0 remained NOT_FINISHED, so the strip's causal role is unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The active movable object is rendered color-0/white. ACTION6 changes or toggles active identity in a coordinate- and state-dependent way: body or connected/exposed terminal clicks can make another object active while the previous active object reverts to its stored color or to purple/color-15; red-pad/background/top-bar or otherwise non-target clicks may no-op, affect only the top strip, or toggle/deselect.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Red/color-8 pad blocks move and rotate with their owning objects. When compatible red pads from different objects coincide or align, visible gray/color-3 contact blocks can appear; these contacts can be reversible or persist through later selection/movement, and they are not sufficient as isolated contacts for immediate level completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-completion/status variable stayed at level 1 and NOT_FINISHED through many selections, movements, rotations, and partial gray contacts. Successful trajectories then advanced from level 1 to level 2 on a terminal movement action after more elaborate connector arrangements; failed trajectories remained level 1 NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The selected active object has a grid-position state. ACTION1 moves it upward, ACTION2 downward, ACTION3 leftward, and ACTION4 rightward in one coarse 3-cell/block step when movement is available; movement applies to whichever object is currently active.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 entry layout shows a color-12/orange background, a top color-4/black strip, an initially active upper-left color-0/white object with red/color-8 pads, and separate upper-right color-14/green, lower color-11/yellow, and lower-right color-9/blue objects with red/color-8 pad components.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION5 rotates or reorients the selected active object, changing its occupied cells and the positions of its attached red pads. Rotations alone were repeatedly non-completing, but successful routes used rotations before final connector placement.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Sibling traces show RESET restores the original level-1 layout while remaining on level 1, and one successful sibling observed a GAME_OVER from an unsafe movement plan before reset/recovery. This is a route-management state, not evidence of the completion predicate.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The top-row color-4/black strip changes during play, with individual cells turning color-0/white during movements, rotations, selections, and even some non-progressing actions. Its exact timer/progress/status meaning remains unresolved and is not established as an immediate completion predicate.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

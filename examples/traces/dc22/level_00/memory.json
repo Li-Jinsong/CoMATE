@@ -1,0 +1,318 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "dc22",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 33,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row 0-to-3 marks are visible action/status traces, not a direct level-completion signal; their exact gameplay role, if any, remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 completion is associated with routing the movable green/color-14 2x2 avatar through the configured left-side path into the upper goal area near the yellow/color-11 marker; all successful visible routes completed on a final ACTION4 from that late upper-route context.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Configured solid colored route pieces are traversable terrain for the green/color-14 avatar. The route mechanic is movement through configured blue/color-9, red/color-8, maroon/color-13, and gray segments with underlying colors restored as the avatar moves, rather than merely setting static colored pieces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1, ACTION2, ACTION3, and ACTION4 are directional controls for the movable 2x2 green/color-14 avatar rather than selectors for other colored objects; valid moves are 2-cell steps and blocked moves may produce no main-board movement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 presents a split 64x64 board: a left play area with upper blue/yellow, middle red/maroon, and lower green/light-gray assemblies, and a right panel with two large colored silhouette/control regions separated by a vertical seam. The shared checkpoint-entry frame is treated as one common initial observation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 clicks on small left-side objects, the green avatar, yellow marker, maroon/red pieces, nearby floor, seam, or right-panel outline cells were not observed to select another controllable object, configure the main route, or complete the level in the tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The large right-side colored regions are actionable controls/toggles for corresponding left-side colored route pieces, not passive decoration and not direct completion buttons.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Static lower-pad positions, yellow-relative center alignment, and red/blue target toggles without traversing the configured path were insufficient to complete level 0 in tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Right-side control activations are visibly useful for configuring traversable route states, but the exact minimal required toggle sequence and which retoggles are necessary are not isolated by the available traces.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "RESET behavior was observed in sibling traces: it restored the visible puzzle toward the initial state after extended attempts or GAME_OVER, while at least one failed trace reported the cumulative non-reset action count did not simply reset to zero.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Sibling attempts supplied broad negative coverage for static-code models: all-nine lower-pad placement sweeps, center/yellow-alignment tests, and red/blue target cycles did not complete the level unless followed by actual colored-route traversal.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four non-winner successful trajectories independently reproduced the same high-level completion pattern: after configuring colored routes and moving the green avatar through the upper path, the final successful transition was ACTION4 from level 0 to level 1. This strengthens the Level 0 completion predicate but does not replace the physical winner lineage.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clicks on right-panel outline, seam, or non-fill/notch areas were tested in sibling routes and did not behave like the colored-fill controls; observed effects were no main-board change or only bottom-row status changes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "One sibling success route observed a GAME_OVER after clicking the blue/right-lower control while green was high in a red/upper-bridge context, but other successful trajectories clicked the blue control late in different states without GAME_OVER; the hazardous context is unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The lower green pad is solved by the avatar's final position alone, including simply matching the yellow marker's relative center position.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple trajectories visited lower-pad positions or tested center/yellow-alignment states without completing level 0; successful routes required leaving the lower pad and traversing configured colored routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking small left-side objects such as yellow, green, maroon/red pieces, floor, seam, or right outline pixels is the main interaction that configures the route or selects a different movable object.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Across trajectories, these clicks produced no main-board change or only bottom-row marker changes, and directional controls continued to move the green/avatar piece."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every right-side retoggle observed in the physical winner is proven necessary.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The winner and siblings establish that toggles change route states and can enable traversal, but none of the supplied traces isolate a minimal route by removing or reordering each retoggle."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A tested 3x3 silhouette/glyph code or checker-derived click pattern on the green pad solves the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The failed trajectory tested silhouette-derived and checker-derived pad click/movement patterns after relevant red/blue states, and none advanced the level; successful sibling routes instead used traversal through colored route pieces."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Entering the lower solid blue/color-9 block or reaching the top of the red vertical route alone completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Sibling traces show entry into lower solid blue and upward traversal to red/upper regions while level 0 remained NOT_FINISHED; completion occurred only after later upper-route movement toward the goal area."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The right-side colored regions are direct submit/win buttons.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Right-side colored clicks repeatedly changed board state while level_after remained 0; completion occurred later on movement ACTION4 after path traversal."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "When the avatar occupies a path region affected by a control toggle, does the toggle fail, defer, become unsafe, or depend on the occupied cells?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Under what exact conditions does a blue/right-lower control click cause GAME_OVER versus safely reconfiguring the upper/lower blue path?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the bottom-row 0-to-3 marker have any gameplay effect, or is it only an action/status trace?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the complete passability table for gray, blue/color-9, red/color-8, maroon/color-13, checker-pattern, dark, and occupied cells under each control state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which right-side control activations and retoggles are strictly necessary, and what minimal ordering configures a valid route?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final board location, overlap, or contact condition caused the final ACTION4 to advance from level 0 to level 1?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Movable 2x2 color-14/green avatar position on a 2-cell lattice. ACTION1/ACTION2/ACTION3/ACTION4 move it up/down/left/right when the destination is passable; movement swaps the avatar with the underlying terrain, and blocked moves can leave the avatar in place.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Many non-reset actions change one or more bottom-row cells from color 0 to color 3. This marker can change during movement and coordinate-click actions, can be the only visible change for inert clicks, and did not by itself complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-completion state remained level 0 / NOT_FINISHED through many movements, target toggles, and local clicks. In all successful routes, completion occurred on a final ACTION4 after the avatar had been routed into the upper path/goal area; the failed route never advanced beyond level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION6 on the lower/right color-9 target, described by sibling reports as the blue target, toggles corresponding left-side color-9/blue path areas between upper-solid/lower-checker and upper-checker/lower-solid configurations. The click itself does not immediately complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Passability depends on terrain and configured path state: lower light-gray terrain is initially passable, non-passable boundaries or inactive/checker/dark areas can block movement, and after right-side control activations the avatar can traverse solid colored path cells including blue/color-9, red/color-8, maroon/color-13, and upper/lower gray route cells while retaining its 2x2 form.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The first ACTION6 click on a right-side colored fill/control can clear or darken the white outlines around the large right-side silhouettes. Separate clicks on outline, seam, or non-fill areas were not observed to toggle the mechanisms or complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION6 on the upper/right color-8 target, described by sibling reports as the red target, changes a corresponding left-side color-8/red route arrangement. Repeated clicks toggle that route between bridge-like horizontal and vertical/stacked configurations in sibling traces; in the winner trace it caused a remote reconfiguration involving right-side outline cells and left-side color-8/terrain cells.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

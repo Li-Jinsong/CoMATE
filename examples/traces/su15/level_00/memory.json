@@ -1,0 +1,282 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "su15",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 29,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "ACTION7 did not itself complete level 0 in any supplied trace. It can act undo-like for a recent marker placement in some states and as a no-op in others; whether it is ever required for an optimal or minimal completion route is unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 exposed ACTION6, ACTION7, and RESET; ACTION6 was used with coordinates, while ACTION7 was used as a non-coordinate action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Bottom-row color0 depletion is a visible, persistent side effect of many ACTION6 submissions, but the supplied traces do not establish a required depletion count or threshold for completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A direct ACTION6 click on the upper-right blue/color9-color3 core or endpoint region before sufficient lower-marker route progression is insufficient: it did not complete the level and did not persistently move or damage the upper object in the tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Endpoint-family coordinates are state-dependent: coordinates near the upper-right target failed before route progression but completed after the lower marker had been advanced along preceding route points. The winning physical route completed at about (44,19), while some sibling successes completed at about (48,15).",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clicking the current lower marker itself, a far-ahead route node, or a target-area coordinate while the marker is still far away does not substitute for ordered reachable-route progression; those tested clicks left the marker unmoved and level unfinished, usually with only meter/transient effects.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The final winning ACTION6 transition advances the level and causes broad frame replacement/redraw, so the visible trace does not isolate the exact local object transformation at the instant of completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 can move the lower 3x3 color15 marker when the clicked coordinate is a reachable/local route or nearby valid position from the marker's current state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported level-0 completion pattern is to advance the lower color15 marker stepwise along the diagonal route toward the upper-right color9/color3 target area, then perform a final ACTION6 near/at that endpoint region. All successful trajectories completed only after such route progression, not from a fresh direct target click.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Some successful sibling routes used ACTION7 only as an ineffective/no-visible-change detour after early probes, and still completed later through ACTION6 route progression.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Completing or visually extending the gray diagonal path alone, without moving the lower marker through the route, is sufficient for level completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "After ACTION7 converted the former plus into a gray dot and restored the lower marker in sibling traces, the level remained unfinished and subsequent direct blue/body activations still failed until route progression was performed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the current lower color15 marker directly is how to advance it or complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Direct lower-marker clicks in tested states did not move the marker or complete the level; persistent effects were absent or limited to bottom-row depletion/transient animation."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 is a general full undo that restores all prior effects, including bottom-row depletion, or directly solves the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "ACTION7 could restore marker placement in some pending states but did not restore already-lost bottom-row cells in observed cases, sometimes produced no visible change, and never completed the level in the supplied traces."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A fresh direct click on the upper-right blue/color9-color3 target/core is sufficient to solve level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Direct upper-right/core clicks before route progression repeatedly failed across successful traces, while later completions occurred only after lower-marker route progression."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking the static upper color15 block is a solving action or moves the lower marker.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Sibling tests on the upper color15 block caused no visible grid change and did not complete the level in the tested states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any gray route/endpoint coordinate can be clicked from any distance to move the marker or solve.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Far-ahead route/endpoint clicks failed when the marker was still lower on the route, while nearer or state-appropriate route clicks moved it later."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact legal movement rule for ACTION6 target coordinates: maximum distance, required relation to the marker's 3x3 footprint, allowed target colors, and whether route dots can be skipped?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final predicate distinguishes the physical winner's completing ACTION6 at about (44,19) from sibling completions reported at about (48,15): marker adjacency, overlap with the upper-right color3 block, a particular endpoint cell, or a broader target-region condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the final broad frame change encode only a transition to the next level, or also a local transformation of the upper-right target/marker contact before the redraw?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the bottom-row color0 depletion a required resource threshold, a shot/move cost, or only a visible side effect of many ACTION6 interactions?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was ACTION7 ever necessary for completion, or was it only an exploratory undo/no-op detour in these successes?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6's persistent effect depends on current marker state and target reachability. Nearby/upcoming route positions moved the lower marker; clicking the current marker, far route/target positions too early, the upper object/core before progression, or the static upper color15 block generally did not move the lower marker or complete the level in the tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 is state-dependent. When used immediately after certain lower-marker moves, it restored or reversed marker placement while leaving some prior side effects or route cells changed; when used without such a pending moved-marker state, it produced no visible change in tested routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "A bottom-row color0/white strip changes persistently during many ACTION6 submissions, usually by two rightmost remaining cells changing from color0 to color5/background. This happened alongside both productive marker moves and many non-solving clicks, while ACTION7 and some no-op targets did not show the same decrement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-completion state remained level 0 / NOT_FINISHED through multiple marker-movement route steps, then changed to level_after=1 and completed_analyzed_level=True on a later ACTION6 after sufficient route progression.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower marker's progression along the diagonal color3/gray route is a persistent board state. Repeated ACTION6 clicks at successive route positions moved the marker up/right; intermediate route steps stayed on level 0, while a later endpoint/near-target click after progression completed the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Persistent position of the lower movable 3x3 color15/purple marker. ACTION6 at reachable lower cross/path/local route positions moved this marker by clearing its old 3x3 location and placing a 3x3 color15 block at or around the clicked valid position.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The upper 3x3 color15 block in the top band was visually separate from the movable lower color15 block. In tested sibling states, ACTION6 on this upper block caused no visible grid change and did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Many ACTION6 clicks produced multi-frame transient color0/white ripple or impact animations around the clicked area. These transient frames could be much larger than the final persistent board change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

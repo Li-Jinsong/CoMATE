@@ -1,0 +1,450 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tu93",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 47,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION2 is not an unconditional completion command for every observed state: in the winner route, ACTION2 after only the first ACTION4 remained nonterminal, while the final ACTION2 completed from the reached pre-final state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "From the initial level-0 frame, ACTION4 moves the movable color-9/color-4 marker rightward/eastward and leaves the level unfinished.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row color-6 strip reliably changes during movement, but whether it is a progress meter, timer, movement artifact, or part of the completion condition is unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 completion is supported as a navigation task involving moving the marker through the maze-like grid toward the lower-right color-14/green 3x3 target-like object; the exact contact or coordinate predicate remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The exact observed level-0 successful non-reset route was ACTION4, ACTION2, ACTION2, ACTION4, ACTION1, ACTION4, ACTION2, ACTION2, ACTION3, ACTION3, ACTION2, ACTION4, ACTION4, ACTION2, ACTION4, ACTION1, ACTION4, ACTION2, with the final ACTION2 completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Ordinary nonterminal moves in the winner route produced small local frame deltas, while the completion transition was visually and structurally distinct, changing 733 cells and introducing a large display change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three failed sibling trajectories provided reset/initial-frame or inspection coverage but no benchmark-visible ACTION1, ACTION2, ACTION3, or ACTION4 gameplay effects after initialization, so they should not be counted as independent support for movement-control mappings.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two failed sibling routes independently tested the one-action route RESET then ACTION4. Both observed the marker move rightward and the bottom-row strip change, but neither completed the level. This is evidence that one initial ACTION4 alone is insufficient, not evidence that ACTION4 is useless.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1 is not an unconditional win command on level 1: from the entry/lower-left node it moves the block upward without completing, from below the 8/15 block it clears that block without completing, and only from the final upper-right approach state does it complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row color-6 strip is a recurring visible state dimension across level 1 actions and reset, but current traces do not determine whether it is a move counter, timer, animation meter, resource, or completion-related condition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Entering/overwriting the color-8/color-15 block from below is a visible progress step but is not itself the completion predicate; the level remains NOT_FINISHED immediately afterward.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Simply moving up to the upper corridor and continuing right into the color-8/color-15 region is not sufficient for completion; in every supplied successful trajectory that tried it, the direct upper-lane rightward approach caused GAME_OVER and required RESET before the later solution.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The replicated successful level-1 post-reset route is ACTION1, ACTION4, ACTION4, ACTION2, ACTION4, ACTION4, ACTION1, ACTION4, ACTION4, ACTION1. The last ACTION1 completes analyzed level 1 and advances to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After clearing the 8/15 block and moving right twice, ACTION1 from the far-right approach position completes level 1. The visible layout and crop support this as an upward move from directly below the upper-right color-14 block, but the exact contact/overlap predicate remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The successful level-1 route uses a lower-corridor detour to position the moving 9/4 block below the 8/15 block; ACTION1 from below overwrites/removes the 8/15 block without immediate completion, after which the route can continue right.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In three level-1 sibling trajectories, ACTION4 from the lower-left start/lower lane did not move the 3x3 9/4 object or complete the level, but still changed the bottom color-6 strip. This contrasts with ACTION4 moving right when the object is on a connected upper or lower corridor.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "In two level-1 sibling trajectories, ACTION3 from the lower-left/lower-lane position did not visibly move the 3x3 object or complete the level, but it still changed the bottom color-6 strip. The general ACTION3 movement mapping remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION2 is an unconditional win command independent of board state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the winner route, an earlier ACTION2 did not complete the level, while a later ACTION2 completed only after the intervening navigation sequence reached a different pre-final state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single ACTION4 from the initial state immediately solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner's first ACTION4 and two failed sibling one-action ACTION4 attempts all left the level in NOT_FINISHED state while changing the frame."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION4 from the initial state has no observable effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "ACTION4 visibly moved the color-9/color-4 marker cluster rightward and changed a bottom-row color-6 cell to color 0 in replicated traces."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The color-8/color-15 block is simply an impassable wall that cannot be occupied.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Multiple trajectories show ACTION1 from directly below the 8/15 block replacing it with the moving 9/4 block while play continued."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, continuing straight right along the upper corridor after moving up is a safe or completing route.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The direct upper-corridor/rightward approach to the 8/15 block caused GAME_OVER rather than completion in the physical winner and every successful sibling that tested that approach."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, clearing or entering the color-8/color-15 block from below immediately completes the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The ACTION1-from-below interaction visibly overwrote/removed the 8/15 block but left the state NOT_FINISHED before later rightward moves and the final ACTION1 completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Blocked or no-main-object-movement actions have no observable level-1 effect.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Sibling traces show blocked/no-object-movement ACTION4, ACTION3, and ACTION1 cases still changed the bottom color-6 strip while leaving the main 3x3 object stationary and the level unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION1 is an unconditional win command on level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "ACTION1 from the entry/lower-left position only moved the object upward without completion, and ACTION1 from below the 8/15 block cleared that object without completion; only the final ACTION1 from the later upper-right approach state advanced to level 2."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which parts of the 18-action level-0 winner route were necessary, and which were merely the concrete path taken by the winner to reach the completing state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate triggered completion: overlap with the lower-right target-like object, entry into a target tile, adjacency, or some other route-state condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the gameplay meaning of the bottom-row color-6 strip that changes during movement and reset across levels 0 and 1?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the full action-to-direction mappings and blocked-move behaviors for ACTION1, ACTION2, ACTION3, and ACTION4 from controlled comparable states? Level 1 strengthens ACTION1=up, ACTION2=down, ACTION4=right in tested connected positions, but ACTION3 remains unresolved except for blocked/no-motion lower-left tests.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 1, was clearing/overwriting the color-8/color-15 block strictly required for completion, or is it only part of all supplied successful routes?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 1, what exact completion predicate is satisfied by the final ACTION1: contact with the color-14 block, overlap/entry into its node, adjacency from below, reaching a coordinate near it, internal orientation, or another route-state condition?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "On level 1, what exact rule distinguishes the GAME_OVER side/rightward approach to the 8/15 block from the safe upward-from-below replacement: approach direction, facing/internal marker orientation, line of sight, a scripted enemy response, or another spatial relation?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the internal color-4 cell position/orientation affect valid movement, the 8/15 hazard interaction, conversion of colored blocks, or the final completion transition?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The bottom-row color-6 strip is a visible state dimension that changes during movement. The initial ACTION4 changes the far bottom-right cell from color 6 to color 0, and later nonterminal winner moves also decrease visible color-6 counts by 1 or 2.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Completion state changed only on the winner's final ACTION2 from the reached pre-final route state: level_after became 1 and the frame transition changed 733 cells, unlike ordinary local marker moves.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "RESET establishes level 0 in NOT_FINISHED state with ACTION1, ACTION2, ACTION3, ACTION4, and RESET available. The visible level-0 frame is a 64x64 maze-like grid with a movable color-9/color-4 cluster near the upper-left start area, a color-14/green 3x3 target-like object near x=45..47,y=45..47, and a full bottom row of color 6.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The color-9/color-4 marker cluster has a persistent board position. From the initial frame, ACTION4 relocates the cluster rightward/eastward from the start region to approximately x=21..23,y=15..17, clearing its old cells to color 0 and filling destination color-0 cells with the same marker colors.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Nonterminal navigation moves can visibly change the frame while preserving level 0, NOT_FINISHED state, and completed_analyzed_level=False. The winner's first 17 non-reset actions were nonterminal, and the one-ACTION4 failed siblings also remained unfinished after their visible move.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The visible maze admits a coarser tile-position abstraction: after the winner's first ACTION4, the movable marker was observed at tile row 0, column 2 while the lower-right target-like object was at tile row 10, column 10.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The bottom-row color-6 strip changes during level-1 non-reset actions, commonly converting one or two right-side color-6 cells to color 0. This can occur on normal movement and also on blocked/no-main-object movement. RESET after GAME_OVER restores the visible bottom row. Its exact gameplay meaning remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The color-8/color-15 block has an approach-dependent interaction. Side/rightward contact from the upper lane caused GAME_OVER, but positioning the moving 9/4 block below it and applying ACTION1 overwrote/removed the 8/15 block, placed the moving 9/4 pattern in its former area, and left the level NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 completion occurs on an ACTION1 after the route has cleared/overwritten the color-8/color-15 block from below and moved right twice toward the upper-right color-14 area. The final ACTION1 advances level_before=1 to level_after=2 and produces a large next-level redraw; earlier ACTION1 uses in the same level do not complete.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 starts in NOT_FINISHED state with the same basic action set and a visible board containing a mostly color-5 field, color-0/color-2 path structure, a movable 3x3 color-9 block with one color-4 cell at the lower-left node around the region (12,33)-(15,36), a color-8 block with one color-15 cell around the region (36,27)-(39,30), a color-14 block around the region (48,21)-(51,24), and a bottom row of color 6.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The internal color-4 cell within the moving 3x3 color-9 object changes visible position with movement direction: after upward movement it appears near the top-middle, after rightward movement on the right side, and after downward movement in the lower-middle in sibling traces. Whether this internal orientation affects hazards or completion remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The 3x3 color-9/color-4 block has a persistent lane/node position. In tested connected positions, ACTION1 moves it upward, ACTION2 moves it downward, and ACTION4 moves it rightward while old occupied cells become color 0 and the destination 3x3 region becomes color 9 with one color-4 cell. These ordinary moves usually preserve NOT_FINISHED until the final winning context.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After the color-8/color-15 block is removed/replaced from below, ACTION4 can move the 9/4 block farther right through the former upper route without immediate GAME_OVER. In the clearest crop, two right moves place the moving block directly below the color-14 block while the level is still NOT_FINISHED.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The direct upper-corridor/rightward approach toward the color-8/color-15 block causes GAME_OVER rather than completion. In GAME_OVER, the moving block is removed or consumed, color-15 disappears or changes with color-11 appearing in several traces, available actions collapse to RESET, and RESET restores the entry-like board.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

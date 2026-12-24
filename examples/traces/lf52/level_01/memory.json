@@ -1,0 +1,550 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "lf52",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 58,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0's main board interaction behaves like a peg-jump mechanic: ACTION6 selects a legal green source, shows a highlighted landing, and ACTION6 on the highlighted landing moves the green to the landing while removing the jumped-over occupancy.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint for level 0 was produced specifically by the physical winner's ACTION6 at (43,44), from the immediately prior selected right-column state with a color2 target near the lower right-column landing, advancing level 0 to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner's level-0 final coordinate near (43,44) is not the only successful completion endpoint for level 0; sibling routes completed on other final highlighted landings.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The abstract level-0 win predicate is likely related to reducing the green components to one remaining peg via legal jumps, but the exact post-final level-0 board is not directly visible because the final click immediately transitions to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across successful level-0 routes, the solve path from the five-component start is consistent with four resolved legal jumps, reducing through five, four, three, and two green components before the final landing click advances to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, ACTION6 clicks on ordinary background, unhighlighted slots, or non-preview coordinates are not equivalent to clicking a legal highlighted landing: such clicks either made no board change beyond the top-row trace or entered a non-winning modal/purple state.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, ACTION3 and ACTION4 were specifically tested by sibling routes and did not move selected pegs, confirm landings, alter the board, or complete the level in the tested contexts; they only advanced the top-row trace.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 0, the opposite/leftward first jump from the initial adjacent top pair is a demonstrated dead-end or non-solving branch: it did not complete the level and produced the modal/purple restore state in multiple sibling routes.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 retains the ACTION6 peg-jump interaction: a legal source click selects a green peg and highlights a landing, and a second ACTION6 on the highlighted landing executes the jump and removes the jumped-over green.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION1/ACTION2/ACTION3/ACTION4 act as constrained rail movement controls for the yellow/orange vehicle when a corresponding track step is available; blocked directional inputs can leave the vehicle unchanged while still advancing the top-row counter.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint for level 1 was produced specifically by the physical winner's ACTION6 on action 45 at the highlighted lower landing around (50,52), after action 44 selected the lower carried-green/source region.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 completion is directly associated with confirming a legal lower-board ACTION6 landing after the carried green has been positioned adjacent to the lower-right panel's original green; the final transition advances from level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The level-1 abstract completion predicate is likely related to reducing the combined upper/lower green puzzle to a single effective survivor via legal jumps, but the exact post-final level-1 board is not directly visible because the final landing immediately transitions to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In every successful level-1 trajectory supplied, completion involved reducing/arranging the upper pegs, using the yellow/orange vehicle/platform as a legal landing to load a green peg, carrying that green along the track to the lower-right board, then resolving a final lower-board jump.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-1 purple/color15 marker observed after non-solving upper-only branches functions as a restore/recovery control rather than a direct goal: driving to it or clicking it did not complete the level, and ACTION6 on it restored an initial-like peg/vehicle setup.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 peg jumps are two-step source-then-landing interactions; clicking an empty landing cell by itself or clicking arbitrary green/lower-panel locations outside a legal selected context did not execute a persistent jump or complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The level-1 top-row counter alone is not sufficient to explain completion: many actions advanced only the counter without completing the level, whereas all successful completions involved a highlighted ACTION6 landing click.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clearing or exhausting the upper-board jumps while the isolated lower peg remains is insufficient for level-1 completion; observed upper-only terminal branches produced a purple restore/dead state rather than a level transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling routes independently reproduced the successful vehicle-ferry mechanic: a green peg can be jumped into or onto the yellow/orange platform at the upper board edge, carried along the track, and used for the final lower-board jump.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-1 ACTION7 is not a universally reliable undo: sibling routes saw undo/selection-clearing in some states, left-like movement in another state, and counter-only effects in others.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling traces showed that completing only the upper panel's ordinary peg sequence while leaving the lower singleton disconnected creates a purple restore/dead state rather than winning.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 sibling exploration showed the purple marker is a restore control, not a goal: ACTION6 on it restored green pegs and the central vehicle setup, while movement toward it and clicking it did not advance the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directional/simple actions are the primary movement or confirmation controls for level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Across level-0 sibling tests and the level-0 winner prefix, ACTION1/ACTION2/ACTION3/ACTION4/ACTION7 did not move pegs or confirm highlighted landings in the tested contexts; successful progress used ACTION6 coordinate clicks."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 0 completion requires the exact physical winner's final landing coordinate at approximately (43,44).",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The physical winner completed at (43,44), but successful level-0 sibling routes also completed from other final highlighted landings."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Either initial highlighted jump direction from the level-0 top adjacent pair is equally solving.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The opposite/leftward branch from the right/top-middle initial peg repeatedly produced a non-completing modal/purple state, while the rightward jump sequence supported successful completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any off-white slot, path tile, or unhighlighted coordinate can be used as an ACTION6 landing.",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": [
+        "Sibling tests on level 0 and level 1 showed ordinary or unhighlighted ACTION6 clicks either changed only the top-row trace, cleared selection, or entered a non-winning restore state; durable progress occurred on highlighted landing previews after source selection."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 purple marker is a direct goal or exit for the yellow/orange vehicle.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Moving toward the purple marker did not complete the level, and ACTION6 on the purple marker restored the initial-like green/vehicle setup instead of advancing levels."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Parking or docking the yellow/orange vehicle at a plausible panel entrance automatically completes level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Movement-only exploration reached lower and upper panel access positions without automatic win or green/panel changes; observed completions occurred only after ACTION6 source selection and highlighted lower landing confirmation."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 1 can be completed by exhausting only the upper-board peg jumps while the lower singleton remains disconnected.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Upper-only terminal sequences in multiple level-1 trajectories did not transition to level 2; they produced gray remnants/no green and a purple restore marker instead."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 is uniformly an undo action on level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Some sibling states showed undo or selection clearing, but other level-1 tests showed ACTION7 moving like a left input or changing only the top-row counter with no undo; the physical winner observed counter-only behavior in its tested state."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly clicking the isolated lower-right green, or pushing the vehicle into the lower-right panel before carrying an upper green, is sufficient for level-1 completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Direct lower-green clicks produced only counter changes or no persistent board change, and attempts to move the vehicle into the occupied lower panel were blocked; successful routes first carried an upper green to the lower board and then performed a legal lower jump."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what precise rule determines whether a non-ideal ACTION6 click is inert versus entering the modal/purple restore state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact board state exists after the final ACTION6 landing click before the transition, and is the true predicate a one-remaining-peg count, absence of legal moves, a legal final jump, or another condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full state-dependent rule for ACTION7 on level 1, given that it undid or cleared in some states, moved left in one state, and was inert/counter-only in others?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the yellow/orange vehicle-ferry mechanic strictly required for all level-1 solutions, or only the route family used by all successful trajectories supplied here?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact level-1 board state would have existed immediately after the final lower jump if the frame had not advanced to level 2?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule determines when level-1 upper-board exhaustion creates the purple restore state, and whether any non-winning purple/gray state can be escaped by something other than ACTION6 restore?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the top-row counter have any hidden gating role, or is it only an action-history/progress display independent of puzzle completion?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, does completion require exactly one remaining green component after the final lower jump, or did the successful lower landing satisfy a more specific placement/target condition?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 0, ACTION6 on a highlighted landing resolves a jump-like move: the landing becomes green/color14, selection and target overlays clear, and visible green/color14 occupancy decreases by one 12-cell component on non-final moves.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 0, ACTION6 on a selectable green/color14 component creates a selected/outlined region in color3/dark gray and a legal landing/target preview in color2/light gray, without immediately completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 status changes on successful completion: the fresh level-0 board is NOT_FINISHED, and a successful final ACTION6 landing advances level_after from 0 to 1 while later game levels remain.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful level-0 routes completed by clicking a highlighted ACTION6 landing from a late state with two green components remaining after prior jump reductions; the final level-0 board is not separately visible because the transition immediately advances to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The fresh level-0 board repeatedly shows five separated green/color14 components, each 12 cells, at a fixed peg-slot layout in an upper/right-column arrangement.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Sibling exploratory level-0 routes exposed a non-winning modal/purple state: some non-solving ACTION6 outcomes made green components disappear or convert to light gray and produced a purple/color15 object near the lower-left; ACTION6 on that purple object restored the editable green-component board without completing the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Accepted non-reset actions on level 0 write a visible action/history trace on row y=0, even when the playfield does not otherwise change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After a legal ACTION6 selection on level 1, ACTION6 on the highlighted landing performs a peg-solitaire-like jump: the selected peg relocates to the landing, the jumped-over green is removed, and the selection/highlight colors clear.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on a level-1 green peg with a legal jump selects it: the source region becomes dark gray/color3 and legal landing holes or platform regions become light gray/color2; selection alone does not complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 is state-dependent on level 1: in some sibling states it reversed a recent move or cleared a selection, in some states it moved like a left input, and in the winner and other tests it produced no playfield change beyond the top-row counter.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Some level-1 directional inputs are track-blocked: the yellow/orange object remains in place while the visible top-row counter advances.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "After a green peg is moved into or onto the yellow/orange vehicle/platform, subsequent rail movement transports the green-bearing vehicle state along the track toward the lower-right panel; the green component moves with the vehicle rather than staying behind.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 entry repeatedly shows a light-blue/background scene with a large upper panel, a smaller lower-right panel, a black/blue track network, a central yellow/orange movable 6x6 object, and five green peg components: four in the upper panel and one in the lower-right panel.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Successful level-1 routes completed after the carried green was positioned adjacent to the lower-right panel's original green: ACTION6 selected the carried lower source, showed a lower landing, and a subsequent ACTION6 click on the highlighted lower landing advanced from level 1 to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Confirmed level-1 jumps reduce the visible green-component count by one 12-cell component before the final transition; the winner showed five green components initially, then four after the first jump, three after the second, and two after the third before the final lower jump.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "On level 1, accepted non-reset actions visibly advance a top-row action/progress strip, including actions that otherwise produce no playfield change or level transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Upper-board-only peg exhaustion while the isolated lower peg remains does not complete level 1; it can remove active green pixels or convert positions to light gray and spawn a purple/color15 marker at the far-left lower track. ACTION6 on the purple marker restores the initial-like green/vehicle setup rather than completing the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When the yellow/orange vehicle/platform is positioned at the upper board edge, a legal green jump can highlight part of the vehicle/platform as the landing; clicking that landing moves a green peg into or onto the vehicle/platform.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The yellow/orange object on level 1 moves along rail-like black/blue track paths: ACTION3 moves left when a left step is available, ACTION4 moves right, ACTION1 moves up on vertical rail segments, and ACTION2 moves down on vertical rail segments.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

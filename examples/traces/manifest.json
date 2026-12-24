@@ -1,0 +1,1213 @@
+{
+  "format": "comate.n6.trace.v1",
+  "games": [
+    {
+      "game": "ar25",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "ar25/level_00"
+    },
+    {
+      "game": "ar25",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "ar25/level_01"
+    },
+    {
+      "game": "ar25",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ar25/level_02"
+    },
+    {
+      "game": "ar25",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "ar25/level_03"
+    },
+    {
+      "game": "ar25",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "ar25/level_04"
+    },
+    {
+      "game": "ar25",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ar25/level_05"
+    },
+    {
+      "game": "ar25",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ar25/level_06"
+    },
+    {
+      "game": "ar25",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "ar25/level_07"
+    },
+    {
+      "game": "bp35",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "bp35/level_00"
+    },
+    {
+      "game": "bp35",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "bp35/level_01"
+    },
+    {
+      "game": "bp35",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "bp35/level_02"
+    },
+    {
+      "game": "bp35",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "bp35/level_03"
+    },
+    {
+      "game": "bp35",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "bp35/level_04"
+    },
+    {
+      "game": "bp35",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "bp35/level_05"
+    },
+    {
+      "game": "cd82",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "cd82/level_00"
+    },
+    {
+      "game": "cd82",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "cd82/level_01"
+    },
+    {
+      "game": "cd82",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "cd82/level_02"
+    },
+    {
+      "game": "cd82",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "cd82/level_03"
+    },
+    {
+      "game": "cd82",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "cd82/level_04"
+    },
+    {
+      "game": "cd82",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "cd82/level_05"
+    },
+    {
+      "game": "cn04",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "cn04/level_00"
+    },
+    {
+      "game": "cn04",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "cn04/level_01"
+    },
+    {
+      "game": "cn04",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "cn04/level_02"
+    },
+    {
+      "game": "cn04",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "cn04/level_03"
+    },
+    {
+      "game": "cn04",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "cn04/level_04"
+    },
+    {
+      "game": "cn04",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "cn04/level_05"
+    },
+    {
+      "game": "dc22",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "dc22/level_00"
+    },
+    {
+      "game": "dc22",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "dc22/level_01"
+    },
+    {
+      "game": "dc22",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "dc22/level_02"
+    },
+    {
+      "game": "dc22",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "dc22/level_03"
+    },
+    {
+      "game": "dc22",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "dc22/level_04"
+    },
+    {
+      "game": "dc22",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "dc22/level_05"
+    },
+    {
+      "game": "ft09",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ft09/level_00"
+    },
+    {
+      "game": "ft09",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "ft09/level_01"
+    },
+    {
+      "game": "ft09",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "ft09/level_02"
+    },
+    {
+      "game": "ft09",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "ft09/level_03"
+    },
+    {
+      "game": "ft09",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "ft09/level_04"
+    },
+    {
+      "game": "ft09",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "ft09/level_05"
+    },
+    {
+      "game": "g50t",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "g50t/level_00"
+    },
+    {
+      "game": "g50t",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "g50t/level_01"
+    },
+    {
+      "game": "g50t",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "g50t/level_02"
+    },
+    {
+      "game": "g50t",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "g50t/level_03"
+    },
+    {
+      "game": "g50t",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "g50t/level_04"
+    },
+    {
+      "game": "g50t",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "g50t/level_05"
+    },
+    {
+      "game": "g50t",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "g50t/level_06"
+    },
+    {
+      "game": "ka59",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "ka59/level_00"
+    },
+    {
+      "game": "ka59",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ka59/level_01"
+    },
+    {
+      "game": "ka59",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ka59/level_02"
+    },
+    {
+      "game": "ka59",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "ka59/level_03"
+    },
+    {
+      "game": "ka59",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "ka59/level_04"
+    },
+    {
+      "game": "ka59",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "ka59/level_05"
+    },
+    {
+      "game": "ka59",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "ka59/level_06"
+    },
+    {
+      "game": "lf52",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "lf52/level_00"
+    },
+    {
+      "game": "lf52",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "lf52/level_01"
+    },
+    {
+      "game": "lf52",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "lf52/level_02"
+    },
+    {
+      "game": "lf52",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "lf52/level_03"
+    },
+    {
+      "game": "lf52",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "lf52/level_04"
+    },
+    {
+      "game": "lf52",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "lf52/level_05"
+    },
+    {
+      "game": "lp85",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "lp85/level_00"
+    },
+    {
+      "game": "lp85",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "lp85/level_01"
+    },
+    {
+      "game": "lp85",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "lp85/level_02"
+    },
+    {
+      "game": "lp85",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "lp85/level_03"
+    },
+    {
+      "game": "lp85",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "lp85/level_04"
+    },
+    {
+      "game": "lp85",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "lp85/level_05"
+    },
+    {
+      "game": "lp85",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "lp85/level_06"
+    },
+    {
+      "game": "lp85",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "lp85/level_07"
+    },
+    {
+      "game": "ls20",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "ls20/level_00"
+    },
+    {
+      "game": "ls20",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ls20/level_01"
+    },
+    {
+      "game": "ls20",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "ls20/level_02"
+    },
+    {
+      "game": "ls20",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "ls20/level_03"
+    },
+    {
+      "game": "ls20",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "ls20/level_04"
+    },
+    {
+      "game": "ls20",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "ls20/level_05"
+    },
+    {
+      "game": "ls20",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "ls20/level_06"
+    },
+    {
+      "game": "m0r0",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "m0r0/level_00"
+    },
+    {
+      "game": "m0r0",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "m0r0/level_01"
+    },
+    {
+      "game": "m0r0",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "m0r0/level_02"
+    },
+    {
+      "game": "m0r0",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "m0r0/level_03"
+    },
+    {
+      "game": "m0r0",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "m0r0/level_04"
+    },
+    {
+      "game": "m0r0",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "m0r0/level_05"
+    },
+    {
+      "game": "r11l",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "r11l/level_00"
+    },
+    {
+      "game": "r11l",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "r11l/level_01"
+    },
+    {
+      "game": "r11l",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "r11l/level_02"
+    },
+    {
+      "game": "r11l",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "r11l/level_03"
+    },
+    {
+      "game": "r11l",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "r11l/level_04"
+    },
+    {
+      "game": "r11l",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "r11l/level_05"
+    },
+    {
+      "game": "re86",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "re86/level_00"
+    },
+    {
+      "game": "re86",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "re86/level_01"
+    },
+    {
+      "game": "re86",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "re86/level_02"
+    },
+    {
+      "game": "re86",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "re86/level_03"
+    },
+    {
+      "game": "re86",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "re86/level_04"
+    },
+    {
+      "game": "re86",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "re86/level_05"
+    },
+    {
+      "game": "re86",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "re86/level_06"
+    },
+    {
+      "game": "re86",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "re86/level_07"
+    },
+    {
+      "game": "s5i5",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "s5i5/level_00"
+    },
+    {
+      "game": "s5i5",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "s5i5/level_01"
+    },
+    {
+      "game": "s5i5",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "s5i5/level_02"
+    },
+    {
+      "game": "sb26",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "sb26/level_00"
+    },
+    {
+      "game": "sb26",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "sb26/level_01"
+    },
+    {
+      "game": "sb26",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sb26/level_02"
+    },
+    {
+      "game": "sb26",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sb26/level_03"
+    },
+    {
+      "game": "sb26",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sb26/level_04"
+    },
+    {
+      "game": "sb26",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sb26/level_05"
+    },
+    {
+      "game": "sb26",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sb26/level_06"
+    },
+    {
+      "game": "sb26",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sb26/level_07"
+    },
+    {
+      "game": "sc25",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sc25/level_00"
+    },
+    {
+      "game": "sc25",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sc25/level_01"
+    },
+    {
+      "game": "sc25",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "sc25/level_02"
+    },
+    {
+      "game": "sc25",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "sc25/level_03"
+    },
+    {
+      "game": "sc25",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "sc25/level_04"
+    },
+    {
+      "game": "sc25",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "sc25/level_05"
+    },
+    {
+      "game": "sk48",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "sk48/level_00"
+    },
+    {
+      "game": "sk48",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "sk48/level_01"
+    },
+    {
+      "game": "sk48",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "sk48/level_02"
+    },
+    {
+      "game": "sk48",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sk48/level_03"
+    },
+    {
+      "game": "sk48",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "sk48/level_04"
+    },
+    {
+      "game": "sk48",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "sk48/level_05"
+    },
+    {
+      "game": "sk48",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "sk48/level_06"
+    },
+    {
+      "game": "sk48",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "sk48/level_07"
+    },
+    {
+      "game": "sp80",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "sp80/level_00"
+    },
+    {
+      "game": "sp80",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "sp80/level_01"
+    },
+    {
+      "game": "sp80",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "sp80/level_02"
+    },
+    {
+      "game": "sp80",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "sp80/level_03"
+    },
+    {
+      "game": "sp80",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "sp80/level_04"
+    },
+    {
+      "game": "sp80",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "sp80/level_05"
+    },
+    {
+      "game": "su15",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "su15/level_00"
+    },
+    {
+      "game": "su15",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "su15/level_01"
+    },
+    {
+      "game": "su15",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "su15/level_02"
+    },
+    {
+      "game": "su15",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "su15/level_03"
+    },
+    {
+      "game": "su15",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "su15/level_04"
+    },
+    {
+      "game": "su15",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "su15/level_05"
+    },
+    {
+      "game": "su15",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "su15/level_06"
+    },
+    {
+      "game": "su15",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "su15/level_07"
+    },
+    {
+      "game": "su15",
+      "level": 8,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "su15/level_08"
+    },
+    {
+      "game": "tn36",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "tn36/level_00"
+    },
+    {
+      "game": "tn36",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "tn36/level_01"
+    },
+    {
+      "game": "tn36",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "tn36/level_02"
+    },
+    {
+      "game": "tn36",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "tn36/level_03"
+    },
+    {
+      "game": "tn36",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "tn36/level_04"
+    },
+    {
+      "game": "tn36",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "tn36/level_05"
+    },
+    {
+      "game": "tn36",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "tn36/level_06"
+    },
+    {
+      "game": "tr87",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "tr87/level_00"
+    },
+    {
+      "game": "tr87",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "tr87/level_01"
+    },
+    {
+      "game": "tr87",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "tr87/level_02"
+    },
+    {
+      "game": "tr87",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "tr87/level_03"
+    },
+    {
+      "game": "tr87",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "tr87/level_04"
+    },
+    {
+      "game": "tr87",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "tr87/level_05"
+    },
+    {
+      "game": "tu93",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "tu93/level_00"
+    },
+    {
+      "game": "tu93",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "tu93/level_01"
+    },
+    {
+      "game": "tu93",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "tu93/level_02"
+    },
+    {
+      "game": "tu93",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "tu93/level_03"
+    },
+    {
+      "game": "tu93",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "tu93/level_04"
+    },
+    {
+      "game": "tu93",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "tu93/level_05"
+    },
+    {
+      "game": "tu93",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "tu93/level_06"
+    },
+    {
+      "game": "tu93",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "tu93/level_07"
+    },
+    {
+      "game": "tu93",
+      "level": 8,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "tu93/level_08"
+    },
+    {
+      "game": "vc33",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "vc33/level_00"
+    },
+    {
+      "game": "vc33",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "vc33/level_01"
+    },
+    {
+      "game": "vc33",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "vc33/level_02"
+    },
+    {
+      "game": "vc33",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "vc33/level_03"
+    },
+    {
+      "game": "vc33",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "vc33/level_04"
+    },
+    {
+      "game": "vc33",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "vc33/level_05"
+    },
+    {
+      "game": "vc33",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-03",
+      "path": "vc33/level_06"
+    },
+    {
+      "game": "wa30",
+      "level": 0,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "wa30/level_00"
+    },
+    {
+      "game": "wa30",
+      "level": 1,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "wa30/level_01"
+    },
+    {
+      "game": "wa30",
+      "level": 2,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "wa30/level_02"
+    },
+    {
+      "game": "wa30",
+      "level": 3,
+      "solved": true,
+      "winner_route": "route-05",
+      "path": "wa30/level_03"
+    },
+    {
+      "game": "wa30",
+      "level": 4,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "wa30/level_04"
+    },
+    {
+      "game": "wa30",
+      "level": 5,
+      "solved": true,
+      "winner_route": "route-01",
+      "path": "wa30/level_05"
+    },
+    {
+      "game": "wa30",
+      "level": 6,
+      "solved": true,
+      "winner_route": "route-06",
+      "path": "wa30/level_06"
+    },
+    {
+      "game": "wa30",
+      "level": 7,
+      "solved": true,
+      "winner_route": "route-02",
+      "path": "wa30/level_07"
+    },
+    {
+      "game": "wa30",
+      "level": 8,
+      "solved": true,
+      "winner_route": "route-04",
+      "path": "wa30/level_08"
+    }
+  ],
+  "totals": {
+    "games": 25,
+    "benchmark_levels": 183,
+    "levels_passed": 171,
+    "levels": 171,
+    "routes_per_level": 6,
+    "route_count": 1026,
+    "route_traces": 996,
+    "levels_with_memory": 171,
+    "memory_cards": 10317
+  }
+}

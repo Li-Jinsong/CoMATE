@@ -1,0 +1,597 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "r11l",
+  "level_index": 3,
+  "after_level": 3,
+  "card_count": 62,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final winning ACTION6 caused a scene-scale transition and completed level 0, advancing level_after from 0 to 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION6 supports both anchor selection and legal tether/body movement: anchor clicks swap active/inactive cross colors, while compatible destination or waypoint clicks redraw the connected colored body/tether system.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across supplied level-1 evidence, completion is supported as requiring both colored systems to be in appropriate matching target/ring relations, not merely one color alone. Exact cell-level relation and ordering remain not fully isolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-1 sibling trajectories independently reproduced the broad dual-system completion predicate but not the physical winner's exact route: three siblings completed with different orderings and final actions.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 2, ACTION6 retains the anchor/tether grammar: inactive anchor clicks select the anchor, legal active-anchor destinations move the same-colored body/tether system, and invalid destinations may only advance the left-edge tick without moving objects.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across supplied level-2 evidence, completion is supported as requiring both colored systems to be in appropriate relations with their matching lower dotted/ring areas, not merely one color or one anchor. Successful trajectories completed after purple and green had both been routed, while failed traces show purple-only, green-only, direct-ring, and partial arrangements were insufficient or unsafe.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The exact level-2 successful route and final clicked relation are not unique in the visible success evidence: the physical winner completed after a 20-action route ending at about (50,40) after selecting the color14 anchor near (23,21), while one sibling completed after a longer route ending at about (52,50).",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-2 siblings repeatedly identify cyan/light-blue terrain as a hazardous or blocking boundary: accepted pulls that moved colored bodies/tethers into cyan caused GAME_OVER, while many far or blocked target attempts produced only tick changes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, ACTION6 supports the same visible handle grammar seen on earlier tether levels: clicking an inactive colored-center cross selects it without moving the body, while clicking a legal destination for the active handle moves that handle and the attached body/tether region.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, the large central cyan/light-blue region functions as a route hazard for dragged bodies/tethers: straight or unsafe pulls into/near it caused GAME_OVER, and the subsequent reset/auto-reset returned to the level-3 initial NOT_FINISHED frame rather than advancing.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The exact level-3 completion geometry remains unresolved: evidence supports matching three body systems to their corresponding outline/stencil regions, but does not isolate required pixel overlap, magenta-core position, handle placement, tether configuration, final confirmation click, tolerance, or order.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A level-3 click that does not move a body or complete the level can still have a visible state effect: invalid or blocked destination attempts often only advance the left-edge tick/marker, so non-completion should not be treated as no interaction.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "One-body or two-body placement states were insufficient for level-3 completion: the winner stayed NOT_FINISHED after the upper body alone and after upper plus green/yellow; one route stayed NOT_FINISHED after green/yellow plus blue/red; another route stayed NOT_FINISHED when blue/red and tri-color were aligned before the final green/yellow interaction; failed routes also show isolated blue/red, green/yellow, or tri-color placements without advancement.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, the verified immediate completion trigger was the final ACTION6 click at (17,62), after selecting the blue-centered bottom handle; that action advanced the analyzed level from 3 to 4 with completed_analyzed_level=True.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 presents three tethered magenta-cored multicolor body systems around a large central cyan/light-blue region, with visible matching-looking outline/stencil regions for the upper tri-color body, green/yellow body, and blue/red body.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The exact level-3 successful route and final clicked relation are not unique. The physical winner completed on a final blue-handle move after earlier upper and green/yellow placement, one sibling completed on a final purple-route move after green/yellow and blue/red were placed, and another sibling completed on a final green/yellow interaction after blue/red and tri-color placement.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across supplied level-3 evidence, completion is supported as requiring all three visible multicolor bodies to be in appropriate matching outline/stencil relations: the upper color-12/14/15 body in the lower-middle outline, the green/yellow body in the upper-right outline, and the blue/red body in the lower-left outline.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-3 siblings confirm the broad three-body matching-target predicate but not the physical winner's exact route: one sibling completed with a final purple movement after green/yellow and blue/red were placed, while another completed with a final green/yellow interaction after blue/red and tri-color were placed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 sibling traces strengthen the cyan/light-blue hazard boundary: two siblings succeeded only after safer routing around the obstacle, while three others show GAME_OVER from unsafe straight-down or direct green/yellow target-region pulls.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 failed siblings preserve useful frontiers rather than disproving the solved predicate: direct target/ring clicks, single-body placements, two-body partial placements, and repeated near-goal green/yellow probes often remained NOT_FINISHED, tick-only, or caused GAME_OVER.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "RESET or merely entering the initial level-0 frame completes the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "All visible initialized level-0 routes, including the physical winner before its later ACTION6 sequence, report NOT_FINISHED and completed_analyzed_level=false immediately after RESET/start."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The exact physical-winner sequence is the only possible level-1 solution route.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner must be preserved as the checkpoint lineage, but other successful siblings completed with different orderings and final actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A colored body being visually near or inside its matching target ring guarantees completion.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Level-1 and level-2 traces show near-target states without completion, and level-3 traces show individual bodies and two-body arrangements near their targets while the level remained NOT_FINISHED until all three relevant bodies were routed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "If a click leaves the final stable puzzle geometry unchanged, it had no state effect.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Many such actions still advanced the left-edge marker/tick, swapped active endpoints, or revealed a rejected/context-incompatible command boundary."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Cyan/light-blue obstacle regions are irrelevant to route legality.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Level-1, level-2, and level-3 sibling traces repeatedly show rollback or GAME_OVER when attempted paths crossed or entered cyan/light-blue regions, while staged safe routes avoided those hazards."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A direct click on a matching ring or target from any state is a safe solve command.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": [
+        "Level-1, level-2, and level-3 traces repeatedly show direct target/ring clicks from unprepared states no-opped, ticked, rolled back, or caused GAME_OVER; staged anchor/waypoint context mattered."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's exact 20-action route is the only possible level-2 solution route.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The winning agent remains the physical checkpoint lineage, but one successful sibling completed level 2 with a different, longer route and a different final click after routing purple first and then green."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The exact physical winner sequence is the only possible level-3 solution route.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The winning agent remains the physical checkpoint lineage, but two successful siblings completed level 3 with different orderings and different final actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A failed level-3 trajectory disproves the three-body completion predicate.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Failed routes did not reach a successful terminal state, but their visible action/frame changes are useful partial-state and legality frontiers; three successful routes all advanced only after all three body systems had been routed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Completing or placing only one level-3 body is sufficient to advance.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The winner stayed NOT_FINISHED after placing the upper body alone; failed and successful sibling traces show isolated blue/red, green/yellow, or tri-color progress without level advancement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any two matched level-3 bodies are sufficient to complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "One agent stayed NOT_FINISHED after upper plus green/yellow progress before blue/red completion; another stayed NOT_FINISHED after green/yellow and blue/red placements before the purple route; a third stayed NOT_FINISHED when blue/red and tri-color were aligned before the final green/yellow interaction."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, was the final live color-6 click sufficient in the state where it was made, or was the exact preceding sequence of state-changing clicks also required?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 1, what exact cell-level relation triggers completion: colored body overlap with ring, magenta core coordinate, active anchor placement, empty-socket state, tether/path configuration, final confirmation click, or a combination?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what exact pixel overlap, center position, anchor placement, tether layout, or tolerance between each colored body/core and its matching dotted ring is required for completion?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what rule determines whether an active-anchor destination is legal, invalid/tick-only, or GAME_OVER, especially around apparent goal cells, lower-right/lower-left passages, and cyan/light-blue boundaries?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, do invalid or far clicks have any hidden completion-relevant effect beyond the visible left-edge tick, or are they irrelevant to the final completion transition except as action-count/state markers?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, is any body-placement order required, or does any order that reaches the same three-body target relation complete the level?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, what rule determines whether an active-handle destination is legal, invalid/tick-only, or GAME_OVER, especially near the large central cyan obstacle and the upper-right green/yellow constriction?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, why do successful routes complete on different final handles or body systems: one on a blue-handle final action, another on a purple-route final action, and a third on a green/yellow final interaction?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, which visible subparts matter for completion: full colored body pixels, magenta/color-6 core positions, tether positions, handle positions, or some combination?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 3, what exact overlap, proximity, or pixel-alignment threshold between each colored body and its matching outline/stencil is required for completion?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Before level-0 completion, ACTION6 produced persistent visible board changes, including movement or recoloring of visible components and a left-edge marker column; these non-final actions changed state but did not complete the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-0 completion was represented by a discrete level-index transition from level 0 to level 1 with completed_analyzed_level=true on the physical winner's final ACTION6.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 initializes in NOT_FINISHED state with ACTION6 and RESET visible, with a stable 64x64 visible layout containing colored components later mutated by ACTION6.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, ACTION6 can select an inactive cross/star anchor without moving a colored body: the clicked anchor becomes active/white and the prior active marker becomes inactive/gray.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, legal ACTION6 destination, waypoint, body, or core clicks after a compatible active relation redraw or move a connected colored body/tether system. The active relation can matter more than the clicked object's apparent color.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 completion-relevant state involves both colored systems in appropriate matching target/ring relations rather than only one color. Successful trajectories completed after both systems were manipulated, while one-color or near-target partial states remained NOT_FINISHED. Exact cell-level geometry remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level-1 invalid, blocked, too-far, or unsafe ACTION6 attempts are distinguishable from legal movement. They can leave only the far-left marker, animate and roll back, swap endpoints, or cause GAME_OVER; GAME_OVER restores or auto-resets to a level-1 NOT_FINISHED state rather than advancing.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, legal destination clicks for the active anchor move the active cross and redraw the attached same-colored body/core/tether system, producing persistent multi-cell changes while the level often remains NOT_FINISHED before final completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, clicking an inactive cross-shaped anchor selects it without moving the bodies: the clicked cross becomes active/white and the previously active cross becomes inactive/gray. Selection does not by itself complete the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 accepted moves that pull colored bodies or tethers into cyan/light-blue obstacle regions can cause GAME_OVER instead of completion. RESET or auto-reset restores the level-2 initial geometry and ACTION6/RESET availability without advancing the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 completion-relevant state is supported as involving both colored systems in their matching lower dotted/ring relations rather than only one color or one anchor. Both successful trajectories completed only after color15/purple had been routed near/into its lower-left ring and color14/green was later brought into its lower-right relation; failed routes show one-color, one-anchor, direct-ring, or partial states remained NOT_FINISHED or caused GAME_OVER.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Some level-2 ACTION6 destination clicks are invalid, blocked, too far, or context-incompatible. They do not move anchors or bodies and do not complete the level, but they can still advance visible left-edge tick/marker cells.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 completion is represented by a discrete level-index transition from level 2 to level 3. It occurred in the physical winner and in one successful sibling; earlier state-changing ACTION6 moves in those routes remained level 2/NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A legal ACTION6 destination for the active level-3 handle moves that handle and redraws the attached same-colored body/tether region while other bodies remain visually separate; such movements usually leave the level NOT_FINISHED until the final completion relation is reached.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The large central cyan/light-blue region is a route-legality hazard for dragged bodies/tethers. Pulls that moved a body into or too near it caused GAME_OVER in several routes, and auto-reset/RESET restored the level-3 initial NOT_FINISHED frame rather than advancing.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 handles have active/inactive state. Active cross-shaped handles appear white with colored centers, inactive handles appear gray with colored centers, and ACTION6 on an inactive handle selects it while the previous active handle becomes gray without moving the body in that selection-only step.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Invalid, blocked, too-far, or context-incompatible level-3 ACTION6 destination clicks can leave object geometry unchanged and not complete the level while still advancing a visible left-edge tick/marker. A tick-only action is therefore not absence of interaction.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 completion is represented by a discrete level-index transition from level 3 to level 4. It occurred in the physical winner and in two successful siblings; earlier movement and selection actions in those routes remained level 3/NOT_FINISHED.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 begins in NOT_FINISHED state with ACTION6 and RESET available. The visible layout contains a large central color-10/cyan obstacle-like region, three tethered magenta-cored multicolor bodies, colored-center cross handles, and visible matching-looking outline/dotted clusters: an upper color-12/14/15 body, a green/yellow body, and a blue/red body, with corresponding lower-middle, upper-right, and lower-left outline regions.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 completion-relevant state is supported as involving all three colored bodies in matching outline/stencil relations: upper color-12/14/15 body to the lower-middle outline, green/yellow body to the upper-right outline, and blue/red body to the lower-left outline. One-body and two-body placements remained NOT_FINISHED; three successful routes completed only after all three body systems had been routed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 has three persistent tethered body-position states controlled by colored handles: the upper color-12/14/15 body with purple-centered handles, the green/yellow body with green-centered handles, and the blue/red body with blue-centered handles. Successful and failed traces show each body can be moved through partial placements without immediate completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    }
+  ]
+}

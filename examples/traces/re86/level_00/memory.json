@@ -1,0 +1,240 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "re86",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 25,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 changes which plus/cross is active, shown by the white selected center moving between colored pluses while the prior center returns to its plus color.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Aligning only the blue plus to its implied matching-marker center was insufficient to complete the level in the winner trajectory.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The bottom-row purple/off-white indicator changed during some actions but not others; its trigger and role in completion or progress tracking are unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Completion is consistent with both same-colored movable pluses being aligned simultaneously with their corresponding framed-marker constellations: blue at the implied blue center and yellow at the implied yellow center.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Directional actions operate on the currently selected plus and translate it in 3-cell increments in the observed directions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After the blue plus was aligned, the observed winning route selected yellow, moved yellow left twice, then moved it upward six times, with completion on the final upward move.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 completed on the final ACTION1, which changed the analyzed level from level 0 to level 1 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The movable pluses could pass across or overlay framed-marker cells without immediate GAME_OVER; during blue movement, marker/frame cell counts changed while the state remained NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five failed sibling trajectories only reached the initialized level-0 state via RESET and did not submit ACTION1-ACTION5 gameplay actions; they provide coverage abstentions rather than evidence about level mechanics or win conditions.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row purple/off-white indicator is simply a counter that changes on every directional move or every action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The winner report observed that the bottom-row indicator changed during some actions but not others, so the simple every-action/every-directional-move model is not established and is contradicted by observed uneven changes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Aligning only the blue plus with the blue marker constellation is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the winner trace, blue was aligned first and the level remained NOT_FINISHED through the blue-alignment endpoint; completion occurred only later during the yellow movement sequence."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The failed sibling routes show that ACTION1-ACTION5 have no effect or that specific in-level strategies failed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Those failed sibling traces did not submit non-RESET gameplay actions, so their failures are coverage abstentions and cannot support conclusions about ACTION1-ACTION5 mechanics or failed puzzle strategies."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Can the observed level-0 control mechanics and completion predicate be independently replicated in other gameplay trajectories, since all failed siblings here stopped after RESET and supplied no ACTION1-ACTION5 trace evidence?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What functional role, if any, does the bottom-row purple/off-white indicator have, given that it changed on some actions but not others and was not resolved by the winning transition evidence?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is simultaneous alignment of both colored pluses with their corresponding marker constellations necessary, or only sufficient in the observed successful trajectory?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does completion depend on exact plus-center coordinates, on covering all framed marker-center cells with plus arms, or on another geometric relation between the movable pluses and marker constellations?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were any of the early exploratory moves before the blue/yellow alignment sequence physically necessary for completion, or were they incidental actions that left the level unsolved before the final alignment route segment?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Directional actions translate the currently selected plus/cross. In observed transitions, ACTION1 moved it upward by 3 cells, ACTION2 downward by 3 cells, ACTION3 left by 3 cells, and ACTION4 right by 3 cells.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A bottom-row purple/off-white indicator changed state during some actions but not others. Its trigger and completion role were not resolved by the winner trace.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level contains fixed dark-framed colored marker cells, including blue-centered markers at (48,16), (40,24), (53,24), and (48,35), and yellow-centered markers at (15,3), (6,9), (24,9), and (15,17). These visible constellations were associated with the successful final plus positions in the winning trajectory.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The visible level-0 starting board is a 64x64 grid with available actions ACTION1-ACTION5 and RESET, one white cell, dark-outline cells, blue cells, yellow cells, and a full purple bottom row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level progress/status is visible: level 0 starts in NOT_FINISHED state after RESET, remains NOT_FINISHED through earlier actions, and advances to level 1 on the completion transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Movable pluses can pass across or overlay framed-marker cells without immediate GAME_OVER; during blue movement, marker/frame cell counts changed while the state remained NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The currently active movable plus/cross is indicated by a single white center cell. ACTION5 switches selection between colored pluses, restoring the previously selected center to that plus color and making the newly selected center white.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A candidate completion-relevant relation is whether both movable pluses are simultaneously aligned with their same-colored fixed marker constellations. In the winner, blue alignment alone left the level unfinished, and completion occurred after the later yellow-alignment sequence.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

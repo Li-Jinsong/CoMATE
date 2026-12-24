@@ -1,0 +1,514 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "dc22",
+  "level_index": 5,
+  "after_level": 4,
+  "card_count": 51,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four non-winner successful level-0 trajectories independently reproduced the same high-level completion pattern: configure colored routes, move the green avatar through the upper path, and complete from the late upper-route context. This strengthens the level-0 completion predicate but does not replace the physical winner lineage.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Levels 0-3 support a general historical pattern that completion is tied to moving the 2x2 avatar into a late goal/goal-side region after route configuration, not to remote clicking the goal-looking yellow marker. The precise internal overlap/contact test remained unresolved.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across levels 0-3, right-side colored panels acted as route or bridge controls rather than direct win buttons; completions occurred later on avatar movement after path construction.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five non-winner successful level-1 trajectories independently reproduced the lower-feature red-control unlock and final movement-to-yellow-marker completion family.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Levels 1-3 established that route progress can depend on avatar occupancy or movement-triggered unlocks: physically reaching a feature can reveal a new control, and paired magenta pads can relocate the avatar only when it occupies a pad.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five non-winner successful level-2 trajectories independently reproduced the winner's route family: red/blue route setup, magenta teleport, lower-purple spur panel spawn, right-purple activation, and final movement toward the yellow goal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The non-winner level-3 reports supplied only checkpoint-entry/no-action coverage and no target-level action transitions. They therefore do not independently support or contradict any level-3 gameplay mechanic or completion predicate.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The large blue panel toggles the start-side blue bridge and lower-left blue bridge in opposite phases; when the avatar occupies affected blue cells, the normal final bridge toggle can be suppressed or rolled back.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Before the upper-right purple-control breakthrough, direct descents from the y44 bridge into the lower purple/yellow region and direct local clicks on lower yellow, purple/checker, gray, bottom-bridge, or similar local target cells did not open the lower route or complete the level in tested states.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 4, directional actions move the 2x2 green avatar by two grid cells when the destination terrain supports movement; checker, void, or unsupported destinations can block the move.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "After the upper-right purple control was enabled in the winner, clicking it changed the lower purple apparatus; one mode supported a right-side vertical descent and a later toggle produced the horizontal solid approach used before final completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The exact Level 4 win geometry is unresolved beyond the observed final movement: the trace distinguishes an upward move onto/into the lower-left yellow pad, but not whether completion requires full 2x2 overlap, partial contact, or a destination-coordinate trigger.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4 completion is supported as the avatar entering or occupying the small lower-left yellow 2x2 pad at (10,50)-(12,52): final ACTION1 moved green upward from (10,52)-(12,54) onto/into that pad and advanced the level from 4 to 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Using gray-panel collapse/fall as a lower-bridge or bottom-bridge catcher was tested repeatedly and did not produce a stable landing or completion in the supplied traces; some attempts rolled back and some caused GAME_OVER.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The right gray panel controls the y44-y45 bridge, enabling treadmilled traversal across the lower gap in some phases, but unsafe cycling while the avatar occupies vulnerable bridge cells can strand, roll back, or kill the avatar.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The Level 4 right magenta panel has conditional paired-pad behavior: off-pad clicks swap pad color patterns without moving the avatar, while pad-occupied clicks teleport the avatar between the upper and lower paired pads.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The small blue/light-blue controls and configuration-dependent red panel form the first major Level 4 route mechanic: the red/orange apparatus can be moved and linked so the orange bridge spans the gap from the start-side island to the upper gray/orange route.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "One agent's route state immediately before final ACTION1 was sufficient for Level 4 completion after red/orange routing, magenta teleport, blue/gray/yellow bridge use, upper-feature activation, and lower-purple reconfiguration, but the supplied traces do not prove every earlier manipulation was strictly necessary or minimally ordered.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "A successful-route enabling event was moving the avatar onto the small upper purple/gray feature around x10-13,y18-20, after which a new upper-right purple control platform appeared. The exact activation footprint is not isolated by the supplied traces.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The right yellow panel shifts the bottom y54-y55 bridge horizontally; in tested states it did not change the vertical purple checker barrier, move the avatar, or directly complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings independently reproduced major route-progress mechanics before failing: the red/orange apparatus can create the first start-to-upper connection, the avatar can reach the upper magenta pad, the right magenta panel can teleport it to the lower pad, and the blue panel then enables descent toward the lower apparatus.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings that stayed near the start island supplied negative coverage for simple start-island escape theories: standing on the start blue bridge and clicking blue rolled back or produced no stable transport, off-pad magenta only swapped pad patterns, and local start/gap/divider clicks did not create a bridge.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-4 failed siblings preserved an important lower-route frontier: direct descent from y44 positions into the purple checker/shaft, local lower yellow/purple clicks, off-pad magenta clicks, yellow alignment, and gray-collapse/catcher attempts repeatedly failed to open the lower route.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Right-side colored regions in levels 0-4 are direct submit/win buttons.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Across levels, right-side colored clicks changed route/bridge/pad state while the analyzed level remained NOT_FINISHED; observed completions occurred later on movement transitions, including Level 4 final ACTION1 onto/into the yellow pad."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clicking small local objects such as yellow markers, local magenta pads, local purple/checker cells, local blue cells, bridge cells, or divider/socket cells is the main route-control or completion interaction.",
+      "observed_levels": [
+        2,
+        3,
+        4
+      ],
+      "limits": [
+        "Tested local clicks repeatedly produced no main-board change, only bottom-row marker changes, or failed to reproduce the visible remote-control effects. Level 4 direct lower yellow/purple clicks were insufficient; completion came from avatar movement onto/into the yellow pad after route construction."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "In Level 4, a simple direct descent from the y44 bridge into the lower purple checker/shaft reaches the yellow goal.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Winner exploration and failed siblings repeatedly tested downward movement from multiple y44 positions, including far-right and apparent-shaft positions, without avatar movement or completion. The successful route instead used the upper-feature/purple-control breakthrough to reconfigure the lower purple apparatus."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every toggle, retoggle, and exploratory action in the Level 4 winner route is proven necessary.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The physical winner proves a sufficient historical route and failed siblings define blocked frontiers, but no supplied controlled counterfactual removes or reorders every red/orange, blue, gray, yellow, magenta, and purple-control action while holding the rest constant."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "In Level 4, clicking the small upper purple/gray feature is sufficient to unlock the lower route.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Failed-route evidence shows local clicks on the feature while nearby/on it caused no visible lower-route change. The winner-supported event is movement/standing onto the feature creating a new upper-right purple control, followed by clicking that newly enabled control; the exact activation footprint remains unresolved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "In Level 4, aligning the yellow bottom bridge or using gray-collapse/fall from y44 is by itself a confirmed route to the lower goal.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Multiple trajectories aligned the bottom bridge under tested x positions and triggered gray collapse/fall or support-removal phases; attempts rolled back, stranded the avatar, or caused GAME_OVER rather than landing on the lower bridge/goal side."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "In Level 4, the occupied start-side blue bridge can be used as a carrier, validator, or teleporter by clicking the large blue panel.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Failed siblings repeatedly tested blue-panel clicks while the avatar occupied affected start-blue cells; final frames rolled back or showed no useful persistent bridge toggle, transport, or level transition."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final board location, overlap, or contact condition causes completion when the avatar reaches yellow/goal-side regions across levels, especially Level 4's upward move onto/into the lower-left yellow 2x2 pad?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does the bottom-row color-0 to color-3 marker have any gameplay effect, or is it only an action/status trace across levels?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which Level 4 apparatus changes are strictly necessary for success versus merely part of the successful historical route, given that the route exercised red/orange, magenta, blue, gray, yellow, upper-feature, and purple-control states before final ACTION1?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Can any non-winner successful Level 4 route independently replicate the upper-feature activation, lower-purple-control sequence, and final yellow-pad completion predicate? In the supplied outcomes, only the physical winner completed Level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the exact safety boundaries for Level 4 bridge occupancy preservation, rollback, and GAME_OVER when blue, gray, and yellow bridge panels are clicked while the avatar occupies or neighbors affected bridge cells?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial condition activates the Level 4 upper-right purple control: full occupation of the small upper purple/gray feature at (10,18)-(12,20), partial contact, movement direction, or a broader upper-feature region?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How many stable modes does the Level 4 lower purple apparatus have after the upper-right purple control is enabled, and what determines whether the mode supports right-side vertical descent versus the final horizontal approach?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across levels 0-3, the controlled object was a movable 2x2 green/color-14 avatar. Directional actions moved it by 2-cell lattice steps when the destination footprint was supported, and blocked moves could leave it stationary.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Levels 0-3 completed on late avatar movement transitions after the route was configured; remote panel clicks and local object clicks were repeatedly insufficient as direct completion actions. The exact hidden contact cells remained unresolved.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across levels 0-3, visible right-side colored panels or blobs were route-state controls rather than direct win buttons: they toggled red, blue, magenta/color-7, purple, yellow/off-white, or light-gray/orange route structures while the level generally remained unfinished until later avatar movement.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Levels 1-3 established a recurring but level-scoped pattern: some route controls appear or change only after avatar movement to a feature or after avatar occupancy of a paired magenta/light-magenta pad. Level 1 movement to a lower feature revealed a red control; level 2 movement to a lower purple/gray spur revealed a purple control; levels 2-3 had conditional magenta paired-pad relocation.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 has a movable 2x2 green avatar. Directional actions move it by 2 cells on supported terrain, including the final sequence from (16,52)-(18,54) left to (10,52)-(12,54) and then upward for completion; blocked moves into checker/gap/unsupported cells leave it stationary.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 repeats the auxiliary bottom-row action/progress marker: many accepted actions, including no-op/local clicks and panel interactions, changed bottom-row cells without implying a main-board route change or completion.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 completion occurred in the physical winner only, on final ACTION1 from the lower-left approach into the small lower-left yellow pad. Prior movement, local clicks, right-panel clicks, bridge cycles, magenta teleport, red/orange routing, and lower-purple setup remained level 4 / NOT_FINISHED until that final upward movement.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The right light-gray panel cycles the lower y44-y45 bridge through sparse off-white segments, full orange span, and gapped/removed phases. It can treadmill bridge support for traversal, preserve occupied cells in some phases, or cause rollback/GAME_OVER when unsafe support is removed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The large lower/right blue control toggles blue bridge regions in opposite phases: the start-adjacent blue bridge and lower-left blue bridge/column trade solid versus checker/gapped states. When the avatar occupies affected blue cells, several traces showed rollback/no persistent bridge toggle.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "After the upper-right purple control became available in the winner, clicking it changed the lower purple apparatus into visibly different modes: one supported right-side vertical descent near x28, and a later toggle produced the horizontal solid lower approach used immediately before the final yellow-pad movement.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 has paired magenta/light-magenta pads controlled by the right magenta panel. Off-pad activation swaps the two pad patterns without moving the avatar; activation while the avatar occupies a paired pad teleports it between the upper pad near (24,6)-(26,8) and lower pad near (10,34)-(12,36).",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The red shuttle and orange bridge form a remote movable apparatus. Small blue/light-blue controls move the red shuttle/linked red-orange assembly, and the red panel has a configuration-dependent effect that can link or alter the red/orange assembly so the orange bridge can be repositioned to create the first route from the start island toward the upper gray/magenta path.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The successful route exercised a newly enabled upper-right purple control platform: moving/standing the avatar onto the small upper purple/gray feature around x10-13,y18-20 ended with green at (10,18)-(12,20) and changed upper-right control-area cells from black to purple. Failed traces made the nearby feature a clear frontier but did not independently isolate the exact activation footprint.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The right yellow control shifts the separate bottom y54-y55 bridge horizontally by two-cell phases. It affects bottom bridge/marker cells and did not by itself alter the vertical purple checker barrier or complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    }
+  ]
+}

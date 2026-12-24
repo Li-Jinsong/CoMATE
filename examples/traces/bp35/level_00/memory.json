@@ -1,0 +1,280 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "bp35",
+  "level_index": 0,
+  "after_level": 0,
+  "card_count": 29,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The bottom-row purple marker is not established as a fixed completion threshold or sufficient win condition: it advances during blocked/no-effect actions that leave level 0 NOT_FINISHED, and successful trajectories complete after different action histories.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The five-cell color-7 marker is strongly associated with the level-0 completion predicate: successful routes report it appearing before the final phase, final movement proceeds toward it, and in one trajectory the completing action removed the five color-7 cells.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Clearing green/color-14 clusters is not a standalone immediate win predicate. Multiple traces reached zero visible green without completion, and one agent completed after a selective route while green clusters still existed.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on visible green/color-14 clusters converts the clicked cluster motif into color-10/open-looking terrain, often one 21-green-cell component at a time.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on the avatar or on non-green wall/terrain targets produced no visible local gameplay change beyond the bottom-row marker and did not immediately complete the level in the tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For checkpoint production, the physical winner's level-0 completion transition is specifically ACTION3 after reconfiguration and non-completing ACTION3.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 0 behaves as a sectioned or side-scrolling route rather than a single static room: movement and some green-click states can cause large reconfigurations that reveal new clusters, shift geometry, and eventually expose the color-7 marker.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every supplied completed level-0 trajectory ended the analyzed level on an ACTION3/left-movement step after prior setup/reconfiguration, not on an ACTION6 green click.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four non-winner successful siblings followed a longer repeatable section route: clear starting visible green clusters, move/right-scroll to a new nine-cluster section, clear it, backtrack/scroll left to reveal three more clusters, clear them, move right to place the color-7 marker in the lower lane, then move left toward it to complete.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "ACTION7 is not globally resolved: several siblings saw it behave like a left/back/undo-like movement in the tested state, while the physical winner reported an ACTION7 with no visible effect beyond the bottom marker.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In two sibling trajectories, the completing ACTION3 transition explicitly removed all five color-7 cells, strengthening the interpretation that the color-7 object is contacted or consumed during completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clearing all visible green/color-14 clusters is the immediate win condition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected for Level 0: multiple successful traces reached zero visible green while level 0 remained NOT_FINISHED, and one agent later completed without removing all visible green."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The bottom-row purple marker alone or a fixed action-count threshold determines completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected as a confirmed predicate: the marker advances during no-op/blocked actions that do not complete, and observed successful routes complete after different setup histories rather than after an isolated marker-only event."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Simply reaching the first right-side boundary, or continuing to spam ACTION4/right there, completes Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected: several traces reached a right-side blocked state where ACTION4 produced only the bottom marker and no level transition."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 on the avatar or on ordinary wall/non-green terrain opens the path or is a completion action.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected for tested states: ACTION6 on the avatar, black wall, or other non-green targets produced no visible local gameplay change beyond the bottom marker and did not complete."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 is always a no-op.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Rejected: the physical winner had one no-visible-effect ACTION7, but multiple siblings visibly moved or restored the avatar leftward/backward when ACTION7 was tested in other states."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact role and collision geometry of the five-cell color-7 object, given that it is strongly associated with completion but not fully isolated in the physical winner trace?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which prior reconfiguration steps are necessary for completion, and which are merely route-specific ways to expose or align the color-7 marker?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visual condition triggered the physical winner\u2019s level advancement: contact/overlap with the color-7 marker, crossing a boundary, a scroll threshold, or another condition?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the full control semantics of ACTION7: left input, back/undo-like movement, state-dependent movement, or blocked/no-op depending on context?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What determines the route-local purple hazard expansion seen only in one trajectory, and is it avoidable by path choice, timing, or green-opening order?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The small color-9/color-11 avatar-shell has a discrete horizontal position in the lower passage. ACTION3 moves it left when open, and ACTION4 moves it right when open.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "At left or right obstructions, attempted horizontal movement can leave the avatar's extent unchanged while still advancing the bottom-row marker and leaving the level NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A bottom-row progress/action marker changes the next color-0 cell on y=63 to color-15 after accepted non-reset actions, including actions with no other visible local effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A distinct five-cell color-7 object/marker can appear after reconfiguration and later be positioned in or near the avatar\u2019s horizontal passage. All successful routes report final movement after this marker appeared; in some sibling traces the completing action removed all five color-7 cells.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Color-14 green modules/clusters are alterable by ACTION6: clicking a green cluster converts its green cells and associated border/separator cells into color-10 passage/open cells, commonly reducing visible green by one 21-cell component.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "One sibling route showed a broad purple/color-15 region expanding upward over multiple rows, distinct from the ordinary one-cell-per-action bottom marker. Moving left into that region led to GAME_OVER and then an automatic reset.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Large terrain/viewport/section reconfigurations occur during route progression. They can be triggered by horizontal movement at route thresholds and, in some states, by ACTION6 green clicks; these reconfigurations reveal or reposition green clusters, route geometry, and the color-7 marker while the level may remain NOT_FINISHED.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The visible color-14 cluster count/set changes as modules are cleared and as the map/viewport reconfigures; a local zero-visible-green state does not guarantee immediate level completion, and one sibling route completed with green still visible.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    }
+  ]
+}

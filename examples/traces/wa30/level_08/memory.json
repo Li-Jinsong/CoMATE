@@ -1,0 +1,590 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "wa30",
+  "level_index": 8,
+  "after_level": 7,
+  "card_count": 62,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported Level 0 completion trigger was ACTION5 after the three horizontal bar/receptacle positions were visibly occupied by block-sized placements.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level 1 completed only after a multi-piece sequence involving orange-carried parking and green manipulation of another block; the exact target occupancy predicate remains mixed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified Level 2 completion required more than selecting the final block: the winner selected the final fed block, remained on Level 2 through later ACTION5 route ticks, and completed on ACTION5; successful siblings independently showed analogous final ACTION5 completions.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful Level 2 siblings independently completed Level 2 with non-physical routes that also culminated in a final ACTION5 after staging/handling the last remaining block. These siblings strengthen the final-block/target-progress predicate but do not replace the physical winner.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified physical Level 3 completion transition was ACTION5; the exact in-level object delta was not visible because the next frame was already Level 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified physical Level 4 completion transition is ACTION4: it advanced level_before=4 to level_after=5 with completed_analyzed_level=true. The immediately preceding near-solved continuation consisted of ACTION4 ticks.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified physical Level 5 completion transition is ACTION5: it advanced level_before=5 to level_after=6 with completed_analyzed_level=true. Successful siblings strengthen the final-ACTION5/upper-left-target model but do not replace physical lineage.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three successful Level 5 siblings independently completed Level 5 on final ACTION5 transitions after non-physical routes. They strengthen the Level 5 final-ACTION5 and upper-left-target/cross-region model but do not replace the physical checkpoint lineage.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified physical Level 6 completion transition is ACTION5 at action 60: immediately before the transition, the lower block was parked in the lower half of the left blue-framed slot and the upper selected/white block occupied the upper half; the action advanced level_before=6 to level_after=7 with completed_analyzed_level=true.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three successful Level 6 siblings independently completed Level 6 on final ACTION5 transitions after both cargo blocks were brought into the left blue-framed vertical slot. They strengthen the final-left-slot/ACTION5 completion model but do not replace the physical checkpoint lineage.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 is not a standalone Level 7 submit/win button. It selected/detached cargo, cleared purple in valid contexts, ticked shuttles, or had no local effect in many frames, while the only observed successful Level 7 transition was a final ACTION4.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The winner's lower receiver condition appears to include the center cargo plus four outer/side cargo positions matching the observed `B??/BB?/B?B` pattern. Failed traces show lower-center, lower-four, and center-column variants can be real progress but were not sufficient without the winner's full simultaneous upper/lower context.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A Level 7 completion transition can occur from the winner's immediate pre-action receiver state: upper receiver `BBBB/BBBb`, lower receiver pattern `B??/BB?/B?B`, player outside the lower receiver, followed by ACTION4.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The physical winner cleared both purple shuttles before completion, and clearing purple is a real visible mechanic; however failed routes reached purples-absent states that still timed out or stayed NOT_FINISHED, so purple clearing alone is insufficient and strict necessity remains unresolved.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The upper receiver condition appears to require an essentially filled or queued-to-settle upper receiver; earlier states with fewer upper receiver cargo and even upper top-row-only or upper-only full states did not complete, while the winner's pre-win upper was `BBBB/BBBb`.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The best current Level 7 completion model is that upper and lower receiver occupancy must be simultaneously high/stable: the winner completed with upper essentially filled and a five-cargo lower pattern, while upper-only, lower-only, passive, and many strong-but-incomplete combined states stayed NOT_FINISHED. Exact required cells and accepted transient states remain mixed.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The verified physical Level 7 completion transition is ACTION4: the action advanced the analyzed level from 7 to 8 with completed_analyzed_level=true. The physical lineage is the physical winner's route; no failed sibling route replaces this checkpoint.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed Level 7 siblings preserve a strategy frontier: passive waiting or wall-bump clocking, both with purples active and after clearing purples, moved shuttles and receiver occupancy but did not complete the level before timeout or reset.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed Level 7 siblings independently confirm the same broad mechanics seen in the winner: dual upper/lower cargo systems, directional movement plus autonomous shuttle ticks, bottom timer/reset/GAME_OVER, cargo highlight/select/drag/detach states, purple highlighting/clearing, and receiver occupancy/regression. Their failures provide local mechanics and negative frontiers, not completed-level support.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed Level 7 siblings independently show upper-only or upper-first high-fill states were insufficient when lower was incomplete or timer was too low: examples include full/top-row upper states, U6-like upper states, and upper 2x2 or top-row patterns that remained NOT_FINISHED.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed Level 7 siblings independently show lower-only or lower-first progress was insufficient without high upper stability: lower center cargo, lower four-block states, lower center-column-looking states, and lower CBB/BCB/CBB-style patterns stayed NOT_FINISHED or regressed.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed Level 7 siblings identify receiver-stability hazards: leaving cargo on active shuttle lanes or rehandling already parked cargo can cause regression, theft, or recycling by orange/purple systems. This supports preserving stable normal cargo and avoiding unnecessary ACTION5 near parked receiver cargo.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A checkpoint-entry, RESET-clean, or auto-reset state alone completes Levels 0-7.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "limits": [
+        "Entry/reset states were NOT_FINISHED; each physical winner completed only after later interactions and a specific transition. Level 7 reset/entry frames likewise stayed on Level 7 and did not advance to Level 8."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Stable cargo in only the Level 6 right gray slot/platform is sufficient for Level 6 completion.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "The physical winner, successful siblings, and failed siblings reached right gray slot/platform states that remained NOT_FINISHED before either later left-slot success or failure."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Upper receiver top-row/full-upper progress alone is sufficient for Level 7 completion.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "Observed failed states with upper top row full or even full-looking upper receiver stayed NOT_FINISHED when lower was incomplete or time expired. The winner completed only with simultaneous lower receiver pattern as well."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Passive shuttle cycling, ACTION5 waiting, or wall-bump clocking alone is sufficient for Level 7.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "Multiple failed siblings used long passive or mostly passive ticking. Shuttles and receiver occupancy changed, but the level remained NOT_FINISHED or reached GAME_OVER."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The player standing in a lower receiver center/middle cell counts the same as cargo for Level 7 completion.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "A near-solution failed state explicitly had the player occupying the lower middle center (`tAt`) while level 7 remained NOT_FINISHED. Other traces distinguish stable cargo center placement from player occupancy."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Clearing one or both Level 7 purple shuttles is by itself sufficient for completion.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "The physical winner did clear both purples before completion, but failed routes also reached purples-absent states that remained NOT_FINISHED and timed out. Clearing purple is a real state change, not a standalone win predicate."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single global ACTION5 submit/confirm completes Level 7 regardless of board configuration.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "ACTION5 often selected/detached cargo, cleared purple in valid contexts, ticked shuttles, or had no useful local effect while the level remained NOT_FINISHED. The observed Level 7 completion transition was ACTION4, not ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Lower receiver center cargo, lower four-cargo states, or lower center-column-looking states alone are sufficient for Level 7 completion.",
+      "observed_levels": [
+        7
+      ],
+      "limits": [
+        "Failed traces manually placed lower center cargo and reached several high lower patterns, including center-column or four-cargo-looking patterns, while upper was incomplete or unstable; these states stayed NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "In Level 0, what is the exact role of the bottom-row marker and does completion require all placed blocks to be toggled/locked, or only the final ACTION5 after three bar positions are occupied?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact Level 1 winning-frame configuration and target-area predicate existed immediately before or during the transition to Level 2?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 2, what exact final target arrangement existed at completion, and must all five blocks be parked or can the final block be in an eligible carried/terminal state?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact in-level object change occurred on the final Level 3 ACTION5 before the engine advanced to Level 4, and what is the exact hidden Level 3 win check?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visible Level 4 target occupancy existed on the final winning frame? The evidence verifies the level transition and the near-solved predecessor state, but the post-action frame was already Level 5 rather than a printed solved Level 4 layout.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact Level 5 cell positions and block states are required at completion? The evidence confirms failure with one upper-left target block and success after transporting both blocks toward the upper-left target, but the physical winner's exact final level-5 solved layout is not fully printed.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 6, is the final winning predicate specifically both blue-centered cargo blocks in the two left-slot halves and a final ACTION5 detach/confirmation, or does the engine require both to be normal/frozen after ACTION5 rather than merely occupying the cells immediately before the transition?",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact Level 7 frame existed after the final ACTION4 tick but before the level-8 frame? The evidence shows the immediate pre-action state and the level advance, not a separately printed final level-7 solved frame.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the Level 7 upper `b` cargo state in `BBBB/BBBb` accepted directly by the win predicate, or did the final ACTION4 tick settle it before the completion check?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Would any accepted tick besides ACTION4 complete Level 7 from the winner's immediate pre-transition receiver state, or was ACTION4 specifically required?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the Level 7 lower `B??/BB?/B?B` pattern exactly necessary, or are alternative five-cargo lower receiver patterns also accepted?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does Level 7 completion require the player to be outside the lower receiver, or was that only the position in the observed successful pre-transition state?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are both Level 7 purple shuttles strictly required to be cleared for completion, or did clearing them merely stabilize the winner's receiver patterns?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact Level 7 orange/purple path and receiver-stability rules determine when cargo is normal/stable versus transient, shuttle-held, or about to regress?",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 used green/player movement, ACTION5 block activation, block pushability, and horizontal bar/receptacle occupancy. One- and two-block bar states were insufficient; the winner completed only after three adjacent bar placements and a final ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 involved orange-carried parking, green manipulation of another block, and a bottom-row timer/status-like state. Completion followed a multi-piece sequence; exact target occupancy remains mixed.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 2 uses green block toggling/dragging, orange-route selection/transport/parking, feeder handoff positions, and multi-block target/route accumulation. One through four parked-block states and merely selecting the final block were insufficient; successful completions occurred after final route progression and ACTION5.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 uses legal green movement/orientation, green-facing block outline changes, ACTION5 toggles into white/pushable state, orange mover route advancement, block selection/transport, and target parking. Partial parking and final-lower pre-states were insufficient; final ACTION5 caused completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 uses directional green movement, green-facing block highlighting, ACTION5 toggling to white/pushable and back to detached/frozen, orange route advancement, orange selection/transport/parking, target-bay accumulation, and a bottom magenta timer/reset state. Partial target states through five parked blocks were insufficient; the physical winner completed on a later sixth-block continuation and final ACTION4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 5 has a bottom timer/reset state, purple shuttle delivery/clearing, cargo highlight/select/drag/detach states, right-panel arrangements that were insufficient, and a stronger upper-left target completion frontier. Successful routes completed on context-specific final ACTION5 after both blue-centered blocks were returned toward required upper-left target cells; exact cells remain mixed.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 has a clean/reset layout with a purple shuttle, two blue-centered cargo blocks, right gray staging slot, left blue-framed vertical slot, bottom timer/reset, cargo selection/drag/detach, and purple clearing/transport. Right-slot-only and one-left-block states were insufficient. Successful completions occurred after both cargo blocks occupied the two halves of the left blue-framed slot and final ACTION5 detached/confirmed the last selected block.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 on Level 7 is context-sensitive: it can tick shuttles, select/detach cargo, clear purple in valid relation, or do nothing locally in invalid relation. Many ACTION5 presses left the level NOT_FINISHED, and the winner completed on ACTION4 rather than ACTION5.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 7 has a bottom timer/status row that decreases during accepted non-reset actions. Low or depleted timer states can remain NOT_FINISHED briefly and then produce GAME_OVER; RESET restores clean level 7 and full timer. Timer loss alone is not completion.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 7 blue-centered cargo visibly cycles among normal parked/off-black, gray-highlighted, white/player-attached, shuttle-held/black-selected, and parked/detached appearances. Facing/bumping can highlight cargo, ACTION5 can attach it, directional movement can carry or push it at a fixed offset, ACTION5 can detach/freeze it, and stepping away can normalize it.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 7 clean/reset-visible layout contains two separated upper/lower cargo systems, right-side blue/gray receiver bays, multiple blue-centered cargo blocks, orange and purple moving pieces in each system, wall bands, a green/white player, and a bottom timer row. RESET restores the clean board and full timer while staying on level 7 and not completing.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The observed Level 7 completion transition occurred only in the physical winner: from upper `BBBB/BBBb` and lower `B??/BB?/B?B`, final ACTION4 advanced level 7 to level 8. This supports that ACTION4/tick can be the final completion action in the right receiver context; it does not prove ACTION4 is the only possible final tick for all configurations.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 7 directional actions move the player in 4x4/macro-tile steps when unobstructed, update facing, and also tick remote shuttle/cargo systems and receiver occupancy; blocked or wall-bump movement can still advance remote objects/timer.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Lower receiver occupancy is a visible progress variable. The winner completed from a lower five-cargo pattern summarized as `B??/BB?/B?B`. Failed routes show lower center, lower four-block, lower center-column, and other high lower patterns alone were insufficient when upper was incomplete or unstable.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 7 orange and purple moving pieces advance on accepted actions, select/carry blue-centered cargo along fixed or repeated paths, drop or park cargo, and can change upper/lower receiver occupancy without direct player contact. Receiver progress can also regress or destabilize while shuttles remain active.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Partial receiver patterns, passive waiting, passive wall-bump clocking, clearing both purples plus waiting, upper-only high fill, lower-only high fill, and several strong but incomplete combined target arrangements all remained NOT_FINISHED in observed traces. These are negative frontiers, not evidence that the underlying mechanics had no effect.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 7 purple pieces can be highlighted/yellowed from valid adjacency/facing and then cleared/removed with ACTION5. The physical winner cleared both lower and upper purple before completion. Failed traces show purple clearing is a real state change but clearing one or both purples alone did not complete the level in observed losing routes.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Upper receiver occupancy is a visible progress variable. The winner's completion pre-state had upper `BBBB/BBBb`, while earlier upper high-fill or top-row-only states in the winner and failed siblings stayed NOT_FINISHED when lower was incomplete or upper lower-row/settling state was not sufficient.",
+      "observed_levels": [
+        7
+      ],
+      "limits": []
+    }
+  ]
+}

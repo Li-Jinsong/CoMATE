@@ -1,0 +1,23 @@
+CoMATE
+Copyright (c) 2026 The CoMATE Authors. Released under the MIT License (see LICENSE).
+
+This repository includes third-party material under its own license:
+
+harness/
+  The Arcgentica harness, adapted from symbolica-ai/ARC-AGI-3-Agents (branch
+  symbolica/arcgentica, https://github.com/symbolica-ai/ARC-AGI-3-Agents), a fork of
+  arcprize/ARC-AGI-3-Agents (https://github.com/arcprize/ARC-AGI-3-Agents).
+  Copyright (c) 2025 ARC Prize. MIT License (see harness/LICENSE).
+  The CoMATE authors added per-level action budgets and level-boundary stops,
+  entry-level checkpoints with replay, step logging for the controller, Working Notes
+  and the read-only queryable collective memory (memories.query_observations), and
+  saving notes and token usage when a run is interrupted.
+
+arc_agi_3/environment_files/
+  The ARC-AGI-3 public games, in the versions used for the paper's experiments.
+  Copyright (c) 2026 ARC Prize Foundation. MIT License (in the header of every game file).
+  ARC-AGI-3 is a benchmark of the ARC Prize Foundation (https://arcprize.org).
+
+Dependencies installed from PyPI are not bundled; they keep their own licenses, among
+them symbolica-agentica (Agentica SDK, MIT, Symbolica AI) and arc-agi (MIT, ARC Prize
+Foundation).

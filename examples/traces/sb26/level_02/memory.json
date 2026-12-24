@@ -1,0 +1,679 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sb26",
+  "level_index": 2,
+  "after_level": 2,
+  "card_count": 71,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 after the filled-panel state caused a large scene change and advanced the analyzed level from 0 to 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 was coordinate-sensitive in one trajectory: bottom-tile coordinates selected/highlighted a color tile, while central-slot coordinates placed the selected color into a central slot.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Filling all four central slots alone did not automatically complete the level in one trajectory; completion was observed only after the subsequent ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The y=53 horizontal line visibly updated after each central-slot placement, changing far-right cells from color2 to color3 as placements accumulated.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The initial top-row motifs had the same color order, 9, 14, 11, 15, as the successful central slot contents in one trajectory, but the evidence does not establish whether those motifs are the required clue or target rule.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In one trajectory, having the central panel filled with colors 9, 14, 11, and 15, followed by ACTION5, was sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 was not an unconditional finish command on level 1: it failed on empty or incorrect filled states, but completed after the connector-path arrangement.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 remained coordinate-sensitive on level 1: bottom-palette coordinates selected a tile, empty slot coordinates placed a selected tile, and occupied-slot coordinates could select a placed tile for rearrangement.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 1, all supplied successful routes support the same solved mapping: the top clue sequence 12/c,15/f,8,9,14/e,11/b,6 is matched along the path upper-left, upper-middle, lower-left, lower-second, lower-third, lower-right, then upper-right; ACTION5 on that arrangement completed the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 completion did not require one exact construction history: successful routes reached the connector-path arrangement via swaps, undo/refill, reset/refill, direct moves, or the physical winner's lower-slot rearrangement before ACTION5.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The simple row-major split of the top sequence into upper slots 12/c,15/f,8 and lower slots 9,14/e,11/b,6 was insufficient for level-1 completion, including after ACTION5.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, ACTION5 after the final rearrangement was sufficient to advance the analyzed level from 1 to 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The y=53 strip is a visible progress or feedback marker on level 1, but its exact functional role is unresolved because it changed during non-completing placement/check actions as well as before successful completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on the fixed central connector/feature with a placed tile selected produced no visible grid change and no level advancement, so the connector was not observed as an ordinary fillable ACTION6 slot.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION7 could undo recent placements on level 1, restoring the panel slot to gray/background and returning the color to the bottom source; repeated ACTION7 uses unwound placements in reverse order.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Failed ACTION5 validation animations in sibling routes visibly indicated a connected or nested traversal rather than simple row-major checking, with the check proceeding through the connector/lower-panel relationship before the upper-right slot.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 was not an unconditional finish command on level 2: one agent showed ACTION5 on an unsolved/restored board stayed on level 2 with only feedback/strip change, while ACTION5 after the solved seven-slot arrangement completed the level in all successful routes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 remained coordinate-sensitive on level 2: bottom-block coordinates selected/highlighted a source color, while target-slot coordinates after a selection placed that selected color and cleared the selection state.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Filling the seven level-2 target slots with ACTION6 did not automatically complete the level; after the seventh placement the level remained at 2 until the subsequent ACTION5 submit.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 2, all supplied successful routes support the same solved mapping: top cue order 8,14,15,11,6,9,12 was placed through the compound panel order upper/main-left, lower-left-left, lower-left-right, upper/main-middle, lower-right-left, lower-right-right, upper/main-right; ACTION5 on that arrangement completed the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The selected/placed color order in the successful level-2 solves matched the visible top cue row 8,14,15,11,6,9,12, while the bottom palette order was different at 12,14,15,11,9,6,8.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, ACTION5 after seven ACTION6 select/place pairs was sufficient to complete level 2 and advance from level 2 to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "The y=53 strip is a visible progress/status/feedback marker on level 2, but its exact functional role remains unresolved because it changed during non-completing ACTION6 placements and during an unsolved ACTION5 check as well as being present before successful submission.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling all four central slots by itself completes level 0 automatically.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the level-0 winner trajectory, the fourth placement left the level in a non-completed filled-panel state; the observed completion occurred only on the following ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The failed level-0 sibling trajectories contradict the ACTION6 selection/placement mechanic or the ACTION5 filled-panel completion transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Those failed routes contain no visible non-RESET gameplay actions after initialization, so they supply no action-effect counterexamples."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Unexecuted failed-route plans to try ACTION5, ACTION6, or ACTION7 are evidence of those actions' effects.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The failed reports explicitly state that the candidate tests were not carried out; plans without gameplay transitions are not benchmark-visible action-effect evidence."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, copying the top code into the seven visible slots in simple row-major order, with the first three colors in the upper panel and the last four in the lower panel, completes the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "All six level-1 successful trajectories visibly tried or contained that row-major filled arrangement and ACTION5 did not advance the level from 1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling all seven level-1 slots is sufficient by itself, without ACTION5.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Fully filled arrangements remained on level 1 after placement actions; the observed successful transitions happened only on subsequent ACTION5 checks."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 is an unconditional finish command on level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "ACTION5 on empty or incorrect states produced feedback/strip changes but left level_after=1; ACTION5 completed only after the corrected connector-path arrangement in the supplied traces."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-1 upper-right slot is a decoy or should remain unused.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The successful connector-path arrangement in every completed level-1 route placed the final top-code color 6 in the upper-right slot before ACTION5 advanced to level 2."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The fixed central connector/feature on level 1 is an ordinary ACTION6 placement target.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Two successful sibling traces clicked the connector/feature with a placed tile selected and observed no visible grid change or level advancement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A y=53 strip change by itself is sufficient evidence of completion.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": [
+        "The strip changed during many non-completing ACTION6 placements and failed ACTION5 checks on levels 1 and 2; completion must be determined from level transition/completed_analyzed_level, not the strip alone."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The exploratory placement of color 12 into the lower color-14 panel's left slot was a completed level-2 solution.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "That placement did not complete the level, was undone with ACTION7, and the later successful sequence used color 14 rather than color 12 in that lower-left slot position before ACTION5 completed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 is an unconditional finish command on level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "In one trajectory, ACTION5 on the unsolved/restored board changed only feedback/strip state and left level_after=2; ACTION5 completed only after the solved seven-slot arrangement in the supplied routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling all seven visible level-2 target slots with ACTION6 completes the level automatically without ACTION5.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Across the supplied level-2 successful trajectories, the seventh placement left the analyzed level at 2/NOT_FINISHED; the observed completion happened only on the subsequent ACTION5."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION7 has no visible effect on level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "One agent directly observed ACTION7 undoing a recent placement, restoring the bottom tile and removing the placed block while remaining on level 2."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, does the order of selecting and placing colors matter, or only the final central slot contents at the time ACTION5 is pressed?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, would ACTION5 do nothing, fail, or advance under an empty, partially filled, or incorrectly filled central panel state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, is matching the top-row motif order required, or was the observed successful order 9, 14, 11, 15 only one sufficient final configuration?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What, if anything, does ACTION7 do on level 0? It was visible as an available action at initialization, but no supplied level-0 benchmark-visible transition exercises it.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Across levels, is the y=53 strip a required completion variable, a visual progress/input-history indicator, or a correlated side effect of placements/checks? It changed during non-completing actions on levels 0, 1, and 2, including a non-completing level-2 ACTION5.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is ACTION5 strictly required for level-1 completion, or were other possible completion triggers simply not exercised? All supplied level-1 completions occurred on ACTION5 after the corrected arrangement, while prior placements/rearrangements left level_after=1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the general rule for recursive or nested panel traversal beyond the observed level-1 and level-2 layouts? Level 2 strengthens the pattern that embedded or lower-panel structure affects slot order, but the exact rule remains scoped to supplied levels rather than proven for future layouts.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the exact history/selection conditions for ACTION7? It undid recent placements in several level-1 routes and one level-2 route, but ACTION7 immediately after an ACTION5 test in one trajectory produced no visible cell change.",
+      "observed_levels": [
+        1,
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "The effect of RESET on level 2 remains unresolved because RESET was available but not used in the supplied level-2 gameplay traces.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, whether each individual color-to-slot assignment in the observed solved arrangement is necessary remains unverified because no supplied trajectory submits a complete alternate filled-board assignment.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 2, what exactly would ACTION5 do after a partially filled or incorrectly filled board that has not been undone? The evidence shows an unsolved/restored board did not complete and solved boards did complete, but no submitted persistent partial or fully wrong board is supplied.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Selectable bottom color tile state: ACTION6 on bottom colored tiles produced a color-0 highlight around the clicked tile without immediate level completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Central slot contents: after a bottom tile was highlighted, ACTION6 on a central slot filled that slot with the selected color; the observed successful fills were color9, color14, color11, and color15 in the four central slots.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level/reset state: RESET produced the level-0 initial state with state NOT_FINISHED and available actions ACTION5, ACTION6, ACTION7, and RESET.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Initial visible layout: a top color-5 bar contains four colored motifs in order 9, 14, 11, 15; a central color-8 framed panel contains four color-2 2x2 squares; a full-width color-2 horizontal line appears at y=53; and bottom 4x4 colored tiles are arranged 14, 15, 9, 11.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Progress-line marker: each successful central placement changed one far-right cell of the horizontal line at y=53 from color2 to color3, moving leftward from x=63 through x=60 across the four placements.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Submit/advance state: ACTION5 was exercised only after the four central slots were filled, and in that filled-panel state it advanced from level_before=0 to level_after=1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 acted as a context-dependent validation/submit control: on incorrect or unsolved states it changed visible feedback such as the y=53 strip/animation while keeping level_after=1, but on the connector-path arrangement it advanced level_before=1 to level_after=2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION7 could undo recent placements: when used after placed tiles were present, it cleared the most recently filled panel slot back to gray/background and restored that color to the bottom source tile, with repeated uses unwinding placements in reverse order.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Slot occupancy/color state: after a palette color was selected, ACTION6 on an empty gray panel slot filled that slot with the selected 4x4 color block, cleared/restored the source selection area, advanced a y=53 strip cell, and left level_after=1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-1 entry layout: the top clue row showed seven boxed colors in order 12/c, 15/f, 8, 9, 14/e, 11/b, 6; the play area had three upper panel slots and four lower panel slots with a connector-like feature; the bottom selectable tiles contained the same colors in a different order, observed as 8, 15/f, 14/e, 12/c, 6, 9, 11/b.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 could select an already occupied panel slot, drawing a white/color-0 outline around the placed block while leaving its inner color in place and not immediately advancing the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A selected occupied-slot color could be placed onto another occupied slot, producing a swap/carry operation: the target received the selected color and the source received the displaced target color.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Palette/slot selection state: ACTION6 on a bottom palette tile selected it by adding a white/color-0 outline or halo and did not immediately advance the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A placed tile could be moved directly into an empty panel slot: selecting a placed tile with ACTION6 and clicking an empty slot moved that color to the empty slot and restored the source slot to gray/empty.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "RESET from a failed filled board restored the initial level-1 layout: placed colors were removed, bottom inventory tiles reappeared, the y=53 strip markers reverted, and the game remained on level 1 in NOT_FINISHED state.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Current filled-slot arrangement mattered for completion. The observed successful arrangement placed the top code along a connector/nested path: upper-left=12/c, upper-middle=15/f, lower-left=8, lower-second=9, lower-third=14/e, lower-right=11/b, and upper-right=6. The simple row-major split upper 12/c,15/f,8 and lower 9,14/e,11/b,6 stayed unfinished after ACTION5.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A horizontal strip near y=53 changed during palette-to-slot placements, occupied-slot rearrangements, and failed ACTION5 checks. Because these changes occurred both without completion and immediately before successful checks, the strip is a visible state variable but its causal role in the win rule remains unresolved.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 acted as a context-dependent validation/submit control on level 2: ACTION5 after the solved seven-slot arrangement advanced from level 2 to level 3, while one trajectory showed ACTION5 on an unsolved/restored board only changed feedback/strip state and left the level at 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION7 on level 2 could undo a recent placement: in one trajectory, after color-12 had been placed into a lower panel slot, ACTION7 removed that placed block, restored the bottom color-12 tile, and left level 2 NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Selectable bottom-tile state: ACTION6 on a bottom color block selected/highlighted that block, repeatedly changing a 20-cell bottom-region outline from background color 4 to color 0, while leaving level_after=2 and state NOT_FINISHED.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-2 entry layout: the level began in NOT_FINISHED state with actions ACTION5, ACTION6, ACTION7, and RESET. The visible puzzle showed a top clue row of seven colors 8,14,15,11,6,9,12; a compound central layout with three upper gray slot markers and two gray slot markers in each of two lower framed panels; a y=53 strip; and bottom 4x4 selectable blocks in order 12,14,15,11,9,6,8.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Current filled-slot arrangement at submit time mattered. All supplied successful level-2 trajectories used the same observed color-to-slot mapping: color 8 to the upper/main left slot, 14 to the lower-left panel left slot, 15 to the lower-left panel right slot, 11 to the upper/main middle slot, 6 to the lower-right panel left slot, 9 to the lower-right panel right slot, and 12 to the upper/main right slot. This matches the top clue order 8,14,15,11,6,9,12 when the compound layout is traversed as main-left, lower-left pair, main-middle, lower-right pair, main-right.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Target-slot contents/source state: after a bottom tile was selected, ACTION6 on a gray target location placed that selected color into the corresponding destination area, cleared the selection overlay/source state, advanced one y=53 status/progress cell, and still left level_after=2 before the final submit.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The level-2 y=53 strip changed during non-completing actions: each observed placement converted one strip/status cell from color 2 to color 3, and one trajectory also showed an unsolved ACTION5 advancing one strip cell without changing the level. The strip therefore records visible progress or feedback, but its causal role in the win predicate remains unresolved.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sk48",
+  "level_index": 7,
+  "after_level": 6,
+  "card_count": 64,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, Level 0 completion occurred on ACTION4 after earlier visible color-8 and color-14 progress/contact marks and a final lane repositioning. Successful siblings also completed Level 0 on final ACTION4 after related prior manipulation.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across Levels 0-6, the visible movement model is consistent at a high level: ACTION4 extends or pushes the active connector/train rightward for horizontal sources, ACTION3 retracts/cuts or pulls leftward in context, and ACTION1/ACTION2 move the active source/cable vertically while carrying connected or bridged parts when not blocked. On dual-source Levels 5-6, purple/top source uses ACTION3/ACTION4 for horizontal rail motion and ACTION1/ACTION2 for vertical shaft retraction/extension.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 completed on a final ACTION4 in the physical winner after visible lower-panel progress through earlier colors; one successful sibling also completed on a final ACTION4.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Lower-legend hollowing is not a simple always-permanent collected-token record. Marks can persist through some movement and source switching, but can disappear after disconnection, over-retraction, unfavorable movement, collision, or undoing/rolling back the accepting relation. Levels 5 and 6 repeatedly show live source-specific status hollows refilling when their physical/source relations are broken.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 completed on ACTION4 from a horizontal final chain/order state. In the physical winner, source/plug, red, orange, blue, and green were aligned on the same upper row in left-to-right order; red/orange/blue were already hollowed, green was still full, and ACTION4 advanced the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 failed siblings repeatedly reached the red/orange/blue hollowed frontier with green still solid, then found that simple upward movement, full right-tail extension, ACTION4 from the blue row, or ACTION6 on green did not finish. This preserves the green-endgame boundary instead of letting the later success erase it.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 completed in the physical winner after blue/green/red statuses were hollow, orange was pulled left into the yellow column on a lower work row, and ACTION1 lifted from that state.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 failed siblings independently confirmed the blue/red hollow checkpoint from reset-like routes and independently showed it is insufficient by itself.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4 completed in the physical winner after constructing an accessible raised-row chain in visible order red-blue-red, then extending/pushing the source/cable through that raised-row pattern with ACTION4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 4 failed siblings repeatedly tested full and partial attached blue trains directly above or below red, including one-blue and two-blue variants, and found that vertical moves did not hollow red or complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The observed Level 5 completion transition occurred in the physical winner: after an all-red purple-column/status relation had been established and the route had prepared a clean magenta-accessible blue-blue-blue train, the final magenta ACTION4 sequence through that clean blue train completed Level 5 and advanced to Level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 5 failed siblings independently confirmed that a clean magenta-accessible blue-blue-blue train can hollow all three blue icons and also independently showed that all-blue by itself remains NOT_FINISHED.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 5 failed siblings independently confirmed that a clean purple-accessible vertical red column can hollow all three red icons and also independently showed that all-red by itself remains NOT_FINISHED.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The observed Level 6 completion transition occurred in the physical winner: after purple red-green-red icons had been hollowed and preserved through later retraction/source switching, the final magenta ACTION4 sequence through blue-green-blue advanced Level 6 to Level 7.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The Level 6 completion predicate requires more than one source-specific status set alone: magenta-only and purple-only were insufficient, several four-of-six partial states were insufficient, and the winner completed only after purple R-G-R progress plus final magenta B-G-B acceptance. The exact engine predicate\u2014simultaneous visible hollows, persistent hidden flags, final physical arrangement, or a combination\u2014remains unisolated.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 four-of-six frontiers such as magenta B1+G with purple R1+G, or magenta B-G-B with purple R+G but final red solid, were insufficient. These states remained NOT_FINISHED and preserve the boundary that missing final blue/red relations matter.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All three Level 6 magenta blue-green-blue status icons hollow by themselves were not sufficient for completion. The physical winner had a prior magenta B-G-B accepted state while Level 6 remained active, and failed siblings independently reached all-magenta states without advancing.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On Level 6, a magenta-accessible horizontal blue-green-blue train can hollow the three magenta-side status icons in blue, green, blue order by repeated magenta ACTION4. This is a progress mechanic and is not by itself a completion predicate.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "All three Level 6 purple red-green-red status icons hollow by themselves were not sufficient for completion. One sibling reached all right/purple icons hollow while the left/magenta group remained solid and the level stayed NOT_FINISHED; the winner completed only later during a final magenta B-G-B ACTION4 sequence after purple progress.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On Level 6, a purple-accessible red-green-red relation can hollow the three purple-side status icons. The physical winner hollowed purple red, green, and red before the final magenta phase; one failed sibling separately achieved all three right/purple icons with a vertical relation while the level remained unfinished.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 magenta and purple status hollows are live/context-dependent. Switching active sources can preserve them when the responsible relation remains, but magenta ACTION3 over-retraction, purple ACTION1 over-retraction, or later disruptive movements can refill blue, green, or red icons.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 failed siblings independently confirmed magenta-side B-G-B progress: a horizontal blue-green-blue train can hollow the three magenta-side icons, but all-magenta status alone remained NOT_FINISHED.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 failed siblings preserved a robust four-of-six boundary: MB1/MG plus PR1/PG, or magenta B-G-B plus purple R-G with final red solid, remained NOT_FINISHED under repeated simple extension, side-push, click, and lift/drop tests.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 failed siblings distinguished visible motion from status acceptance: purple and magenta actions could drop, drag, lift, or shift blocks, yet still not hollow missing final icons when the relation/order was wrong or blocked.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 failed siblings showed that wrong-order or incomplete visible relations do not satisfy the recipes: B-B-G-like magenta rows hollowed only the first blue or stalled before green, and direct purple contact with green before/without the required red relation failed to hollow purple green.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 6 failed siblings independently confirmed purple-side red/green progress and one all-purple route: one sibling hollowed all three right/purple icons with a vertical relation while staying NOT_FINISHED, while two other siblings repeatedly reached purple R-G with final red still solid.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly extending to or marking a first target alone completes early levels.",
+      "observed_levels": [
+        0,
+        1,
+        2
+      ],
+      "limits": [
+        "Across Levels 0-2, partial lower/status progress was observed while the level stayed active; later ordered relations and final actions were required."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The Level 3 blue/red hollow checkpoint alone completes the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The red/blue hollow checkpoint was repeatedly reached in the winner and failed siblings while Level 3 remained NOT_FINISHED; the winner required later green/orange manipulation and final ACTION1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 4 is solved by clean ACTION4, direct full/partial blue above or below red, source-only cable around red, raised red alone, or preserving the initial blue hollow alone.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Failed siblings and the winner's non-terminal states showed these direct models did not move/hollow red or did not complete. The Level 4 winner instead built a raised accessible red-blue-red chain and completed with ACTION4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All three red status icons hollow alone complete Level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The physical winner and multiple failed siblings reached all-red states while the level stayed NOT_FINISHED; the winner only completed later during final clean-blue magenta ACTION4 acceptance."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All three blue status icons hollow alone complete Level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The physical winner and multiple failed siblings reached all-blue states while Level 5 remained NOT_FINISHED; completion in the winner occurred only later after red-column/status work and a final clean-blue ACTION4 sequence."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A red-before-blue horizontal train is sufficient to hollow all three blue icons on Level 5.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Routes with magenta-facing red\u2192blue\u2192blue\u2192blue rows hollowed only later blue icons, leaving the first blue solid. Clean blue-first rows were needed for all-blue status."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On Level 6, mere direct cable contact with the shared green or adjacent final red is enough to advance the missing purple or magenta status.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Failed routes showed purple cable/contact through or near green before the ordered red relation did not hollow purple green, and after R-G progress simple ACTION4, ACTION2, ACTION1, or ACTION6 tests toward the remaining red did not hollow final red."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All three magenta blue-green-blue status icons alone complete Level 6.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "The Level 6 winner and failed siblings reached all-magenta B-G-B hollow states while Level 6 remained NOT_FINISHED; the winner completed only after purple R-G-R progress and a later final magenta ACTION4 sequence."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On Level 6, wrong-order B-B-G-like horizontal rows or direct dropped-blue staging automatically satisfy magenta B-G-B.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Failed siblings built wrong-order or blocked rows where only the first blue hollowed, green stayed solid, or final blue stayed solid despite visible block movement; correct B-G-B ordering was required in successful magenta progress observations."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "All three purple red-green-red status icons alone complete Level 6.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "One sibling reached all three right/purple icons hollow while the left/magenta group remained solid and the level stayed NOT_FINISHED; the winner's completion occurred only with both purple progress and a final magenta B-G-B acceptance."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A Level 6 four-of-six state such as MB1+MG+PR1+PG, or magenta B-G-B plus purple R-G with final red solid, is sufficient.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "Three failed siblings reached these partial frontiers and tested simple extension, side-push, click, lift/drop, and retraction variants without a level transition."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the row-53/counter-divider cells that often change during blocked or non-completing actions across Levels 3-6?",
+      "observed_levels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How broad is ACTION7's undo depth and scope on dual-source levels, given that it restores many recent status/block changes but can leave small divider/counter differences or contextual movement traces?",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Across Levels 5 and 6, what distinguishes a visible status-hollow display from the exact completion predicate: all-one-side statuses were insufficient on both levels, but the winner transitions occurred only after a second source-specific relation and a final magenta acceptance.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 6, what exact geometry allows the final magenta blue to be accepted after magenta blue-green progress? Sibling attempts showed blue pulls, staging upper blues, raising magenta into a staged blue, and blocked drops could move pieces without hollowing the final blue.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which actions in the Level 6 winning construction were strictly necessary is unresolved: the visible winner route used RESET, source switching, block repositioning, purple status completion, and final magenta pushes, but success only verifies the final level transition, not necessity of every prior action.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are accepted status icons generally reversible or only reversible under source-specific physical changes? On Level 6, purple progress persisted through some retraction/source switching, while excessive magenta or purple retraction could refill status icons.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Which physical arrangement at the Level 6 final ACTION4 is necessary beyond visible status progress: the route completed after purple-column manipulation and final magenta blue-green-blue pushes, but visible frames do not isolate the minimal required block layout.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 6, does the internal completion rule require both recipe/status sets to be simultaneously visible as hollow, or is a persistent hidden progress flag sufficient once a set has been accepted?",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 6, what exact geometry allows the final purple red to be accepted after purple red-green progress? Sibling attempts showed adjacent-red ACTION4, extra ACTION2, ACTION1 reversal, and ACTION6 clicking red were insufficient in tested geometries, while the winner did accept final red in a different setup.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 behaves as a contextual undo/back action. It can restore recent visible cable, block, connector, or status states, but exact scope is contextual and it does not represent a completion signal. Level 6 siblings used it to undo harmful status loss or recent block/cable changes.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION4 generally extends or pushes the active connector/train rightward for the left/magenta source, while ACTION3 retracts, cuts, or pulls leftward depending on attachment and stop conditions. For top/purple on dual-source levels, ACTION3/ACTION4 move the top source horizontally along its rail and can drag or shift an aligned column if the shaft is extended.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION1/ACTION2 move the active source/cable vertically by coarse lanes when not blocked. With the left/magenta apparatus, vertical moves can carry or reposition connected horizontal trains; with the top/purple apparatus, ACTION2 extends downward and ACTION1 retracts upward, sometimes moving contacted columns.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Across supplied levels, the visible reset/entry layouts include an upper playfield with movable colored blocks and a lower legend/status strip whose icons can change fill/hollow state. Levels 5 and 6 specifically use two selectable source/control systems, a left magenta source and a top purple source, with source-specific lower recipes/status groups.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "RESET restores the current level's visible entry/reset layout, clearing moved block arrangements and visible status progress while leaving the analyzed level active and not by itself completing the level. Level 6 resets restored the clean two-source layout and all six status icons to solid.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Lower legend/status icons are visible state variables. Icons can hollow when a source-specific color relation is live/accepted; they can persist through some movement and source switching, but they can also refill after over-retraction, disconnection, unfavorable movement, or loss of the responsible relation. Level 6 reinforces this with magenta blue-green-blue and purple red-green-red status liveness.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 has a distinct final-target spatial variable involving green's relation to accepted blue. Reaching red/orange/blue hollowed with green vertically above or directly pinned over blue was repeatedly insufficient; successful completions reached a horizontal row relation where source, red, orange, blue, and green were aligned left-to-right before final ACTION4 completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 uses two visible status groups associated with marker columns. Blue/red hollowing is a reliable intermediate checkpoint but insufficient; the physical winner later manipulated green and then completed only after orange was pulled left into the yellow column on a lower work row and lifted with ACTION1.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Small row-53/status-divider/counter cells change during many blocked, stop, connector-only, or otherwise non-winning actions. These are real visible changes but are distinct from movable-block motion, lower icon hollowing, and level completion.",
+      "observed_levels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4's successful terminal visible relation was an accessible raised-row red-blue-red chain. Prior direct blue-over/under-red and source-only cable approaches were insufficient; the final winner restructured red/blue blocks into raised red-blue-red and finished by repeated ACTION4 extension through that chain.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 has separate source-specific visible status dimensions: a magenta-accessible clean horizontal blue-blue-blue train can hollow all three blue icons, and a purple-accessible vertical red column can hollow all three red icons. Both dimensions are useful but neither all-blue alone nor all-red alone completed the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The observed Level 5 terminal win state was not all-blue alone and not all-red alone. In the physical winner, all-red/red-column work had already been established, and the immediate completion transition was a magenta ACTION4 sequence through a clean horizontal blue train.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On dual-source levels, ACTION6 with meaningful coordinates on a visible source selects or toggles active control between the left/magenta horizontal apparatus and the top/purple vertical apparatus. Source selection changes visible source/status highlighting but does not itself complete the level. ACTION6 with no useful coordinate or on non-source targets can be a no-op.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 reset/entry layout has a left magenta source, a top purple source, two blue blocks, two red blocks, one green block, and lower status groups corresponding to magenta blue-green-blue and purple red-green-red. All six target status icons are initially solid.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On Level 6, with magenta active, a horizontal blue-green-blue train on the magenta-accessible row can hollow the magenta-side blue, green, and blue icons in sequence under repeated ACTION4. Partial or wrong-order rows can hollow only earlier icons or none, and all three magenta icons alone do not complete the level.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On Level 6, with purple active, vertical red-green-red handling can hollow the purple-side red, green, and red icons. The winner hollowed the purple red-green-red set before the final magenta phase; one failed sibling separately hollowed all three right/purple icons with a vertical column while the level remained unfinished because the magenta group was not complete.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 accepted status hollows are live/contextual rather than simple permanent tokens. Magenta B-G-B and purple R/G or R-G-R hollows can persist through some source switching, retraction, and movement, but over-retracting or disrupting the physical relation can refill a magenta blue/green icon or a purple red/green icon.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The observed Level 6 terminal transition is consistent with requiring both source-specific recipe/status sets. In the physical winner, purple red-green-red had been hollowed earlier and persisted, while the level advanced only on the final magenta ACTION4 sequence through blue-green-blue. Failed siblings reached magenta-only, purple-only, and four-of-six partial states without completing.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    }
+  ]
+}

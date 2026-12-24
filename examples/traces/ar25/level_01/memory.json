@@ -1,0 +1,556 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "ar25",
+  "level_index": 1,
+  "after_level": 1,
+  "card_count": 58,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION7 is not a simple no-op on level 0: in tested contexts it changed the central object arrangement horizontally, often reversing or reproducing an ACTION3-style offset, while not advancing the right-edge trace and not immediately completing level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Every recorded successful level-0 trajectory ended the analyzed level with ACTION2, after prior object movement on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful level-0 routes support a two-phase observed pattern: horizontal translation first places the color-4 object toward the lower-right color-11 region, but horizontal alignment alone leaves level 0 unfinished; subsequent ACTION2 descent is what eventually reaches the completion transition.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Many actions that left level 0 NOT_FINISHED nevertheless visibly changed the grid, including central-object movement and persistent right-edge trace updates; non-completion is not evidence of no effect.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The recorded non-reset level-0 winner sequence ACTION4, ACTION7, ACTION3, ACTION2, ACTION3\u00d74, ACTION2\u00d79 was sufficient to reach the completion transition; the trace does not prove that each prefix action was necessary.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 0 was an ACTION2 that advanced from level_before=0 to level_after=1 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1 was observed only in level-0 sibling routes, not in the physical level-0 winner. In tested states it shifted both central objects upward by 3 rows, advanced the right-edge trace by one cell, and did not immediately complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 coordinate clicks tested in level-0 sibling routes did not visibly change the frame and did not immediately complete the level; this remains scoped to the specific coordinates and states tested.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 was a level-0 sibling-only tested mechanic: it changed the right-edge trace but did not move the central polyominoes or immediately solve the level in the tested states.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 1, ACTION5 visibly transfers the color-0 marker pattern from the divider/axis to the right color-5 object, and after that transfer ACTION2 becomes an effective object-down control; ACTION5 itself is not the immediate completion action in the observed routes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The final successful action on level 1 is not uniquely ACTION2 across recorded successes: four agents completed on ACTION2, while two completed on ACTION3 after post-descent selection toggles.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Many level-1 actions that left the level NOT_FINISHED nevertheless visibly changed the grid, including axis/piece horizontal shifts, selection-marker transfers, object-mode movement, and right-edge trace increments.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The right-edge color11-to-color5 trace is not sufficient by itself to complete level 1, because it advanced on many non-completing movement/toggle actions before the final transition.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across all six successful level-1 trajectories, completion is associated with routing the color-4 stepped piece toward the lower-left color-11 stepped component. Routes that completed on ACTION2 had already horizontally aligned the color-4 piece with the target before descent; routes that ended on ACTION3 had first descended to target height while still horizontally offset, then shifted left to complete.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In at least two successful sibling routes, moving downward until the color-4 piece reached the lower target height while still horizontally offset was insufficient: after ACTION2\u00d78, the level remained unfinished at about the region (9,42)-(24,54), and completion occurred only after ACTION5 then ACTION3.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The recorded level-1 physical winner route ACTION4, ACTION7, ACTION3, ACTION2, ACTION3, ACTION2, ACTION5, ACTION2\u00d78 was sufficient to complete level 1; the route does not prove that ACTION4/ACTION7 or the no-op ACTION2 tests were necessary.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint-producing transition for level 1 was an ACTION2 that advanced the trajectory from level_before=1 to level_after=2 and set completed_analyzed_level=True.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION1 in the initial/divider-selected level-1 state was sibling-only relative to the physical winner and produced no visible grid change or completion in the tested routes.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 coordinate clicks tested in level-1 sibling routes did not visibly change the grid or complete the level; this rejects only the tested clicks/states, not every possible ACTION6 use.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A sibling-only successful completion pattern on level 1 was ACTION2 descent to target height while horizontally offset, followed by ACTION5 and a final ACTION3; this pattern completed two sibling routes but is not the physical winner lineage.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Object-mode horizontal movement on level 1 was established by successful sibling routes: with color-0 markers inside the right color-5 object, ACTION3 and ACTION4 move the color-4 and color5/0 objects in opposite horizontal directions. The physical winner did not exercise this object-mode horizontal variable.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A single basic exploratory action from the reset/early tested states immediately solves level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Sibling tests of ACTION1, ACTION2, ACTION3, ACTION4, ACTION5, ACTION7, and tested ACTION6 contexts all left level_after=0/NOT_FINISHED, even when the actions had visible effects."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The right-edge color-11-to-color-5 trace alone immediately triggers completion on level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "The trace advanced through many rows while level 0 remained unfinished, and ACTION5 could advance only the trace without moving the objects or completing the level. Completion was observed later during ACTION2 descent after horizontal positioning."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Horizontal alignment of the color-4 object by itself is sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Multiple successful routes reached a far-right/horizontally aligned color-4 state while level 0 remained NOT_FINISHED; completion occurred only after subsequent ACTION2 descent."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The tested ACTION6 clicks visibly move the pieces or complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "In the tested sibling coordinates/states, ACTION6 produced no visible frame change and did not complete level 0. This rejects only the tested-click claim, not every possible ACTION6 use."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Non-completing actions on level 0 are no-ops.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Many non-completing actions visibly moved the central shapes and/or advanced the right-edge trace while leaving level 0 unfinished."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The tested ACTION6 clicks visibly move level-1 pieces or complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The tested ACTION6 clicks produced no visible grid changes and did not complete level 1. This rejects only the tested click coordinates/states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Initial level-1 ACTION1 or ACTION2 movement in divider-selected mode is enough to move the pieces or complete the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Initial/divider-mode ACTION2 was visibly a no-op in the physical winner and all sibling routes that tested it; initial/divider-mode ACTION1 was also a no-op in the sibling routes that tested it. The level remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The right-edge color11-to-color5 trace alone triggers level-1 completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The right-edge trace advanced during many non-completing state-changing/toggle actions in all successful routes. Its role remains unresolved, but visible trace increments alone were insufficient."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Every successful level-1 trajectory must end with ACTION2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "The physical winner and several siblings ended with ACTION2, but two other agents completed level 1 on final ACTION3 transitions. Therefore final ACTION2 is not universal for level 1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 alone completes level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "ACTION5 repeatedly changed the color-0 marker placement and often advanced the right-edge trace, but observed ACTION5 presses left level 1 NOT_FINISHED; completion occurred only after later movement or adjustment actions."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Vertical target-height alignment alone is sufficient for level-1 completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "In two trajectories, eight ACTION2 descent presses placed the color-4 piece at target height while still horizontally offset and the level remained NOT_FINISHED; a later ACTION5 and ACTION3 were needed for those routes to complete."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Non-completing actions on level 1 are no-ops.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Many precompletion actions visibly moved the divider, color-4 piece, right color5/color0 piece, color-0 markers, or right-edge trace while the level remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact spatial/color-contact condition made the final ACTION2 complete level 0, rather than the preceding late-delta ACTION2 steps that already interacted with the lower-right color-11 region?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were the physical winner's level-0 early ACTION4 then ACTION7 prefix actions necessary, or did they mainly leave an action-history/right-edge marker while returning the central objects toward an earlier horizontal state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Is the persistent right-edge color-5 trace required for completion, or is it an incidental visible action-history marker?",
+      "observed_levels": [
+        0,
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact scope of ACTION7's stored reversal behavior on level 1? It can undo/reverse visible movement without right-edge progress in several contexts, but at untouched start it was a no-op and it does not simply restore the entire grid including the right-edge trace.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does ACTION5 merely toggle visible color-0 markers, or does it also set a hidden control/selection state required for the final level-1 predicate? The visible toggle is established, but the hidden contribution to completion is not isolated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final level-1 configuration triggers completion, and is it only color-4 covering the lower-left color-11 target or also a coupled condition involving the right color5/color0 piece, divider/axis, or selection mode?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were the physical winner's level-1 early ACTION4 then ACTION7 detour and the two pre-ACTION5 no-op ACTION2 tests necessary, or were they exploratory/state-history steps before the actual setup of left alignment, ACTION5, and descent?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION5, in the tested level-0 sibling states, did not move the central shaped objects and did not complete the level; its visible effect was one additional right-edge x=63 color-11-to-color-5 change.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 coordinate clicks tested in four successful sibling routes produced no visible grid/hash change and did not complete the level. This is only established for the tested coordinates and states, not for every possible ACTION6 coordinate or context.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 0 starts/reset-displays as NOT_FINISHED with levels_completed=0 and available ACTION1-ACTION7 plus RESET. The visible layout includes a mostly color-9 field, a vertical color-10 divider around x=30..32, a color-5/0 shaped object left of the divider, a color-4 shaped object right of the divider, color-11 material on the right edge/lower-right, and a color-5 bottom row.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "In five successful trajectories, the final descent entered a late precompletion phase where ACTION2 still left level 0 unfinished but had a different visual delta than earlier 109-cell movement steps, including color-11 loss and small color-4/color-5 changes. This is strong evidence of a late interaction near the lower/right structure, but those altered-delta steps were still insufficient until the later completing ACTION2.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The lower-right color-11 L-like region is a repeatedly observed target-like area. Successful sibling routes horizontally positioned the color-4 object near the lower-right color-11 region and then used ACTION2 descent until completion. The physical winner also used horizontal separation plus repeated ACTION2 descent and completed on ACTION2, but the exact hidden contact/overlap rule is not isolated.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Horizontal controls move the two central objects in opposite directions around the color-10 divider. ACTION3 separates them, moving the color-5/0 object left and the color-4 object right by 3-column steps. ACTION4 moves them back toward center in tested contexts. ACTION7 can also change/reverse the horizontal object placement in context, usually without advancing the right-edge trace.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The two central shaped objects form a paired vertical-translation system. ACTION1 can shift both objects upward by one 3-row step in tested sibling states, while ACTION2 shifts both objects downward by one 3-row step. Repeated ACTION2 descent was used before every recorded successful level-0 transition, including the physical winner.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A persistent right-edge trace/counter is visible: many non-click controls convert successive x=63 color-11 cells to color-5 from the top downward. ACTION7 did not visibly advance this trace in the tested contexts, and tested ACTION6 clicks produced no visible advance. The trace persisted across movement reversals, but its necessity for completion remains unresolved.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 toggles the color-0 marker/selection pattern between the divider/axis and the right color-5 object. From the initial divider-selected state it removes the 21 color-0 divider markers and creates 8 color-0 cells inside the right-side color-5 motif; later ACTION5 presses can reverse the placement. ACTION5 itself did not immediately complete the level in the observed routes, but all successful routes used ACTION5 before effective object-mode movement or final adjustment.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 is context-dependent on level 1. In some states it reverses or restores recent horizontal/vertical object placement without advancing the right-edge trace; at untouched start in one sibling route it produced no visible change. In the physical winner, ACTION7 after ACTION4 restored the main color-4 and divider geometry back to entry-like x positions while leaving the right-edge difference accumulated.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 coordinate clicks tested in level-1 sibling routes produced no visible grid change and did not complete the level. This is established only for the tested coordinates/states, including clicks on or near the color-4 body and color-5/white-hole region.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "When the color-0 markers are on the color-10 divider/axis, horizontal controls move the divider/marker band and the color-4 piece. ACTION3 shifts the color-4 piece and the color10/color0 band left; ACTION4 shifts them right or reverses a left shift. In the physical winner this variable was exercised by ACTION4 right, ACTION7 back, and two ACTION3 moves left to color4 the region (3,18)-(18,30) with the band at x=30..32 before the later solving descent.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 1 begins at the checkpoint in NOT_FINISHED state with ACTION1-ACTION7 and RESET available. The visible layout has a color-9 background, a color-10 vertical divider/axis around x=36..38 with 21 color-0 markers, a color-4 stepped piece at about the region (15,18)-(30,30), a color-5 stepped partner on the right at about the region (45,18)-(60,30) plus a color-5 bottom row, a color-11 right-edge column, and a separate lower-left color-11 stepped component at about the region (3,42)-(18,54). Because sibling artifacts share the checkpoint-entry frame, this common entry observation is counted once.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower-left color-11 stepped component is the supported target-like completion structure for level 1. Successful routes consistently moved the color-4 stepped piece toward the lower-left component at x\u22483..18/y\u224842..54. In the physical winner, color4 was horizontally placed at x=3..18 before ACTION5, then repeated ACTION2 descent ended with the level transition. Sibling contrasts show that vertical target-height alignment at x=9..24 remained insufficient until a final ACTION3 shifted color4 left toward x=3..18.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "With the marker pattern inside the right color-5 object, horizontal movement differs from divider mode: sibling traces show ACTION3 moving the color-4 piece right while the color5/color0 motif moves left, and ACTION4 moving the color-4 piece left while the color5/color0 motif moves right. This object-mode horizontal variable was used by siblings to align the color-4 piece with the lower-left target, but it was not exercised by the physical winner after ACTION5.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "With the color-0 marker pattern inside the right color-5 object, ACTION2 moves the color-4 piece and the right color5/color0 motif downward by 3 rows per effective press. Every recorded successful level-1 trajectory used repeated object-mode ACTION2 downward movement before completion; in four routes the final completing action was itself ACTION2, while in two routes the descent brought the color-4 piece to target height but required a later horizontal ACTION3.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "The right-edge color-11 column again behaves as a persistent visible trace: many state-changing or selection-toggle actions convert the next top cell from color11 to color5, while no-change actions and observed ACTION7 reversals do not advance it. The trace is not sufficient by itself, because many such increments occurred before non-completing states in every successful route.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Vertical controls are visibly mode-gated. In divider-selected or initial-like states, tested ACTION2 produced no visible grid change in all six successful trajectories and ACTION1 also no-oped in tested sibling states. After ACTION5 moved the color-0 markers into the right color-5 object, ACTION2 became effective and moved the active color-4 and right color5/color0 motifs downward; ACTION1 was also observed as the upward inverse in sibling object-mode tests.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    }
+  ]
+}

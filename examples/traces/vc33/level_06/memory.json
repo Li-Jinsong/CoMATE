@@ -1,0 +1,612 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "vc33",
+  "level_index": 6,
+  "after_level": 5,
+  "card_count": 62,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical checkpoint lineage consists of six winner transitions, for levels 0 through 5. Successful sibling routes are knowledge evidence only and do not replace any physical winner transition.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across supplied levels, top-row color-7-to-color-4 status changes are not sufficient to explain completion: many non-winning accepted clicks changed the strip, and long Level-2 through Level-5 routes could reach GAME_OVER or near-exhaustion without a level transition.",
+      "observed_levels": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Some successful Level-2 siblings completed on the rightmost/yellow-left control rather than on the physical winner's green-side final x12 click, independently showing that the final coordinate is route-state-dependent and must not be substituted into the physical lineage.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 siblings showed that the rightmost-right pad around x58/y62 is active and reverses the rightmost-left transfer by moving volume back toward the far-right reservoir. The physical winner did not need this opposite pad.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two level-3 successful siblings showed the first orange gate can be reversible: after moving the cargo across the first shaft, another click on the still-active orange first insert could move the cargo back left. This is a route-local mechanic, not part of the physical winner route.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Successful Level-4 trajectories ended on different final blue-pad coordinates from different prepared states: the physical winner completed on top-upper, while successful siblings also completed from top-upper or bottom-lower after different final adjustments. Therefore a universal final-coordinate rule is rejected for Level 4.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two level-4 successful siblings completed on bottom-lower final actions at approximately (62,53), whereas the physical winner completed on top-upper and other siblings completed on top-upper from different prepared states. This strengthens the route-state-dependent final-action frontier without changing the physical lineage.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two level-4 successful siblings independently reproduced a near-final pattern where green was aligned in the bottom chamber, yellow was one step short or blocked at the top, a middle-upper preparatory click changed capacity, and the next top-upper click completed the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 blue pads are paired 3-cell reservoir/front controls: left upper/lower trade volume between the upper-left cargo reservoir and lower reservoir, while center upper/lower trade volume between the upper-right reservoir and lower reservoir. These controls can be reversible, can carry the cargo when the cargo is in the affected reservoir, and can stall at boundary states.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The supported Level-5 completion pattern is historical and scoped: all supplied successes routed the cargo upper-left -> lower reservoir -> upper-right chamber, then applied repeated center/upper-right pad clicks until the level transitioned. The winner proves this route can complete, not that every exploratory or preceding action was necessary.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact Level-5 final predicate remains mixed: the successes are consistent with moving the upper-right cargo toward contact or alignment with the fixed yellow marker, but the old-level solved frame is hidden by the transition and no controlled trace isolates whether marker contact, cargo alignment, a front-width threshold, or a combined condition is decisive.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In Level 5, an orange gate click transfers cargo only when the cargo is at the relevant source side: the active left gate moved cargo downward into the lower reservoir, and the active right/center gate moved lower cargo upward into the upper-right chamber. Active right-gate clicks without cargo adjacent did not produce a persistent transfer or completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical level-5 checkpoint was produced by the physical winner. It completed after the cargo had already been transferred into the upper-right chamber and after repeated upper-right pad clicks; sibling completions on similar or independently found routes do not replace this exact checkpoint transition.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Turning the right/center gate orange, extending the upper-right reservoir toward the fixed yellow marker, or clicking the fixed yellow marker is not sufficient by itself while the movable cargo has not been routed to the needed source or destination side.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two successful Level-5 siblings independently reproduced the same broad solved route as the physical winner: activate/click left gate to lower cargo, move the cargo right in the lower reservoir, activate/click the right or center gate to raise it into the upper-right chamber, then repeatedly click the center/upper-right pad to finish. This supports the Level-5 completion model but does not replace the physical checkpoint transition.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Two failed Level-5 trajectories independently demonstrated that the right/center gate can turn orange while the movable cargo is still in the upper-left reservoir, and that clicking the active gate or fixed yellow marker in that state does not transfer cargo or complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 siblings and failed routes established a rejected frontier: simple left-gate activation hypotheses based only on cargo overlap, A/C equality inside the gate span, lower front at the left-insert right edge, or pressing the cargo against the central divider did not activate or transfer the cargo. The observed left activation required a narrower high upper-right/front relation.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner route should be replaced by a sibling's shorter, later, or more explanatory route.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Only six trajectories are marked as physical winners for levels 0 through 5. Sibling successes are used for knowledge support but do not alter the checkpoint-producing lineage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any ACTION6 click, or top-row color-4 accumulation by itself, is sufficient to complete these levels.",
+      "observed_levels": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Many ACTION6 clicks changed top-row/status cells while leaving the analyzed level NOT_FINISHED. Long Level-2 through Level-5 routes also show status exhaustion can produce GAME_OVER rather than completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A non-completing interaction had no observable effect.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Non-final interactions often changed visible state: Level-1 lower-control clicks moved a plug, Level-2 blue-pad clicks moved reservoirs/markers, Level-3 and Level-4 blue-pad/gate actions moved reservoirs or cargo, and Level-5 blue-pad and orange-gate actions moved reservoirs and cargo while the level stayed NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 4, the final completion action must always be the physical winner's top-upper coordinate or always be bottom-lower.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The physical winner completed on top-upper, while other agents also completed on top-upper from different prepared states and others completed on bottom-lower. Final coordinate depends on route-state and cannot be universalized."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 5, clicking the active left gate immediately completes the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Clicking the orange left gate moved the cargo downward into the lower reservoir but left Level 5 NOT_FINISHED. Successful routes required later lower-reservoir movement, right/center gate transfer, and upper-right movement before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 5, turning the right/center gate orange or clicking it is sufficient by itself to complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The right/center gate could turn orange while the movable cargo was still elsewhere; clicking it in that state did not transfer cargo or complete the level. Successful routes only used the right/center gate productively after the cargo had been moved into the lower reservoir and positioned at the source side."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 5, the left gate activates from simple A/C equality, cargo overlap with the left insert, lower front at the insert's right edge, or pressing the cargo against the divider.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Multiple tested alignments matching those simple hypotheses left the left insert off-white and produced no cargo transfer. The observed left-gate activation required a narrower high upper-right/front relation with the upper-left and lower fronts near the left-gate edge."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 5, blindly continuing center/lower or right/lower movements after lower cargo reaches the right-gate region is sufficient to solve.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Failed and sibling traces showed lower cargo can reach or stall near x30-x33 without the gate turning orange or the level completing; further saturated clicks may only consume the timer and can cause GAME_OVER. Successful routes required additional reservoir/front adjustment and an active cargo-adjacent right/center gate transfer."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 5, simply extending the upper-right reservoir or clicking the fixed yellow marker is enough to complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Upper-right/front extension reached the fixed-yellow region in successful and failed explorations without a level transition when the movable cargo had not yet been routed correctly. Fixed yellow marker clicks were no-ops in tested states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "For Level 5, non-orange off-white insert clicks, cargo/body clicks, fixed-yellow-marker clicks, or central divider/junction clicks solve the level or transfer cargo.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Across winner, successful siblings, and failed routes, these clicks in non-orange or non-adjacent tested states caused no puzzle-body movement and no level transition, usually only top-row timer changes. This rejection does not apply to the same gate after it is visibly orange and cargo-adjacent."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, what exact old-level condition triggered completion on the final lower-color-9 click: lower-cluster alignment with the fixed insert, a click count/top-row state, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 2, is same-colored row alignment the complete win rule, or does the formal predicate also require a particular white/gray reservoir connectivity or bridge state at the moment of final movement?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact role of the top-row color-7-to-color-4 strip in Levels 2 through 5: accepted-action counter, timer/budget, status display, part of the completion predicate, or a combination?",
+      "observed_levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What precise Level-3 geometric or color-state condition turns an off-white/color-1 vertical insert into an orange/color-12 active gate?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final old-level Level-3 winning geometry is hidden by the transition to level 4: is the yellow band aligned with the fixed yellow insert, and is a particular reservoir level/connectivity also required?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 4, why do some successful routes complete on top-upper after a middle-upper preparatory click while others complete on bottom-lower after middle-lower/bottom-lower adjustments?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 4, what exact final pre-win board configuration existed immediately before the winning action, especially the horizontal positions of movable yellow and green relative to fixed same-colored markers and the current A/B/C/D front values?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 5, which observed clicks in the successful sequences are logically necessary versus exploratory or merely path-dependent intermediate actions?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 5, are the observed left-gate and right/center-gate activation configurations exact requirements, or are there other configurations that also activate those gates?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 5, what exact visual condition on the final upper-right movement caused the level advance: fixed-yellow contact, cargo alignment, upper-right front/width threshold, or another combined condition?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 5, what exact lower-reservoir/front adjustment is required after the cargo is lowered and before the right/center gate can be productively activated with cargo present?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 used far-right color-9 controls to change a discrete horizontal board state: upper/lower control clicks shifted or redrew regions and moved the lower color-4/color-11 cluster relative to a fixed color-11 insert. Accepted ACTION6 clicks also changed top-row cells from color 7 to color 4, but many such changes occurred before completion.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 had a lower movable plug with a discrete horizontal position. The lower-left color-9 controls moved or attempted to move it, while upper/middle color-9 controls changed corridor/gate state; repeated lower-control clicks could stall until a gate/corridor change re-enabled progress. All supplied successes completed on a lower-left lower/bottom color-9 click after these preparations.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 2 completion followed coordinated manipulation of colored marker rows and white/gray reservoir pockets. Same-color row alignment of green, purple, and yellow markers remains the strongest candidate, but the exact old-level solved geometry is hidden by the transition. Many ACTION6 clicks changed top-row status cells, and long routes showed that status accumulation alone can lead to GAME_OVER rather than completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 bottom blue pad pairs acted as directional transfer controls between neighboring reservoirs. Effective clicks moved white/gray material and associated green, purple, or yellow marker/cap assemblies in 2-row increments; intermediate pocket or bridge positions gated later colored movement, and saturated states could consume status without puzzle-body progress.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 used three bottom blue/color-9 pad pairs as local reservoir pumps. Effective clicks transferred 3-row white/gray volumes, paired pads reversed transfers when source volume existed, and depleted/source-empty states could produce top-row-only no-ops. The far-left dark/yellow cargo rode with the left reservoir and later moved within adjacent chambers.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "In Level 3, accepted ACTION6 clicks changed a top-row color-7-to-color-4 status strip, but this strip was not sufficient for completion and could be exhausted into GAME_OVER in long explorations. Direct clicks on non-orange inserts, fixed yellow inserts, or cargo/body regions generally changed only status in tested states. RESET restored the initial layout after failed exploration but was not used by the physical winner.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 off-white vertical shaft inserts could turn orange after reservoir/cargo setup. Clicking an orange insert moved the dark/yellow cargo horizontally through that shaft; successful routes transported the cargo through first and central gates into the middle/central reservoir, then raised or fed that middle cargo state until completion. The exact final yellow-alignment geometry remains hidden by the level transition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The six far-right blue pads controlled adjacent horizontal reservoir/chamber fronts in 3-column increments. Around each wall, one pad transferred width in one direction and the paired pad could reverse it when source/space existed. Top-pair clicks shifted the top and upper-middle fronts and carried the top cargo; middle-pair clicks shifted B/C fronts without necessarily moving colored cargo; bottom-pair clicks shifted lower-middle/bottom fronts and carried bottom cargo or the routed lower cargo.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The movable colored cargoes' chamber locations and identities are visible state variables. Successful routes routed one cargo downward through active gates, used the bottom gate to leave green in the bottom side and yellow above it, then reactivated middle/top gates so yellow could move upward into the top chamber while green remained or was routed to the bottom chamber. Cargo-transfer states alone remained NOT_FINISHED until later alignment/reservoir adjustments.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "All five supplied successful Level-4 trajectories completed on a blue-pad ACTION6 after colors had been routed and late alignment/capacity work had been done. The physical winner completed on top-upper; siblings also completed from top-upper or bottom-lower depending on prepared state.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-4 off-white horizontal gate strips turned orange/color12 when adjacent chamber fronts were aligned at the relevant gate edge, repeatedly observed near the top, middle, and bottom wall gates. Alignment merely inside a gate span or cargo overlap alone was not enough in tested states. Subsequent blue-pad front changes could deactivate an orange gate back to off-white.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 4 began as a NOT_FINISHED 64x64 coordinate-click scene with ACTION6 and RESET available. The visible puzzle had four horizontal reservoir/chamber regions separated by three black wall bands with off-white inserts, six 3x3 blue pads at the far right in three upper/lower pairs, movable dark+green and dark+yellow cargo/plug assemblies, and fixed small colored strips embedded in the top and bottom wall bands.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Clicking an active orange gate changed cargo placement or identity across the corresponding wall. The top and middle gates could move a cargo between adjacent chambers; the bottom gate could swap or transport green/yellow identities across the lower wall. Several traces also showed repeated orange-gate clicks toggling or reversing cargo across a gate. These gate clicks changed puzzle state but did not by themselves complete the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "After routing colors, successful Level-4 routes moved yellow in the top chamber and green in the bottom chamber toward their matching fixed colored wall strips, then required an additional reservoir/front adjustment before completion. Color alignment or fixed-insert clicks alone were repeatedly insufficient, so the exact completion predicate remains mixed.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 blue pads redistribute visible reservoir/front widths in 3-cell steps. The left-upper pad increases the upper-left front A and decreases the lower reservoir C, carrying the upper-left cargo right; the left-lower pad reverses this. The center/upper-right pad increases the upper-right front B and decreases C; the center/lower-right pad reverses this. After the cargo is lowered, lower-side pad moves can carry the cargo horizontally in the lower reservoir.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The movable dark/yellow cargo's chamber/location is a central Level-5 state variable. It starts in the upper-left chamber, can move horizontally with the upper-left front, can be transferred down through the active left gate into the lower reservoir, can then be carried rightward in the lower reservoir, and can be transferred up through the active right/center gate into the upper-right chamber.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The last visible Level-5 win trigger is still mixed: successful routes completed after the cargo was in the upper-right chamber and repeated center/upper-right clicks moved it toward the fixed yellow marker, but the exact final old-level geometry is hidden by the transition. Candidate interpretations include cargo/marker alignment, contact with the fixed yellow plug, or a width/front threshold combined with cargo position.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-5 off-white horizontal inserts can turn orange/color12 at specific reservoir-front configurations and can revert when the relation is disturbed. The left gate was observed orange when the upper-left and lower fronts were near the left-gate edge with the upper-right reservoir extended high/rightward, e.g. winner A\u22486,B-width\u224824,C\u22486 or sibling coordinate-front A\u22486,B-front\u224848,C\u22486. The right/center gate was observed orange when upper-right and lower fronts aligned at the right insert's left edge, e.g. B\u22486/C\u224830 or coordinate-fronts around x30.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Level 5 starts as a NOT_FINISHED coordinate-click scene with ACTION6 and RESET available. The visible board has an upper-left white reservoir carrying a movable dark/yellow cargo, an upper-right or upper-middle white reservoir across a central black divider, a lower white reservoir below the horizontal wall, four blue pads around the wall, two off-white horizontal gate inserts in the wall, and a fixed yellow marker near the right wall area. In the winner's fresh frame the approximate visible front/width values were A=3 for upper-left, B=15 for upper-right, and C=18 for the lower reservoir.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Clicks on off-white/non-orange inserts, central divider or junction regions, fixed yellow marker cells, and cargo/body cells did not move cargo or complete the level in the tested states; their visible effect was typically limited to the top-row timer. This boundary is state-dependent and does not apply after the same insert has visibly turned orange.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Clicking an orange gate is a cargo-transfer mechanic, not mere decoration. Clicking the active left orange insert moved the movable dark/yellow cargo from the upper-left chamber into the lower reservoir. Clicking the active right/center orange insert moved the cargo from the lower reservoir into the upper-right chamber when the cargo was present at the source side. Conversely, clicking a visible orange right gate without adjacent cargo caused no persistent cargo transfer or completion in tested states.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level-5 pad controls have visible stop or saturation states: upper-left clicks at the right stop around A\u224815/cargo against the central divider left the board body unchanged while still consuming the timer, and lower/center moves could stall when the relevant reservoir relation or cargo position reached a limit.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "All supplied successful Level-5 trajectories completed only after the cargo had been routed from upper-left to lower through the left orange gate, then from lower to upper-right through the right/center orange gate, followed by repeated center/upper-right pad movement carrying the cargo/right reservoir toward the fixed yellow target area.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level-5 ACTION6 clicks commonly advance a visible top-row action/timer strip by converting color-7 cells to color-4, including clicks that leave the puzzle body unchanged. Exhausting the strip can produce GAME_OVER, after which reset/restoration returns to an entry-like level-5 board rather than completing the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    }
+  ]
+}

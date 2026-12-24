@@ -1,0 +1,651 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sb26",
+  "level_index": 6,
+  "after_level": 6,
+  "card_count": 60,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In one trajectory, having the central panel filled with colors 9,14,11,15 followed by ACTION5 was sufficient to complete level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 1, supplied successful routes support the solved mapping in which top clue sequence 12,15,8,9,14,11,6 is checked along a connector/nested path rather than simple row-major order; ACTION5 on that arrangement completed the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The simple row-major split of the level-1 top sequence into upper slots 12,15,8 and lower slots 9,14,11,6 was insufficient for completion, including after ACTION5.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION7 could undo recent placements on level 1, restoring panel slots to gray/background and returning colors to the bottom source; repeated ACTION7 uses unwound placements in reverse order.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 on the fixed central connector/feature on level 1 with a placed tile selected produced no visible grid change and no level advancement, so the connector was not observed as an ordinary fillable ACTION6 slot.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across levels 1 through 6, accepted arrangements are consistently described by nested or hierarchical panel expansion rather than simple row-major copying. Level 6 adds direct evidence that hollow same-colored tokens can act like references to child panels in the accepted expression. This remains a scoped historical observation for the supplied layouts, not proof of every future layout's rule.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 2, supplied successful routes support the mapping in which top cue order 8,14,15,11,6,9,12 was placed through the compound panel order upper/main-left, lower-left-left, lower-left-right, upper/main-middle, lower-right-left, lower-right-right, upper/main-right; ACTION5 on that arrangement completed the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 3, supplied successful routes support the accepted nested arrangement: the upper/root panel held 11,8,14,12,15, while the lower color-14 panel held fixed 14 followed by placed 9 and 6, expanding to the visible top sequence 11,8,14,9,6,12,15; ACTION5 on that arrangement completed the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 3, the simple split that filled the five upper color-8 panel slots with the first five top-strip colors 11,8,14,9,6 and the two lower color-14 panel slots with the last two top-strip colors 12,15 was insufficient; ACTION5 on that complete arrangement did not advance the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Simple direct/flat models for level 4 were insufficient: the top cue had nine tokens but only eight visible slots, and multiple filled arrangements treating upper slots as literal early top tokens or testing lower-panel permutations failed ACTION5 before later recovery to the repeated color-9 child-panel arrangement.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 4, supplied successful routes support the accepted arrangement upper/root [6,9,9,11,15] with lower color-9 panel [14,8,8]. Interpreting the two upper 9 markers as repeated expansions of the lower panel yields the nine-token top cue [6,14,8,8,14,8,8,11,15], and ACTION5 on that arrangement completed the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 4, occupied panel-slot swaps were a practical recovery mechanic: three agents all used ACTION6 selections/clicks on already filled slots to rearrange wrong filled boards into the accepted arrangement before successful ACTION5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, filling the visible slots directly in the top-row/flat order and pressing ACTION5 was insufficient for completion in one trajectory; the route remained on level 5 until it repaired the board to the hierarchical child-panel arrangement.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 5, all supplied successful routes support the accepted arrangement with root panel [9,12,14], color-9 child panel [9,11,11], color-12 child panel [12,15,15], and color-14 child panel [14,6,6]. Expanding the root through the three same-colored child panels yields the target row [9,11,11,12,15,15,14,6,6], and ACTION5 on that arrangement completed the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 5, non-winner routes exposed a rendering distinction: root-panel placements of hollow 9/12/14 pieces appeared as hollow colored symbols, while placements into child panels from solid 11/6/15 pieces appeared as solid blocks; both kinds consumed the bottom source tile.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION5 was not an unconditional finish command on level 6: one agent showed ACTION5 on no-placement, partial-root, and wrong literal-root states stayed on level 6 with feedback, while ACTION5 on the later nested arrangement advanced to level 7; the physical winner also advanced only after its completed pre-submit arrangement.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 remained coordinate-sensitive on level 6: bottom-token coordinates selected/highlighted a source token, while panel-slot coordinates after a selection placed the selected token into the target slot, consumed/cleared the source area, advanced visible feedback, and did not immediately advance the level.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 6, ACTION7 could undo the most recent placement and restore the removed bottom source tile; one trajectory used this to recover from mistaken literal root-panel placements before final success.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Filling the intended level-6 slots with ACTION6 did not automatically complete the level; completion was observed only after a subsequent ACTION5 on the accepted arrangement.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-6 completion did not require one exact construction history: the physical winner and several siblings directly built the accepted arrangement, while one agent first made literal/wrong placements, used ACTION7 undo, then built the accepted arrangement and completed.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 6, filling only the root/color-8 panel literally as 8,9,14 left-to-right and pressing ACTION5 was insufficient for completion in one trajectory; the route remained on level 6 until it undid the wrong placements and built the nested/hollow-reference arrangement.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "For level 6, all supplied successful routes support the accepted arrangement upper color-8 panel [solid 8, hollow 9, solid 8], middle color-9 panel [solid 9, hollow 14, solid 9], and lower color-14 panel [solid 14, fixed 11, solid 14]. Treating the hollow 9 and hollow 14 as child-panel references expands to the top strip [8,9,14,11,14,9,8], and ACTION5 on this arrangement completed the level.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "On level 6, token form affected the placed mark: solid tokens appeared as filled 4x4 marks, while hollow tokens appeared as 4x4 colored outlines with background-colored interiors. Placed source tokens were consumed/replaced in the bottom palette.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, pressing ACTION5 after the recorded eight ACTION6 selection/placement cycles had produced the filled-slot configuration was sufficient to complete level 6 and advance from level 6 to level 7.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Filling all visible slots by itself completes a level automatically.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": [
+        "Levels 0 through 6 include filled or placement-complete states that remained on the same level until a later ACTION5 check. On level 6, one trajectory was still level 6 NOT_FINISHED after earlier steps and completed only on a later step."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 1, copying the top code into the seven visible slots in simple row-major order completes the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "All six level-1 successful trajectories visibly tried or contained that row-major filled arrangement, and ACTION5 did not advance the level from 1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION5 is an unconditional finish command.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": [
+        "ACTION5 on incorrect, incomplete, or unsolved states left the analyzed level unchanged on levels 1 through 6; successful ACTION5 transitions occurred only after accepted arrangements. On level 6, one agent's empty/partial/literal-root ACTION5 checks did not complete, while a later ACTION5 on the nested arrangement succeeded."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A y=53 or bottom progress/status strip change by itself is sufficient evidence of completion.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": [
+        "The strip changed during many non-completing ACTION6 placements and failed ACTION5 checks; on level 6, status-row changes occurred during non-winning checks while the level remained NOT_FINISHED."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 3, copying the top strip by putting the first five colors into the upper panel and the last two colors into the lower panel completes the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "One agent filled upper slots as 11,8,14,9,6 and lower slots as 12,15, then ACTION5 did not advance the level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION6 cannot affect already filled panel slots.",
+      "observed_levels": [
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "Level 3, 4, and 5 traces selected and edited or swapped already filled panel slots before later completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The exact physical-winner action order is required for completion on nested-panel levels.",
+      "observed_levels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": [
+        "Level 3, 4, 5, and 6 siblings reached accepted arrangements through different histories, including filling in different orders, swaps, and undo/recovery. On level 6, one sibling first explored wrong literal placements, used ACTION7 undo, then built the accepted arrangement and succeeded, unlike the direct physical winner route."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 4, the solution is a flat/direct copy of the nine top cue colors into the eight visible slots or a literal first-five/last-three split.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The level-4 top cue had nine tokens but the board had eight visible slots; multiple filled direct/path variants failed ACTION5 before successful recovery to the repeated color-9 child-panel arrangement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, filling the board in simple flat/top-row order is sufficient.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "One agent filled a flat-order board and pressed ACTION5; the level remained 5 NOT_FINISHED with only feedback. The same trajectory completed only after repair to the hierarchical root/child-panel arrangement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 6, filling the root/color-8 panel literally with the first three top-strip colors 8,9,14 is sufficient.",
+      "observed_levels": [
+        6
+      ],
+      "limits": [
+        "One agent filled the color-8 panel as literal 8,9,14 and pressed ACTION5; the route remained level 6 / NOT_FINISHED. It completed only after undoing wrong placements and using the nested arrangement with hollow 9 in the root and hollow 14 in the middle panel."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 0, would ACTION5 do nothing, fail, or advance under an empty, partially filled, or incorrectly filled central panel state?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Across levels, is the y=53/bottom strip a required completion variable, a visual progress/input-history indicator, or only a correlated side effect of placements/checks?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the fully general recursive or nested panel traversal rule beyond the observed levels? Levels 1 through 6 strongly support nested/embedded panel expansion, including repeated child-panel expansion on level 4, three child-panel expansions on level 5, and hollow-reference-like tokens on level 6, but the exact general rule remains scoped to supplied layouts rather than proven for future levels.",
+      "observed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the exact history/selection conditions for ACTION7? It undid recent placements on levels 1, 2, and 6, level 4 showed no visible effect from ACTION7 at the fresh entry state, and level 6 showed that status-row pixels were not fully restored by undo.",
+      "observed_levels": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the exact per-cell semantics of occupied-slot editing or swapping? The traces establish editable filled slots and successful recovery by swaps on levels 3, 4, and 5, but do not fully isolate every carry/exchange rule.",
+      "observed_levels": [
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What does RESET do on levels 3 through 6? RESET was available, but supplied successful routes did not use it on these levels.",
+      "observed_levels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 5, are all individual assignments in root [9,12,14], color-9 child [11,11], color-12 child [15,15], and color-14 child [6,6] necessary, or are there other accepted equivalent arrangements?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 6, what would ACTION5 do on a fully filled but wrong arrangement outside the tested literal-root partial case, such as all panels filled with solid literal copies or wrong hollow-reference placements?",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact visibility/storage model for placed solid versus hollow symbols? Level 6 establishes distinct renderings and successful storage, but reports differ in how much of the immediate placement delta is summarized versus visible in full frames, and ACTION5's readout semantics remain only partially isolated.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For level 6, are all individual assignments and shapes in [solid 8, hollow 9, solid 8] / [solid 9, hollow 14, solid 9] / [solid 14, fixed 11, solid 14] necessary, or are there other accepted equivalent arrangements? The supplied evidence proves this arrangement sufficient and rejects one literal-root arrangement, but does not exhaust alternatives.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 0 completed when the four central slots were filled with 9,14,11,15 and then ACTION5 was pressed; filling alone did not auto-complete before ACTION5.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION5 is a context-dependent validation/submit action, not an unconditional finish command. In accepted filled arrangements it advanced the analyzed level; in incorrect, empty, partial, or unresolved states it could leave the level unchanged while showing feedback. On level 6, one agent showed no-placement, partial-root, and literal-root checks that stayed on level 6, then a later ACTION5 on the nested arrangement advanced to level 7.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on a bottom source tile selected/highlighted that tile rather than advancing the level. On level 6, this appeared as a localized bottom-region color-0 outline or selection mark, repeatedly leaving level 6 / NOT_FINISHED.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "ACTION6 on a target slot after a source selection placed or applied the selected source into that slot, cleared/restored the selection area, changed the target panel area, and left the analyzed level NOT_FINISHED until a later ACTION5 submit. Level 6 repeated this across eight placements in each direct successful route.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Each analyzed level entered in NOT_FINISHED state with ACTION5, ACTION6, ACTION7, and RESET available, while the visible target/panel layout changed by level. Level 6 entered with top strip 8,9,14,11,14,9,8; stacked color-8, color-9, and color-14 panels; eight open gray slot markers plus a fixed central color-11 block in the lower panel; and bottom selectable tokens including solid 8/9/8/14/9/14 plus hollow 14 and hollow 9. Repeated checkpoint-entry reports for level 6 are treated as one shared observation.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "A horizontal progress/status strip near the bottom changed during non-completing placement actions and failed checks across levels. On level 6, placement actions changed row-53/status cells, and one trajectory showed ACTION5 checks that changed status-row pixels while remaining on level 6. The strip is visible feedback/history rather than a standalone completion signal.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 1 completion used a connector/nested path: top clue sequence 12,15,8,9,14,11,6 was arranged as upper-left, upper-middle, lower-left, lower-second, lower-third, lower-right, upper-right before ACTION5 advanced to level 2.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "ACTION7 was available at entries. It undid recent placements on levels 1 and 2, had no visible effect from a fresh entry state on level 4, and in one level-6 trajectory undid the most recent placements while restoring the removed bottom tile; status-row changes were not fully undone. Its exact conditions remain history-dependent.",
+      "observed_levels": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Placed tiles could remain editable in later levels. Level 1 routes selected occupied panel slots for rearrangement; level 3 edited filled slots after a failed full arrangement; level 4 siblings used occupied-slot swaps to recover from failed boards; one level-5 trajectory selected an already-filled panel glyph and swapped/reassigned it with another occupied slot before final success.",
+      "observed_levels": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 completion used compound nested order: top cue order 8,14,15,11,6,9,12 was placed as upper/main-left, lower-left-left, lower-left-right, upper/main-middle, lower-right-left, lower-right-right, upper/main-right; ACTION5 on that arrangement advanced to level 3.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 successful submits used an upper/root panel arrangement 11,8,14,12,15 and a lower color-14 panel containing fixed 14 followed by placed 9 and 6. This expands to the top display 11,8,14,9,6,12,15 if the upper color-14 slot is treated as an embedded lower panel.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 completion used upper/root panel [6,9,9,11,15] and lower color-9 panel [14,8,8]. Treating each upper color-9 marker as an expansion of the lower color-9 panel yields the top cue sequence [6,14,8,8,14,8,8,11,15]. ACTION5 on this accepted arrangement advanced level 4 to level 5.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 completion used a three-token root panel [9,12,14], a color-9 child panel containing fixed 9 plus placed [11,11], a color-12 child panel containing fixed 12 plus placed [15,15], and a color-14 child panel containing fixed 14 plus placed [6,6]. Expanding the root tokens through their same-colored child panels yields the top target sequence [9,11,11,12,15,15,14,6,6]. ACTION5 on this accepted arrangement advanced level 5 to level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Placement visibly stored selected token identity and consumed the source item. On level 6, solid tokens rendered as filled 4x4 marks, hollow tokens rendered as colored outlines with background interiors, and both kinds consumed the bottom source; the winner exercised both solid and hollow placements. Exact hidden storage semantics remain unresolved, but the visible rendering distinction is repeated.",
+      "observed_levels": [
+        5,
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 preserved a frontier for an incorrect partial/literal model: one trajectory filled the color-8/root panel literally with 8,9,14 left-to-right and pressed ACTION5; the route remained level 6 / NOT_FINISHED with validation feedback. The same trajectory later undid wrong placements, built the nested/hollow-reference arrangement, and succeeded.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 6 successful submits used the nested/palindromic arrangement: upper color-8 panel [solid 8, hollow 9, solid 8], middle color-9 panel [solid 9, hollow 14, solid 9], and lower color-14 panel [solid 14, fixed 11, solid 14]. ACTION5 on this configuration advanced level 6 to level 7.",
+      "observed_levels": [
+        6
+      ],
+      "limits": []
+    }
+  ]
+}

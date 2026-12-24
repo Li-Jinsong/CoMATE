@@ -1,0 +1,718 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "sk48",
+  "level_index": 3,
+  "after_level": 3,
+  "card_count": 71,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, Level 0 completion occurred on ACTION4 from a state with earlier visible color-8 and color-14 progress/contact marks and a final lane repositioning. Multiple successful siblings also completed Level 0 on a final ACTION4 after prior manipulation of color 8 and color 14, often with the final phase aimed at color 9/blue.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across Levels 0-3, the visible movement model is consistent: ACTION4 extends or pushes the connector/train rightward, ACTION3 retracts or pulls leftward in context, and ACTION1/ACTION2 move the source/cable vertically while carrying connected or bridged parts when not blocked.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 1 completed on a final ACTION4 in the physical winner, after visible lower-panel progress had reached red, orange, and blue and the final phase was a later green-stage ACTION4. One successful sibling also completed Level 1 on a final ACTION4.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Lower-legend hollowing across Levels 1-3 is not a simple always-permanent collected-token record. Marks can persist through some movement, parking, and compaction, but they can also disappear after disconnection, over-retraction, unfavorable movement below a band, collision, or undoing the accepting action.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 completed on ACTION4 from a horizontal final chain/order state. In the physical winner, source/plug, red, orange, blue, and green were aligned on the same upper row in left-to-right order, red/orange/blue were already hollowed, green was still full, and ACTION4 advanced the level. One successful sibling also completed on a final ACTION4 after forming and pushing a red-orange-blue-green horizontal chain.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 failed siblings showed that accepting blue while it remained anchored in the original vertical stack column under/near green was a bad branch: ACTION3 often pulled only red/orange or unaccepted blue, and ACTION1 restored or pinned green-over-blue rather than making the horizontal final relation.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 2 failed siblings repeatedly reached the red/orange/blue hollowed frontier with green still solid, then found that simple upward movement, full right-tail extension, ACTION4 from the blue row, or ACTION6 on green did not finish. This preserves the green-endgame boundary instead of letting the later success erase it.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "In Level 3, ACTION3 can pull an attached block left at a lower work lane, but direct or superficially similar ACTION3 attempts fail when the cable does not reach the block, when the context is upper-band peeling, or when connector geometry is wrong. Winner tests show both green/orange pulls and multiple failed orange-pull variants.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In Level 3, ACTION4 can shift the lower row right, rebuild connector pixels, extend a tail, push orange right, or no-op at a stop. ACTION4 alone from red/blue-hollow, top-chain, terminal-aligned, split, or right-stop states repeatedly failed to accept green/orange or complete the level; the winner's completion used ACTION1 after a specific orange lower-row placement.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "ACTION6 clicks tested in Level 3 on connectors, top markers, lower status/recipe icons, colored blocks, source, and gaps produced no visible changes and no level transition in the tested states. This does not prove ACTION6 is globally irrelevant, but it provides no support for ACTION6 as the Level 3 solve control in tested contexts.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A sufficient observed terminal transition in the physical winner was: blue/green/red statuses hollow, orange pulled left into the yellow column on the lower row, then ACTION1 upward. This completed Level 3 and advanced levels_completed from 3 to 4.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A full top-row blue-green-red-orange serial chain with lower red/blue hollowed was repeatedly insufficient: ACTION4 from this family pushed or extended orange/right tail, no-opped at a boundary, or rebuilt connectors, without hollowing green/orange or completing the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In the physical winner, after manipulating blue and then pulling/lifting green under the cyan marker, the lower green status hollowed while blue and red remained hollow. Level 3 still did not complete at that green stage, so blue+red+green hollowing was also insufficient without orange.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The winner reached and rebuilt a near-state with blue high over green in the cyan column, red high in the yellow column, blue/green/red lower icons hollow, and orange still solid/right-adjacent to the yellow column. This near-state alone, including simple ACTION4 confirmations from it, was not sufficient.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The decisive visible Level 3 orange manipulation in the winner was not simply top/right orange contact. Orange was carried down, then ACTION3 at the lower work row pulled orange left from x42-46 to x36-40 so it lay under the yellow column below red; the next ACTION1 completed the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3's first reliable progress state is red/blue hollowing: after two right shifts and upward movement into the rail/acceptance band, blue and red hollow while orange/green stay solid. This state is replicated across the winner and failed siblings, and it is insufficient by itself.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level 3 failed siblings repeatedly built split or parked branch states while preserving red/blue hollows, including source-blue-green with red/orange parked or separate source switching to red/orange. These manipulations are real mechanics, but the tested split states did not by themselves accept green/orange or complete the level and often collapsed back into known connector-push behavior.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Putting green under the cyan marker and orange under the yellow marker without preserving red/blue hollow status did not hollow green/orange or complete Level 3 in repeated failed-route tests; ACTION4 usually only extended or pushed right-side connector/tail cells.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The winning route supports the candidate model that Level 3 completion involves forming two vertical color groups at the marker columns: blue plus green at cyan, and red plus orange at yellow, with final completion triggered after orange is brought under yellow and lifted. Failed siblings support the layout and many insufficiency boundaries, but only the winner proves this final transition.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 failed siblings independently confirmed the blue/red hollow checkpoint from reset-like routes and independently showed it is insufficient by itself.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "open",
+      "statement": "Level 3 failed siblings repeatedly observed small row-53/status tick changes during non-winning actions, including connector-only and no-op-like actions. These tick changes did not identify a solve on their own.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 failed siblings tested ACTION6 on connectors, marker caps, lower recipe/status icons, source, and colored blocks. All supplied ACTION6 tests were visible no-ops and no trajectory used ACTION6 to solve Level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 failed siblings confirmed that ACTION3 at upper/accepted rows is mainly connector peeling, not a safe left-shift of green/orange into the marker columns. This remains true in many split, top, and accepted-row states.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level 3 failed siblings demonstrated real branch parking, source detachment, and source switching mechanics, but tested variants such as source-blue-green active with red/orange parked, source switching to red/orange, and overhead cable contacts did not accept green/orange or complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 failed siblings repeatedly showed that terminal-color alignment alone is insufficient: green under cyan and orange under yellow with lower statuses solid, at acceptance or top rows, did not hollow green/orange or complete the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 failed siblings found a robust boundary: the lower row where ACTION3 can shift the train or blue-green pair left is typically reached only after red/blue, especially blue, de-hollows. Returning upward with green/orange aligned after that did not solve.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 3 failed siblings repeatedly tested full top or marker-band serial chains with red/blue hollow and found ACTION4 only pushed/extended orange or no-opped, without green/orange acceptance or completion.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Directly extending to or marking the color-8/red target alone completes Level 0.",
+      "observed_levels": [
+        0
+      ],
+      "limits": [
+        "Color-8/red contact and lower/status changes were observed while level_after remained 0 and state remained NOT_FINISHED; later actions were required before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Red/color-8 hollowing alone or red+orange progress alone completes Level 1.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Red-only and red+orange marked states occurred in multiple trajectories while Level 1 stayed NOT_FINISHED; successful routes continued through later progress and final ACTION4."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Straight-through Level 1 connection in the initial upper physical order color14\u2192color9\u2192color12\u2192color8 immediately solves the level.",
+      "observed_levels": [
+        1
+      ],
+      "limits": [
+        "Winner and sibling traces show that extending through the initial upper order changed connector/block state but left Level 1 unfinished and did not establish the lower ordered progress."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 2 can be completed by simply moving upward from accepted blue into green, by ACTION4 from any blue-row state, or by ACTION6 clicks on green-related coordinates.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "ACTION1 upward, blue-row ACTION4, full-tail extension, and ACTION6 clicks all failed in tested red/orange/blue-accepted green-frontier states. Successful final ACTION4 occurred from a more specific horizontal green-right-of-blue relation."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Red, red+orange, or red+orange+blue lower-legend progress alone completes Level 2.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "Each partial progress state was observed while Level 2 remained active. Advancement was observed only later at a green-stage ACTION4 in successful routes."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION3 at Level 3 upper/accepted rows can safely shift green/orange left into the marker columns while preserving red/blue hollow status.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "At upper/accepted rows, ACTION3 repeatedly peeled connector pixels without moving coloured blocks. Lower-row ACTION3 shifts were observed, but those lower rows generally lost red/blue hollow status in failed sibling tests."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The Level 3 row-53/tick change is by itself a completion indicator.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Small row-53/tick changes occurred during many non-winning connector-only or no-op-like actions, including actions that did not move colored blocks and did not transition the level."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 3 is solved by putting green under cyan and orange under yellow without preserving red/blue hollow statuses.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Terminal-first and green/orange-under-marker alignments with solid lower statuses were repeatedly tested and remained NOT_FINISHED; ACTION4 only extended or pushed connector/tail cells."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A two-branch split state by itself completes Level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Many failed siblings built split/parked blue-green and red-orange or source-switched branch states while preserving red/blue hollows, but ACTION4 either rebuilt the green-red bridge, extended tails, pushed orange, or no-opped; no split-state completion occurred in supplied failed traces."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level 3 can be solved by ACTION6 selecting, cutting, submitting, or toggling visible connectors, markers, or lower recipe icons in the tested states.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "ACTION6 tests on connectors, markers, lower icons, source, and colored blocks produced no visible changes and no level transitions in supplied Level 3 traces; the physical winner did not use ACTION6."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A full connected top-row blue-green-red-orange chain with red/blue hollow completes Level 3 when ACTION4 is pressed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Failed siblings repeatedly built this family of states and ACTION4 pushed/extended orange, rebuilt connectors, or no-opped; winner's final completion instead occurred after orange was pulled left on a lower row and lifted."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Top/right-stop pinning of orange or repeated ACTION4 pulses at the right wall accepts orange or solves Level 3.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "Repeated failed siblings and winner-side variants showed orange being pushed right, becoming pinned, or producing no-op/tick changes without orange hollowing or level transition. Winner completion required orange pulled left under yellow on a lower row, then ACTION1."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "ACTION4 from Level 3 red/blue-hollow first-color alignment always accepts green/orange or completes the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "ACTION4 from red/blue-hollow first-color or top states usually pushed/extended orange, restored connector pixels, or no-opped, and did not complete. Winner completed on ACTION1 after a different orange lower-row placement."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The Level 3 blue/red hollow checkpoint alone completes the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "The red/blue hollow checkpoint was repeatedly reached in the winner and failed siblings while Level 3 remained NOT_FINISHED; the winner required later green and orange manipulations before completion."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Moving the Level 3 red/blue-hollow row down to the lower work row, shifting left, then returning up is sufficient.",
+      "observed_levels": [
+        3
+      ],
+      "limits": [
+        "This route can align green/orange under the marker columns, but the downward move refills red/blue, especially blue, before or during the shift. Returning upward and ACTION4 did not solve in failed siblings."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact predicate did the final ACTION4 satisfy in Level 0: current contact with color 9, completion of an ordered 8\u219214\u21929 relation, a particular connected-section shape, lower-panel status state, lane alignment, or a combination?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the functional role of the small separator/status-row cells that change during several actions but do not themselves complete the level?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How broad is ACTION7's undo depth and scope across levels, especially for status marks versus only recent cable/block movements?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Are the tested ACTION6 coordinates simply irrelevant, or is ACTION6 broadly unused for these levels?",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Under what exact conditions do lower-legend marks persist, revert, or require an active source-connected chain, especially in Level 3 where blue/red persist through some upward/split moves but refill below specific bands?",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact rule governs marking versus pushing across Levels 1-3: what counts as the terminal/stop/contact relation that makes an action hollow or accept a target instead of only pushing or extending?",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Does formal Level 3 completion require all four lower status icons to become hollow, or can the final terminal color complete immediately without a visible orange hollow frame?",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What determines whether ACTION3 pulls an attached colored block left versus merely cutting or retracting connector pixels?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Can Level 3 be solved by an alternate route that bypasses the winner's lower-row orange pull-left then ACTION1 sequence, or are those steps necessary?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "For Level 3, what exact geometry distinguishes the winner's successful orange lower-row pull-left then ACTION1 transition from the many failed orange right-stop, top-chain, split-branch, and direct-pull variants?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 0 starts with an upper playfield containing a left-side source/plug/cable assembly and separated colored blocks, while the lower strip displays the source followed by a color sequence. This visible lower reference/status strip was correlated with later ordered target progress.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION6 coordinate clicks tested on lower/status-panel, marker, connector, and colored-block coordinates produced no visible grid changes and did not complete the level in the tested states. This covers only tested coordinates and board states, not all possible ACTION6 uses.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "ACTION7 behaves like a contextual undo/back action. It can restore recent visible cable, block, connector, or marker states; in Level 3 it often restores a prior hollow-status state after a bad move, but from a fresh red/blue checkpoint it can simply undo the accepting vertical step and refill red/blue.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across Levels 0-3, ACTION4 extends or pushes connector/trains rightward and can push or append colored blocks; ACTION3 retracts connector segments and can pull connected trains or blocks left in favorable lower-work contexts, but at upper/accepted bands often only peels connector pixels.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The lower legend/status strip is a visible progress/status dimension. Across solved levels, accepted intermediate colors change from full/solid icons to hollow or center-empty icons. In Level 3, blue/red hollow first, then green is hollowed in the winner before the final orange completion transition; status can be live and context-dependent rather than permanently latched.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "RESET restores the current level's visible entry/reset layout, clearing moved colored-block arrangements and visible legend/status progress, while leaving the game on the same analyzed level and not itself completing the level.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Across Levels 0-3, ACTION1/ACTION2 move the source/cable vertically by coarse rail slots when not blocked. When colored blocks or chains are attached/connected, vertical movement can carry them; in Level 3 it can also preserve or break hollow status depending on whether movement stays in the hollow-preserving band or drops into lower work rows.",
+      "observed_levels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 1 entry/reset layout visibly has the active source/cable at the left, four upper colored blocks in a left-to-right physical order, and a lower legend/status panel showing source followed by the target color order. The initial upper physical order was not itself the direct solve order.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Lower legend hollowing is stateful but contextual. Marks can persist through some upward movement, branch parking, source detachment, and connector retraction, but can refill after downward movement past acceptance bands, over-retraction, collisions, or undoing/rolling back the accepting relation.",
+      "observed_levels": [
+        1,
+        2,
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 2 has a distinct final-target spatial variable involving green's relation to accepted blue. Reaching red/orange/blue hollowed with green vertically above or directly pinned over blue was repeatedly insufficient; successful completions reached a horizontal row relation where source, red, orange, blue, and green were aligned left-to-right before final ACTION4 completion.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 2 entry/reset layout has a left-side source/plug, four upper colored blocks in one vertical stack with green above blue above red above orange, and a lower legend/status strip showing source followed by red, orange, blue, and green, initially solid/unhollowed.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "A near-state with blue high over green in the cyan column, red high in the yellow column, and blue/green/red hollowed while orange remains solid one slot/right-adjacent to the yellow column was reached and remained insufficient until orange was handled.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "From reset, two ACTION4 right shifts followed by upward ACTION1 movement into the acceptance/rail band places blue under the cyan marker lane and red under the yellow marker lane; lower blue and red icons hollow while green/orange remain solid, and Level 3 remains unfinished.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Green can be manipulated into/under the cyan column after blue is parked/lifted higher there. In the winner, green hollowed after being pulled left on a lower work lane and lifted back under the cyan marker while blue and red remained hollow; Level 3 still did not complete at that point.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Orange horizontal and vertical placement is a decisive Level 3 state dimension in the physical winner. Orange could be pushed right, carried down, and when a continuous cable reached it in the proper lower-work context, ACTION3 pulled it left by one slot. Final pre-solve placed orange at x36-40 below/under the yellow column with blue/green/red hollowed; the next ACTION1 completed the level.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "Small row-53/timeline/status cells changed during many non-winning Level 3 actions, including connector-only or blocked/no-op-like actions. Their mechanical role remains unresolved and they should not be treated as direct completion evidence.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 ACTION3 is height/context dependent: at upper/accepted bands it usually peels or cuts connector cells while coloured blocks stay fixed; at lower work lanes it can pull an attached block or connected train left by one coarse slot, as observed for green and orange in the winner and for failed sibling lower-row shifts.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 supports vertical parking/splitting and source detachment: after connector retraction, some blocks can remain parked while the source-connected prefix or the detached source moves vertically. These manipulations can preserve red/blue hollows in some bands but did not by themselves complete the level in failed siblings.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 3 visible reset/entry layout has a magenta source with an upper movable row ordered blue, green, red, orange; two upper marker/rail columns colored cyan/light-blue and yellow; and a lower panel grouping yellow with red/orange and cyan with blue/green.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    }
+  ]
+}

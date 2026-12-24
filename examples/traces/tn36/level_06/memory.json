@@ -1,0 +1,642 @@
+{
+  "format": "comate.n6.memory.v1",
+  "game": "tn36",
+  "level_index": 6,
+  "after_level": 5,
+  "card_count": 67,
+  "cards": [
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "In level 0, a bottom-blob press alone or with the tested partial lower-marker configurations was insufficient; only the later press after the accumulated marker configuration advanced to level 1.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Across the physical winner and successful siblings, level 1 completed when the lower-right grid had the repeated sufficient selected-stroke pattern and was submitted by the large lower-right run/blob control.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-1 wrong lower-right submissions remain useful local mechanic evidence: submitted programs can scan, transiently move or reshape the lower yellow object, and roll back without level completion.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The lower-right six-slot pattern interpreted as U,R,R,R,R,U followed by the large run control is a supported sufficient level-2 completion state, but the exact minimal predicate is mixed because one agent completed after a different prepared pattern.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Four level-2 siblings independently reproduced the physical winner's main sufficient U,R,R,R,R,U lower-right program-plus-run structure, though with different exploratory prefixes.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The exact level-3 minimal completion predicate remains mixed: all successful routes used prepared lower-right edits plus blue-run submission, but the physical winner's final glyph configuration was not fully printed and successful siblings show different accepted orderings or stroke encodings.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The lower-right program state, rather than bottom-icon display alone, was relevant to level-3 completion: blank or wrong blue-run checks did not advance, while revised prepared programs followed by the same blue run control completed.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 3 only on an ACTION6 event: after revised lower-right edits, clicking the blue blob advanced level_before=3 to level_after=4 with completed_analyzed_level=true.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-3 successful siblings independently confirmed the broad transform-and-route completion family and command vocabulary, while preserving failed frontiers such as pure U/R programs, unshrunk D/L routes, and direct target-panel clicks.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 4 only on the final run click. That action followed additional lower-right stroke edits after the failed program and advanced level_before=4 to level_after=5 with completed_analyzed_level=true.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "A prepared lower-right program family combining downward movement through the barrier gap, lower-vertical grow, top+middle rotate/morph, and all-strokes/full recolor or merge, followed by the large blue run control, is supported as sufficient for level-4 completion. Exact order and individual necessity remain unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Simple level-4 routes that only moved, laterally seated, recolored, or grew the component without the accepted transform/grow/morph/recolor family were insufficient in tested states, and the exact visible board shape or animation frame that triggered completion remains unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-4 siblings established additional command mechanics not fully exercised by the physical winner: upper-vertical-only moves right, upper-vertical plus lower/bottom vertical moves left, top+lower-vertical is context-dependent, and RESET/progress depletion can restore or recover level 4. These are useful local mechanics but not physical-lineage actions.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Three level-4 successful siblings independently reproduced a down/down/down/grow/top+middle/full final structure before the final run advanced to level 5. This strengthens the transform/grow/morph/recolor family but does not replace the physical route.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The right/right/right/right/up/up-style route to the central/right checker or anchor is persistent progress, not completion by itself. It removes the original lower-left plug and leaves a 14-cell yellow notched plug in the central/right pocket while level 5 remains NOT_FINISHED.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The direct route that moved the lower-left yellow plug one coarse cell right and then attempted repeated upward moves was insufficient in tested level-5 states: the first right move occurred, upward movement was blocked or stationary under the magenta barrier, and the run ended without completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "The likely level-5 visual relation is routing the 14-cell yellow plug into the upper-left yellow cavity so the target becomes a filled rectangle, but the exact final winning frame and per-command animation of the successful run are not visible in the supplied evidence. A transient near/merged 30-cell-looking state in one sibling did not itself complete, so the precise causal geometry remains mixed.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "From the persistent central/right plug waypoint, a final left,left,up,up,up,left-style movement program followed by the run button is a supported sufficient level-5 completion route. The physical winner executed this as UD,UD,TD,TD,TD,UD according to the supplied winner analysis, and siblings completed with equivalent local labels such as T,T,TD,TD,TD,T or A,A,AF,AF,AF,A.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "The physical winner completed level 5 on the final ACTION6 run-button event. The action followed ten final program-edit clicks from a persistent central/right plug state and advanced level_before=5 to level_after=6 with completed_analyzed_level=true.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level 5 completion was triggered by executing a prepared lower-right program with the run button, not by the edit clicks alone. The edit sequence left the route on level 5 until the final ACTION6 run click advanced to level 6.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Level-5 transform-style probes such as TM rotation, TL/no-op shrink-style tests, lower-vertical/grow-style tests, and all-strokes recolor were real local effects or no-effects, but none was sufficient alone in the tested states.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "disputed",
+      "statement": "Level-5 siblings established bottom icon/demo behavior and several non-final command probes: icons changed preview/presets without target changes, TM rotated transiently, all-strokes recolored transiently, TL/no-op and grow-style probes did not solve, and RESET could restore an entry-like state. These are local mechanics, not physical-lineage actions.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "constraint",
+      "state": "active",
+      "statement": "Five level-5 successful siblings independently strengthened the physical winner's two-phase route family: move the lower plug to a persistent central/right checker or anchor waypoint, then run a left,left,up,up,up,left-style program to complete level 5. This strengthens the mechanic but does not replace the physical route.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The physical winner's level-2 U,R,R,R,R,U lower-right program is the only possible level-2 solution.",
+      "observed_levels": [
+        2
+      ],
+      "limits": [
+        "The physical winner and four siblings support U,R,R,R,R,U as sufficient, but one successful sibling completed after a different prepared lower-right pattern."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The top progress strip alone is the win condition on levels 2-5.",
+      "observed_levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "limits": [
+        "The strip changed on many non-winning ACTION6 clicks across icon selection, editing, failed runs, and progress-consuming actions. Completion occurred only on broad final run transitions from prepared states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any one exact sibling level-3 or level-4 program should replace the physical-winner checkpoint lineage.",
+      "observed_levels": [
+        3,
+        4
+      ],
+      "limits": [
+        "Only the trajectory marked is_physical_winner=true determines the physical checkpoint lineage. Sibling successes strengthen mechanics but do not replace the physical winner, and their accepted programs are not all identical."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The exact level-4 solution is uniquely the sibling D,D,D,grow,top+middle,full program.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "That program was sufficient in three routes, but the physical winner completed after a different final edit sequence and another route completed with full/down/down/down/grow/top+middle."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-4 large blue run/blob is inert because many run clicks did not solve.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "Failed run clicks visibly animated movement, recolor/merge, grow, or morph effects and rolled back; the same control advanced level 4 after accepted prepared programs in the winner and successful siblings."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The successful level-4 route's final visible fill/merge geometry is fully known.",
+      "observed_levels": [
+        4
+      ],
+      "limits": [
+        "The final level transition is verified, and immediate pre-run programs are partly observed, but the supplied successful traces do not print the detailed successful final animation or solved target-panel frame."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A level-5 bottom/top wrap shortcut such as down/down/right solves or reaches the upper-left cavity.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "A tested down/down/right-style program moved the plug downward/off the visible target panel and rolled back without completion; no top-edge wrap or target fill was observed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, the right/right/right/right/up/up route to the central checker/anchor is itself the win condition.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "That route produced a persistent plug relocation and removed the original lower-left plug, but level 5 remained NOT_FINISHED until a later final program/run was executed."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Level-5 TM rotation, TL/shrink, lower-vertical/grow, or all-strokes recolor alone is sufficient.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "These probes either caused transient rotation/recolor, no visible useful change, or rollback, and none produced a level transition in the tested states."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "Any visible or transient 30-cell-looking merge/fill in level 5 immediately proves completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "A sibling route reported a transient merged yellow component spanning the target outline area during a failed run, but the run rolled back and did not complete. The final successful winning frame is not visible, so the exact accepted geometry must remain unresolved."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "The level-5 run button is inert when a run does not immediately complete.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Failed runs visibly animated plug motion, rotation, recolor, blocked movement, rollback, or persistent waypoint relocation; the same control completed the level after final accepted programs."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "A successful level-5 sibling route should replace the physical winner as the checkpoint lineage.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "Only one trajectory is marked is_physical_winner=true. Five sibling routes are independent successful evidence for mechanics and predicates, but they do not replace the physical lineage."
+      ]
+    },
+    {
+      "kind": "counterexample",
+      "state": "refuted",
+      "statement": "On level 5, moving the lower-left yellow plug one cell right and then repeatedly upward is a direct solution.",
+      "observed_levels": [
+        5
+      ],
+      "limits": [
+        "The first right move was visible, but subsequent upward commands were blocked or stationary under the magenta barrier in multiple trajectories, and the runs rolled back or remained unsolved."
+      ]
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were all toggled lower-marker parts necessary for level-0 completion, or was the final observed all-toggled configuration only one sufficient configuration?",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Were all eight lower-right level-1 final strokes individually necessary, or was the observed repeated pattern merely one sufficient pattern?",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should one agent's successful alternative pattern be reconciled with the replicated U,R,R,R,R,U pattern?",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact final lower-right glyph configuration and target-area geometry triggered the physical winner's completion?",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do level-4 bottom selector states affect the final run predicate, or were selector clicks only information-gathering/demo actions while consuming progress?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What exact visible board shape or animation frame triggered level-4 completion on the final run, and which individual final-program commands were causally necessary?",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What is the exact level-5 geometric win relation: final solid yellow rectangle, cavity fill at a specific orientation and final resting frame, collision/contact with the upper-left component, or another target-panel predicate?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Do level-5 bottom selector states affect active actor selection or the final run predicate, or are they only preview/instruction controls? Sibling evidence suggests they changed preview/presets without changing the target, but the full causal role remains local to tested states.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Because the completion frame is already the next level screen, what exact final level-5 board configuration existed at the moment of completion?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "The trace does not directly show the per-command animation frames of the physical winner's final level-5 run, so each individual UD/TD command effect during that run is not independently verified frame by frame.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "What are the stable context-free meanings of level-5 transform-style glyphs such as TM, TL, lower-vertical/grow, and all-strokes across different waypoint states, given that tested base-state versions did not solve?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "How should the transient 30-cell-looking merge/fill in one agent's failed step be distinguished from the accepted final level-5 completion relation?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "open_question",
+      "state": "open",
+      "statement": "Was the persistent central/right plug relocation strictly necessary for level-5 completion, or was it only the route used by all observed successful trajectories?",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-0 lower marker stems/bars can be toggled by ACTION6, and the bottom blob/run press checks the accumulated marker configuration. Tested bottom-blob presses before the final marker configuration animated or reset without completing; the later winner press advanced the level.",
+      "observed_levels": [
+        0
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 1, ACTION6 edits an editable lower-right segmented grid, and the large lower-right blue blob scans/executes/checks that grid. Blank or wrong patterns can animate without completion; a repeated sufficient winning state selected all four top-horizontal segments and all four lower/bottom vertical stems, then submitted with the blue blob.",
+      "observed_levels": [
+        1
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 2, the lower-right white glyph panel is an editable six-slot program/tape. ACTION6 toggles stroke groups, and the large lower-right control scans or executes that program. Unedited, incomplete, or incorrect programs animate without completion, while accepted prepared programs advance the level.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "The physical winner and four successful siblings support a sufficient level-2 lower-right pattern interpreted as U,R,R,R,R,U followed by the large run control. One successful sibling completed after a different prepared program, so the repeated pattern is sufficient but not unique or minimal.",
+      "observed_levels": [
+        2
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-3 sibling traces support a command vocabulary learned from demos and executions: move, grow/shrink/shape-change effects are encoded by lower-right glyph strokes, and successful programs used a prepared transform-and-route pattern submitted by the blue run control. The exact physical-winner final glyph pattern was not fully printed, and successful siblings differed, so this remains a sufficient family rather than one unique literal recipe.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 3 used the click-program layout with top progress strip, upper target/reference panels, lower-left demo glyphs, lower-right editable six-slot program, bottom icon controls, and a large blue run control. Bottom icons changed preview/demo state, while lower-right programs drove the target animation and completion checks.",
+      "observed_levels": [
+        3
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 4 reused the click-program layout: target panels, bottom selector/demo icons, top progress/action-budget row, lower-right six-slot program, and large blue run button. Selector clicks changed preview/sample state, program clicks toggled strokes and progress, and neither selector changes nor edits alone completed the level.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 4 completed only after prepared lower-right programs were run. The physical winner completed after final edits yielding an observed rotate/down/down/down/grow/recolor-style precondition; successful siblings also completed with programs combining downward motion through the gap, grow/enlarge, top+middle rotate/morph, and all-strokes/full recolor or merge. The family is sufficient, while exact command order and individual necessity remain unresolved.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "On level 4, the large blue run/blob executes the lower-right program as visible target-panel animation. Failed runs can move, recolor, grow, morph, merge, or roll back components; prepared accepted runs advance the level. Repeated traces support command effects including down movement, lower-vertical grow, top+middle rotate/morph, all-strokes recolor/merge, and sibling-only lateral commands.",
+      "observed_levels": [
+        4
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Successful siblings established that level-5 bottom icon controls select/highlight preview states and change lower-left fixed glyph examples without changing the upper-right target or completing the level. The icon/demo animations provide visible direction examples for the notched plug, including up, right, left, and down preview movements.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Moving the plug through the accessible lower/right corridor into a checker/anchor-like pocket can remove the original lower-left plug and persist a 14-cell yellow notched plug in the central/right area while the level remains NOT_FINISHED. Reaching this state is useful progress but not by itself completion.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level-5 traces support a movement-command vocabulary for the active 14-cell yellow plug: upper-vertical-only/U/B moves right; top-only/T/A and upper+lower/UD variants move left in observed contexts; TD or top+bottom/AF moves upward when the destination path is open; top+upper/TU moves downward/off-panel in tested contexts. Blocked paths produce no movement or rollback, so a non-moving command under a magenta barrier is not evidence that the command is inert.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Level 5 begins in the same broad click-program layout. The initial upper-right target includes a yellow 16-cell upper-left outline/cavity component and a separate 14-cell yellow notched plug lower in the board; the winner evidence notes that the plug shape geometrically matches the upper-left component/cavity and that their union would form a 30-cell rectangle. This geometry is visible and relevant, but the exact solved final frame is not visible.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "From a persistent central/right plug waypoint, successful routes edited the lower-right program to a left,left,up,up,up,left-style movement sequence, then clicked the run button. The physical winner used the preserved final edit sequence and run; successful siblings independently completed with equivalent final movement routes using their local glyph labels.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "Level 5 has an editable six-slot program panel. ACTION6 clicks on stroke positions centered around x\u224834,39,44,49,54,59 and y\u224833,36,39,42,45,48 toggle local stroke cells between off-white and dark/black. Many accepted ACTION6 clicks also change a top-row/status cell from 9 to 3, but edits and progress-row changes alone do not complete the level.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "open",
+      "statement": "RESET was observed in a successful level-5 sibling route restoring an entry-style board/program state while keeping the player on level 5 and not completing the level. The physical winner did not use RESET.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "active",
+      "statement": "The level-5 run button executes the current lower-right program. Failed or partial runs can animate the yellow plug and roll back without completion; some non-winning runs persistently relocate the plug to checker/anchor-like waypoints while leaving level 5 active. The same run control completes after a prepared program and board state.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    },
+    {
+      "kind": "state_transition",
+      "state": "disputed",
+      "statement": "Sibling traces established additional level-5 command effects outside the physical winner's necessary route: TM can transiently rotate/cycle the active yellow plug; all-strokes can temporarily recolor the plug purple; TL/top+lower was a no-op on the base 14-cell plug in one route; lower-vertical/grow-style probes produced no visible useful change in tested level-5 positions. These effects are real local observations but were not sufficient alone.",
+      "observed_levels": [
+        5
+      ],
+      "limits": []
+    }
+  ]
+}
